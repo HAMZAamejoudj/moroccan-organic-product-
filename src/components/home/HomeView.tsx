@@ -23,7 +23,7 @@ interface HomeViewProps {
   locale: Locale;
 }
 
-const HERO_PHOTO = '/images/hero-argan-oil.jpg';
+const HERO_PHOTO = '/images/hero-organic-products.jpg';
 const PRIVATE_LABEL_PHOTO = '/images/home-private-label.jpg';
 
 export default function HomeView({ locale }: HomeViewProps) {
