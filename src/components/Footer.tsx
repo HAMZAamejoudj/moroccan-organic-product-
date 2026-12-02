@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import ShareButtons from '@/components/ShareButtons';
 import { businessFacts, formatAddress, phoneHref } from '@/config/businessFacts';
 
 const socialLinks = [
@@ -94,6 +95,8 @@ export default function Footer() {
             </ul>
           </div>
         </div>
+
+        <ShareButtons />
 
         <p className="mop-footer__legal">
           &copy; {new Date().getFullYear()} Moroccan Organic Products. All rights reserved.

@@ -3198,3 +3198,30 @@ a.mop-whatsapp-fab__btn:active {
   font-size: 0.9em;
   opacity: 0.8;
 }
+
+/* Share buttons (footer) */
+.mop-footer .mop-share {
+  margin-top: 32px;
+}
+
+.mop-footer ul.mop-share__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  margin: 8px 0 0;
+  list-style: none;
+}
+
+.mop-footer .mop-share__list a {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.mop-footer .mop-share__list a:hover {
+  background: rgba(255, 255, 255, 0.12);
+}

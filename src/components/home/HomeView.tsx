@@ -44,11 +44,15 @@ export default function HomeView({ locale }: HomeViewProps) {
   const showHeroPhoto = slotVisible(HERO_PHOTO);
   const showPrivateLabelPhoto = slotVisible(PRIVATE_LABEL_PHOTO);
 
+  // Same anchor text on many links is weak for SEO, so repeated labels get the product name added.
+  const labelCount = new Map<string, number>();
+  dict.bestsellers.items.forEach((item) => labelCount.set(item.linkLabel, (labelCount.get(item.linkLabel) ?? 0) + 1));
+
   const bestsellers: CardData[] = dict.bestsellers.items.map((item) => ({
     title: item.title,
     text: item.text,
     href: locale === 'en' ? item.href : `/${locale}${item.href}`,
-    linkLabel: item.linkLabel,
+    linkLabel: (labelCount.get(item.linkLabel) ?? 0) > 1 ? `${item.linkLabel}: ${item.title}` : item.linkLabel,
     slot: {
       src: item.imageSrc,
       alt: item.imageAlt,
