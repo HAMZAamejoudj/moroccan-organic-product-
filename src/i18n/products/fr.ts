@@ -65,7 +65,7 @@ export const frProductsCatalog: ProductsCatalogDictionary = {
       ghassoul: {
         title: 'Argile Ghassoul (Rhassoul)',
         text: "Argile minérale saponifère de l'Atlas marocain, sous forme de poudre extra-fine ou plaquettes pour masques visage, corps et cheveux.",
-        imageAlt: "Pot de masque au ghassoul de 100 g sur un plan en inox",
+        imageAlt: "Pâte de masque d’argile ghassoul lisse sur une spatule dans un bol",
         imageLabel: 'Argile Ghassoul',
       },
       akerFassi: {

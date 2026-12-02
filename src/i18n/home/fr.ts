@@ -105,8 +105,8 @@ export const frHome: HomeDictionary = {
         text: "Rhassoul minéral de l'Atlas en poudre ultra-fine pour masques purifiants du visage et soins capillaires.",
         href: '/products/ghassoul-clay',
         linkLabel: 'Voir la fiche produit',
-        imageSrc: '/images/product-ghassoul-mask-jar.webp',
-        imageAlt: "Pot de masque au ghassoul de 100 g sur un plan en inox",
+        imageSrc: '/images/ghassoul-mask-cream-texture-spatula.webp',
+        imageAlt: "Pâte de masque d’argile ghassoul lisse sur une spatule dans un bol",
         imageLabel: 'Argile rhassoul',
       },
       {

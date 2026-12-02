@@ -105,8 +105,8 @@ export const arHome: HomeDictionary = {
         text: 'غاسول طبيعي مستخرج من جبال الأطلس المغربية، مطحون ناعماً لماسكات تنقية البشرة وعلاجات الشعر.',
         href: '/products/ghassoul-clay',
         linkLabel: 'عرض تفاصيل المنتج',
-        imageSrc: '/images/product-ghassoul-mask-jar.webp',
-        imageAlt: "علبة ماسك الغاسول 100 غ فوق سطح معدني",
+        imageSrc: '/images/ghassoul-mask-cream-texture-spatula.webp',
+        imageAlt: "عجينة ماسك طين الغاسول الناعمة على ملعقة داخل وعاء",
         imageLabel: 'غاسول مغربي',
       },
       {

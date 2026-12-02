@@ -105,8 +105,8 @@ export const deHome: HomeDictionary = {
         text: 'Mineralische Tonerde aus dem Atlasgebirge, ultrafein vermahlen für klärende Gesichtsmasken und natürliche Haarpflege.',
         href: '/products/ghassoul-clay',
         linkLabel: 'Produktdetails ansehen',
-        imageSrc: '/images/product-ghassoul-mask-jar.webp',
-        imageAlt: "Tiegel mit Ghassoul-Maske, 100 g, auf einer Edelstahlfläche",
+        imageSrc: '/images/ghassoul-mask-cream-texture-spatula.webp',
+        imageAlt: "Glatte Ghassoul-Tonmaske auf einem Spatel in einer Schale",
         imageLabel: 'Ghassoul-Tonerde',
       },
       {

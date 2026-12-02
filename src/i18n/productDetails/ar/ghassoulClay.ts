@@ -18,8 +18,8 @@ export const ghassoulClay: ProductDetailItem = {
       btnSample: 'طلب عينة تجريبية',
     },
     image: {
-      src: '/images/product-ghassoul-mask-jar.webp',
-      alt: "علبة ماسك الغاسول 100 غ فوق سطح معدني",
+      src: '/images/ghassoul-mask-cream-texture-spatula.webp',
+      alt: "عجينة ماسك طين الغاسول الناعمة على ملعقة داخل وعاء",
       label: 'طين الغاسول المغربي الأصيل',
     },
     facts: [

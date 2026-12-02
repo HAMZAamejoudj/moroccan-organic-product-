@@ -105,8 +105,8 @@ export const enHome: HomeDictionary = {
         text: 'Mineral rhassoul clay from the Atlas, as a fine powder for masks and hair care.',
         href: '/products/ghassoul-clay',
         linkLabel: 'View product details',
-        imageSrc: '/images/product-ghassoul-mask-jar.webp',
-        imageAlt: "Jar of Ghassoul mask, 100 g, on a steel counter",
+        imageSrc: '/images/ghassoul-mask-cream-texture-spatula.webp',
+        imageAlt: "Smooth ghassoul clay mask paste on a spatula in a bowl",
         imageLabel: 'Ghassoul clay',
       },
       {

@@ -20,7 +20,7 @@ export const BENEFIT_ASSETS: Record<BenefitSlug, { image: string; productHref: s
   'argan-oil-benefits': { image: '/images/product-argan-oil-5l-jerrycans.webp', productHref: '/products/argan-oil-bulk' },
   'prickly-pear-seed-oil-benefits': { image: '/images/product-prickly-pear-seed-oil-5l-jerrycans.webp', productHref: '/products/prickly-pear-seed-oil-bulk' },
   'moroccan-black-soap-benefits': { image: '/images/product-black-soap-beldi-jar.webp', productHref: '/products/moroccan-black-soap' },
-  'ghassoul-clay-benefits': { image: '/images/product-ghassoul-mask-jar.webp', productHref: '/products/ghassoul-clay' },
+  'ghassoul-clay-benefits': { image: '/images/ghassoul-mask-cream-texture-spatula.webp', productHref: '/products/ghassoul-clay' },
   'nila-powder-benefits': { image: '/images/product-nila-powder-bulk-and-jar.webp', productHref: '/products/nila-powder' },
   'aker-fassi-benefits': { image: '/images/product-aker-fassi-bulk-and-jar.webp', productHref: '/products/aker-fassi' },
 };

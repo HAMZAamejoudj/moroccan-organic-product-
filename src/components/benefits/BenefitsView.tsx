@@ -1,13 +1,14 @@
 import Link from 'next/link';
 import type { Locale } from '@/i18n';
 import PageIntro from '@/components/site/PageIntro';
-import IngredientArt from '@/components/benefits/IngredientArt';
+import PhotoSlot from '@/components/site/PhotoSlot';
+import { slotVisible } from '@/lib/images';
 import Section from '@/components/site/Section';
 import SectionStack from '@/components/site/SectionStack';
 import CtaBand from '@/components/site/CtaBand';
 import JsonLd from '@/components/site/JsonLd';
 import { BENEFIT_TARGETS, getBenefitsDictionary } from '@/content/benefits';
-import { BENEFIT_UI } from '@/content/benefitPages';
+import { BENEFIT_ASSETS, BENEFIT_UI, isBenefitSlug } from '@/content/benefitPages';
 import { absoluteUrl, breadcrumbSchema, breadcrumbTrail, graph, organizationRef } from '@/lib/schema';
 
 export default function BenefitsView({ locale = 'en' }: { locale?: Locale }) {
@@ -49,13 +50,24 @@ export default function BenefitsView({ locale = 'en' }: { locale?: Locale }) {
       <SectionStack>
         <Section>
           <div className="mop-benefits">
-            {dict.sections.map((section) => {
+            {dict.sections.map((section, index) => {
               const target = BENEFIT_TARGETS[section.key];
+              const slug = target.href.split('/').pop() ?? '';
+              const image = isBenefitSlug(slug) ? BENEFIT_ASSETS[slug].image : null;
               return (
                 <article className="mop-card mop-benefit" key={section.key} id={section.key}>
-                  <div className="mop-card__media">
-                    <IngredientArt name={section.key} />
-                  </div>
+                  {image && slotVisible(image) && (
+                    <div className="mop-card__media">
+                      <PhotoSlot
+                        src={image}
+                        alt={section.title}
+                        label={section.title}
+                        ratio="4:3"
+                        priority={index < 2}
+                        sizes="(max-width: 700px) 100vw, 560px"
+                      />
+                    </div>
+                  )}
                   <div className="mop-card__body">
                     <h2 className="mop-h3">{section.title}</h2>
                     <p>{section.text}</p>

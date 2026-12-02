@@ -18,8 +18,8 @@ export const ghassoulClay: ProductDetailItem = {
       btnSample: 'Muster bestellen',
     },
     image: {
-      src: '/images/product-ghassoul-mask-jar.webp',
-      alt: "Tiegel mit Ghassoul-Maske, 100 g, auf einer Edelstahlfläche",
+      src: '/images/ghassoul-mask-cream-texture-spatula.webp',
+      alt: "Glatte Ghassoul-Tonmaske auf einem Spatel in einer Schale",
       label: 'Marokkanische Ghassoul Tonerde',
     },
     facts: [

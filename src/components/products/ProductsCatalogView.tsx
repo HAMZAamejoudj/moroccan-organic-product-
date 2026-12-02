@@ -125,7 +125,7 @@ export default function ProductsCatalogView({ locale }: ProductsCatalogViewProps
       href: getLocalizedPath('/products/ghassoul-clay', locale),
       linkLabel: VIEW_PRODUCT_LABEL[locale],
       slot: {
-        src: '/images/product-ghassoul-mask-jar.webp',
+        src: '/images/ghassoul-mask-cream-texture-spatula.webp',
         alt: dict.traditional.items.ghassoul.imageAlt,
         label: dict.traditional.items.ghassoul.imageLabel,
       },

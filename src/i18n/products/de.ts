@@ -65,7 +65,7 @@ export const deProductsCatalog: ProductsCatalogDictionary = {
       ghassoul: {
         title: 'Rhassoul-Tonerde (Ghassoul)',
         text: 'Reine mineralische Tonerde aus dem marokkanischen Atlasgebirge als ultrafeines Pulver oder Brocken für Gesichts-, Körper- und Haarmasken.',
-        imageAlt: "Tiegel mit Ghassoul-Maske, 100 g, auf einer Edelstahlfläche",
+        imageAlt: "Glatte Ghassoul-Tonmaske auf einem Spatel in einer Schale",
         imageLabel: 'Rhassoul-Tonerde',
       },
       akerFassi: {

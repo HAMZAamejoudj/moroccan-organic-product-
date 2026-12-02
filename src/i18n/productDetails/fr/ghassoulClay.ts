@@ -18,8 +18,8 @@ export const ghassoulClay: ProductDetailItem = {
       btnSample: 'Commander un Échantillon',
     },
     image: {
-      src: '/images/product-ghassoul-mask-jar.webp',
-      alt: "Pot de masque au ghassoul de 100 g sur un plan en inox",
+      src: '/images/ghassoul-mask-cream-texture-spatula.webp',
+      alt: "Pâte de masque d’argile ghassoul lisse sur une spatule dans un bol",
       label: 'Argile ghassoul marocaine',
     },
     facts: [

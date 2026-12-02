@@ -18,8 +18,8 @@ export const ghassoulClay: ProductDetailItem = {
       btnSample: 'Order a Sample',
     },
     image: {
-      src: '/images/product-ghassoul-mask-jar.webp',
-      alt: "Jar of Ghassoul mask, 100 g, on a steel counter",
+      src: '/images/ghassoul-mask-cream-texture-spatula.webp',
+      alt: "Smooth ghassoul clay mask paste on a spatula in a bowl",
       label: 'Ghassoul clay',
     },
     facts: [

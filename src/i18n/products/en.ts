@@ -65,7 +65,7 @@ export const enProductsCatalog: ProductsCatalogDictionary = {
       ghassoul: {
         title: 'Ghassoul clay',
         text: 'Mineral clay from the Atlas mountains, as fine powder or flakes for face and body masks.',
-        imageAlt: "Jar of Ghassoul mask, 100 g, on a steel counter",
+        imageAlt: "Smooth ghassoul clay mask paste on a spatula in a bowl",
         imageLabel: 'Ghassoul clay',
       },
       akerFassi: {
