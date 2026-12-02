@@ -2,7 +2,7 @@ import type { ProductDetailItem } from '../types';
 
 export const bodyScrub: ProductDetailItem = {
     slug: "body-scrub",
-    seo: { title: "Gommage Corps en Gros | Gommage Marocain Marque Blanche", description: "Gommage corps marocain à la texture dorée et granuleuse en pots noirs. Gros et marque blanche dès 50 pièces pour spas, hammams et boutiques.", ogTitle: "Gommage Corps en Gros | Fournisseur Marque Blanche", ogDescription: "Gommage corps exfoliant prêt à marquer en pots, produit au Maroc. Pots de détail, vrac et marque blanche dès 50 pièces." },
+    seo: { title: "Gommage Corps en Gros | Gommage Marocain Marque Blanche", description: "Achetez en gros. Gommage corps marocain à la texture dorée et granuleuse en pots noirs. Gros et marque blanche dès 50 pièces pour spas, hammams et boutiques.", ogTitle: "Gommage Corps en Gros | Fournisseur Marque Blanche", ogDescription: "Gommage corps exfoliant prêt à marquer en pots, produit au Maroc. Pots de détail, vrac et marque blanche dès 50 pièces." },
     intro: { title: "Gommage Corps — Gros et Marque Blanche", lead: "Notre gommage corps est un gommage exfoliant doré et granuleux, conditionné en pots noirs à couvercle à vis. Il convient aux spas, hammams, boutiques et marques qui veulent un gommage de type spa dans leur gamme.", breadcrumbCurrent: "Gommage Corps", btnQuote: "Demander un devis gommage corps", btnSample: "Commander un échantillon" },
     image: { src: "/images/body-scrub-golden-jar.webp", alt: "Pot noir ouvert de gommage corps doré et granuleux à côté d’un pot de masque gris", label: "Gommage corps" },
     facts: [

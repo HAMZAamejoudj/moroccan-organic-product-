@@ -2,7 +2,7 @@ import type { ProductDetailItem } from '../types';
 
 export const bodyLotion: ProductDetailItem = {
     slug: "body-lotion",
-    seo: { title: "Körperlotion Großhandel | Private Label Marokkanische Körperpflege", description: "Private-Label-Körperlotion in weißen 100-ml-Flaschen mit Pumpe oder Spray. Großhandel ab 50 Stück für Spas, Shops und Beauty-Marken.", ogTitle: "Körperlotion im Großhandel | Private-Label-Lieferant", ogDescription: "Körperlotion zum Branden in weißen 100-ml-Flaschen aus Marokko. Großgebinde, Handel und Private Label ab 50 Stück." },
+    seo: { title: "Körperlotion Großhandel | Private Label Marokkanische Körperpflege", description: "Jetzt kaufen: Private-Label-Körperlotion in weißen 100-ml-Flaschen mit Pumpe oder Spray. Großhandel ab 50 Stück für Spas, Shops und Beauty-Marken.", ogTitle: "Körperlotion im Großhandel | Private-Label-Lieferant", ogDescription: "Körperlotion zum Branden in weißen 100-ml-Flaschen aus Marokko. Großgebinde, Handel und Private Label ab 50 Stück." },
     intro: { title: "Körperlotion — Großhandel & Private Label", lead: "Eine leichte Körperlotion für jeden Tag, abgefüllt in weiße 100-ml-Flaschen mit Pumpe oder Sprühkopf. Wir füllen, verschließen und etikettieren die Flaschen für Sie, damit Ihre Marke ein Körperpflegeprodukt ohne eigene Produktion starten kann.", breadcrumbCurrent: "Körperlotion", btnQuote: "Angebot für Körperlotion anfragen", btnSample: "Muster bestellen" },
     image: { src: "/images/body-lotion-white-pump-bottles.webp", alt: "Reihen weißer 100-ml-Pumpflaschen für Körperlotion auf einem Edelstahltisch", label: "Körperlotion" },
     facts: [

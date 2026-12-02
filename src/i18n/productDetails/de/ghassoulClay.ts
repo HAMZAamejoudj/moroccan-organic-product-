@@ -5,7 +5,7 @@ export const ghassoulClay: ProductDetailItem = {
     seo: {
       title: "Marokkanische Ghassoul-Tonerde Großhandel | Rhassoul",
       description:
-        "Echte vulkanische Rhassoul-Tonerde aus dem Atlasgebirge im Großhandel. Klärt Haut und Haare sanft. Erhältlich als Schuppen und Feinpulver.",
+        "Jetzt kaufen: Echte vulkanische Rhassoul-Tonerde aus dem Atlasgebirge im Großhandel. Klärt Haut und Haare sanft. Erhältlich als Schuppen und Feinpulver.",
       ogTitle: 'Ghassoul (Rhassoul) Tonerde Großhandel | Direktimport Marokko',
       ogDescription:
         'Einzigartige mineralische Lava-Tonerde für Körper, Gesicht und Haar. Hohe Saugkraft und reich an Silizium & Magnesium. Weltweiter B2B-Export.',

@@ -5,7 +5,7 @@ export const arganHairSerum: ProductDetailItem = {
     seo: {
       title: "Argan Hair Serum Wholesale | Moroccan Anti-Frizz Care",
       description:
-        "Pure cold-pressed Moroccan argan hair serum wholesale. Restores shine, tames frizz, and protects from heat. Private label bottling from 50 units.",
+        "Buy pure cold-pressed Moroccan argan hair serum wholesale. Restores shine and tames frizz. Private label from 50 units.",
       ogTitle: 'Wholesale Argan Hair Serum | Private Label Morocco',
       ogDescription:
         'Custom private label and bulk Moroccan argan hair serum. Tames frizz, restores shine, heat-protectant botanical formula.',

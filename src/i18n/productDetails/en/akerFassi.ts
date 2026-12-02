@@ -5,7 +5,7 @@ export const akerFassi: ProductDetailItem = {
     seo: {
       title: "Authentic Aker Fassi Wholesale | Pure Poppy Powder",
       description:
-        "Pure Moroccan Aker Fassi wholesale from Fez. Hand-harvested poppy petals and pomegranate bark powder for natural cosmetics. Bulk & private label.",
+        "Buy Aker Fassi wholesale from Fez: poppy petal and pomegranate bark powder for natural cosmetics. Bulk & private label.",
       ogTitle: 'Wholesale Authentic Aker Fassi | Moroccan Poppy Powder',
       ogDescription:
         'Traditional Moroccan crimson cosmetic pigment made from poppy petals and pomegranate. Bulk and terracotta pots from Fez producer.',

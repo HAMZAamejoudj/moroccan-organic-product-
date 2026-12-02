@@ -4,7 +4,7 @@ export const frHome: HomeDictionary = {
   seo: {
     title: "Grossiste Produits Bio du Maroc | Huile d'Argan & Soins",
     description:
-      "Producteur marocain de cosmétiques bio : huile d'argan en vrac, pépins de figue de barbarie, savon noir et marque blanche dès 50 pièces.",
+      "Achetez en gros. Producteur marocain de cosmétiques bio : huile d'argan en vrac, pépins de figue de barbarie, savon noir et marque blanche dès 50 pièces.",
     ogTitle: "Grossiste Produits Bio du Maroc | Huiles Naturelles & Soins Cosmétiques",
     ogDescription:
       "Huile d'argan en vrac, pépins de figue de barbarie et fabrication cosmétique en marque blanche depuis Marrakech. Échantillons et expédition internationale.",

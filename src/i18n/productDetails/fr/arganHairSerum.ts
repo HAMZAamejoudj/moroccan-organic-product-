@@ -5,7 +5,7 @@ export const arganHairSerum: ProductDetailItem = {
     seo: {
       title: "Sérum Cheveux à l'Argan en Gros | Soin Anti-Frisottis",
       description:
-        "Sérum capillaire bio à l'huile d'argan pure en gros. Protège contre la chaleur, discipline les frisottis et apporte brillance. Dès 50 pièces.",
+        "Achetez en gros. Sérum capillaire bio à l'huile d'argan pure en gros. Protège contre la chaleur, discipline les frisottis et apporte brillance. Dès 50 pièces.",
       ogTitle: 'Sérum Capillaire Argan en Gros | Fabricant Marque Blanche Maroc',
       ogDescription:
         'Sérum protecteur thermique et anti-frisottis à l’huile d’argan du Maroc. Vrac et conditionnement personnalisé sous votre marque.',

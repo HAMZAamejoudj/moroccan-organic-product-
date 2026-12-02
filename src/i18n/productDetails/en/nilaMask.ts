@@ -2,7 +2,7 @@ import type { ProductDetailItem } from '../types';
 
 export const nilaMask: ProductDetailItem = {
     slug: "nila-mask",
-    seo: { title: "Nila Mask Wholesale | Moroccan Nila Face & Body Mask", description: "Moroccan Nila mask in 100 g aluminium-lid jars. Wholesale and private label from 50 pieces, ready to sell to spas, hammams and shops.", ogTitle: "Wholesale Moroccan Nila Mask | Private Label Supplier", ogDescription: "Ready-to-use Nila mask in 100 g jars from a Moroccan producer. Retail jars, bulk and private label from 50 pieces." },
+    seo: { title: "Nila Mask Wholesale | Moroccan Nila Face & Body Mask", description: "Buy Moroccan Nila mask in 100 g jars. Wholesale and private label from 50 pieces, ready to sell to spas, hammams and shops.", ogTitle: "Wholesale Moroccan Nila Mask | Private Label Supplier", ogDescription: "Ready-to-use Nila mask in 100 g jars from a Moroccan producer. Retail jars, bulk and private label from 50 pieces." },
     intro: { title: "Moroccan Nila Mask — Wholesale & Private Label", lead: "Our Nila mask is a ready-to-use blue-grey mask based on traditional Moroccan Nila, filled in 100 g jars with an aluminium lid. It is made for spas, hammams, shops and brands that want a finished Nila product instead of loose powder.", breadcrumbCurrent: "Nila Mask", btnQuote: "Request Nila Mask Quote", btnSample: "Order a Sample" },
     image: { src: "/images/nila-mask-cream-texture-wooden-spatula.webp", alt: "Smooth blue-grey Nila mask cream being stirred with a wooden spatula", label: "Nila mask" },
     facts: [

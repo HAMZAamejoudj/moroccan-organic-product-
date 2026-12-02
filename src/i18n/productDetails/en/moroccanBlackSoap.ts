@@ -5,7 +5,7 @@ export const moroccanBlackSoap: ProductDetailItem = {
     seo: {
       title: "Moroccan Black Soap Wholesale | Traditional Beldi Soap",
       description:
-        "Authentic Moroccan black soap wholesale made from organic olive oil and macerated olives. Rich in vitamin E for hammam exfoliation. Bulk buckets.",
+        "Buy authentic Moroccan black soap wholesale, made from organic olive oil and macerated olives. Bulk buckets for hammams.",
       ogTitle: 'Wholesale Moroccan Black Soap (Savon Noir Beldi)',
       ogDescription:
         'Direct producer of authentic Moroccan black soap paste for spas and cosmetic brands. Bulk and private label retail jars with worldwide shipping.',

@@ -5,7 +5,7 @@ export const tbrimaPowder: ProductDetailItem = {
     seo: {
       title: "Moroccan Tbrima Powder Wholesale | Herbal Hammam Blend",
       description:
-        "Traditional Moroccan bridal tbrima wholesale with 14 wild herbs, rosemary, and rose petals. Purifies skin texture for luxury hammam rituals.",
+        "Buy traditional Moroccan tbrima wholesale with 14 wild herbs, rosemary and rose petals for luxury hammam rituals.",
       ogTitle: 'Wholesale Moroccan Tbrima Herbal Body Mask | Royal Hammam Blend',
       ogDescription:
         'Traditional Moroccan 14-herb body wrap powder for hammams and wellness spas. Cleanses, clarifies, and softens skin. Bulk wholesale supplier.',

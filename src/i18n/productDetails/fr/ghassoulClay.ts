@@ -5,7 +5,7 @@ export const ghassoulClay: ProductDetailItem = {
     seo: {
       title: "Rhassoul du Maroc en Gros | Argile Pure de l'Atlas",
       description:
-        "Véritable rhassoul volcanique de l'Atlas en gros. Purifie et détoxifie la peau et le cuir chevelu. Disponible en plaquettes et poudre fine.",
+        "Achetez en gros. Véritable rhassoul volcanique de l'Atlas en gros. Purifie et détoxifie la peau et le cuir chevelu. Disponible en plaquettes et poudre fine.",
       ogTitle: 'Argile Ghassoul Marocain en Gros | Producteur Certifié',
       ogDescription:
         'Rhassoul minéral naturel pour soins corps et cheveux. Pouvoir absorbant et reminéralisant exceptionnel. Export direct carrières du Maroc.',

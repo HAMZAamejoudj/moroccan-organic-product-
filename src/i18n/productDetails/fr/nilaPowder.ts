@@ -5,7 +5,7 @@ export const nilaPowder: ProductDetailItem = {
     seo: {
       title: "Poudre de Nila Bleue du Maroc en Gros | Minéral Saharien",
       description:
-        "Poudre de nila bleue 100% naturelle du Sahara marocain en gros. Éclaircit le teint et estompe les taches brunes. Vrac et pots cosmétiques.",
+        "Achetez en gros. Poudre de nila bleue 100% naturelle du Sahara marocain en gros. Éclaircit le teint et estompe les taches brunes. Vrac et pots cosmétiques.",
       ogTitle: 'Poudre de Nila Bleu Pur en Gros | Fournisseur Direct Maroc',
       ogDescription:
         'Poudre minérale et végétale de Nila bleu authentique du Sahara. Réduit les taches pigmentaires, unifie le teint, fournisseur B2B export mondial.',

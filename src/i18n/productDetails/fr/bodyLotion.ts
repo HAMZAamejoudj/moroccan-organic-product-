@@ -2,7 +2,7 @@ import type { ProductDetailItem } from '../types';
 
 export const bodyLotion: ProductDetailItem = {
     slug: "body-lotion",
-    seo: { title: "Lait Corporel en Gros | Soin Corps Marocain Marque Blanche", description: "Lait corporel marque blanche en flacons blancs de 100 ml avec pompe ou spray. Gros dès 50 pièces pour spas, boutiques et marques de beauté.", ogTitle: "Lait Corporel en Gros | Fournisseur Marque Blanche", ogDescription: "Lait corporel prêt à marquer en flacons blancs de 100 ml, produit au Maroc. Vrac, détail et marque blanche dès 50 pièces." },
+    seo: { title: "Lait Corporel en Gros | Soin Corps Marocain Marque Blanche", description: "Achetez en gros. Lait corporel marque blanche en flacons blancs de 100 ml avec pompe ou spray. Gros dès 50 pièces pour spas, boutiques et marques de beauté.", ogTitle: "Lait Corporel en Gros | Fournisseur Marque Blanche", ogDescription: "Lait corporel prêt à marquer en flacons blancs de 100 ml, produit au Maroc. Vrac, détail et marque blanche dès 50 pièces." },
     intro: { title: "Lait Corporel — Gros et Marque Blanche", lead: "Un lait corporel léger pour l’usage quotidien, conditionné en flacons blancs de 100 ml avec pompe ou spray. Nous remplissons, bouchons et étiquetons les flacons pour vous : votre marque lance un soin du corps sans gérer sa propre production.", breadcrumbCurrent: "Lait Corporel", btnQuote: "Demander un devis lait corporel", btnSample: "Commander un échantillon" },
     image: { src: "/images/body-lotion-white-pump-bottles.webp", alt: "Rangées de flacons blancs à pompe de 100 ml pour lait corporel sur une table en inox", label: "Lait corporel" },
     facts: [

@@ -2,7 +2,7 @@ import type { ProductDetailItem } from '../types';
 
 export const bodyScrub: ProductDetailItem = {
     slug: "body-scrub",
-    seo: { title: "Body Scrub Wholesale | Private Label Moroccan Exfoliating Scrub", description: "Moroccan body scrub with a golden granular texture in black jars. Wholesale and private label from 50 pieces for spas, hammams and shops.", ogTitle: "Wholesale Body Scrub | Private Label Supplier", ogDescription: "Ready-to-brand exfoliating body scrub in jars from a Moroccan producer. Retail jars, bulk and private label from 50 pieces." },
+    seo: { title: "Body Scrub Wholesale | Private Label Moroccan Exfoliating Scrub", description: "Buy Moroccan body scrub with golden granular texture in black jars. Wholesale and private label from 50 pieces.", ogTitle: "Wholesale Body Scrub | Private Label Supplier", ogDescription: "Ready-to-brand exfoliating body scrub in jars from a Moroccan producer. Retail jars, bulk and private label from 50 pieces." },
     intro: { title: "Body Scrub — Wholesale & Private Label", lead: "Our body scrub is a golden, granular exfoliating scrub filled in black jars with screw lids. It suits spas, hammams, shops and brands that want a hands-on, spa-style scrub in their range.", breadcrumbCurrent: "Body Scrub", btnQuote: "Request Body Scrub Quote", btnSample: "Order a Sample" },
     image: { src: "/images/body-scrub-golden-jar.webp", alt: "Open black jar of golden granular body scrub next to a jar of grey mask", label: "Body scrub" },
     facts: [

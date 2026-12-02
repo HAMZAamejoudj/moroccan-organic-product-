@@ -2,7 +2,7 @@ import type { ProductDetailItem } from '../types';
 
 export const bodyScrub: ProductDetailItem = {
     slug: "body-scrub",
-    seo: { title: "Körperpeeling Großhandel | Private Label Marokkanisches Peeling", description: "Marokkanisches Körperpeeling mit goldener, körniger Textur in schwarzen Tiegeln. Großhandel und Private Label ab 50 Stück für Spas, Hammams und Shops.", ogTitle: "Körperpeeling im Großhandel | Private-Label-Lieferant", ogDescription: "Körperpeeling zum Branden in Tiegeln aus Marokko. Handelstiegel, Großgebinde und Private Label ab 50 Stück." },
+    seo: { title: "Körperpeeling Großhandel | Private Label Marokkanisches Peeling", description: "Jetzt kaufen: Marokkanisches Körperpeeling mit goldener, körniger Textur in schwarzen Tiegeln. Großhandel und Private Label ab 50 Stück für Spas, Hammams und Shops.", ogTitle: "Körperpeeling im Großhandel | Private-Label-Lieferant", ogDescription: "Körperpeeling zum Branden in Tiegeln aus Marokko. Handelstiegel, Großgebinde und Private Label ab 50 Stück." },
     intro: { title: "Körperpeeling — Großhandel & Private Label", lead: "Unser Körperpeeling ist ein goldenes, körniges Peeling, abgefüllt in schwarze Tiegel mit Schraubdeckel. Es passt zu Spas, Hammams, Shops und Marken, die ein Spa-Peeling in ihrem Sortiment wollen.", breadcrumbCurrent: "Körperpeeling", btnQuote: "Angebot für Körperpeeling anfragen", btnSample: "Muster bestellen" },
     image: { src: "/images/body-scrub-golden-jar.webp", alt: "Geöffneter schwarzer Tiegel mit goldenem, körnigem Körperpeeling neben einem Tiegel mit grauer Maske", label: "Körperpeeling" },
     facts: [

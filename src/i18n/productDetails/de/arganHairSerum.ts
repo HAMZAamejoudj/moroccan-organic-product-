@@ -5,7 +5,7 @@ export const arganHairSerum: ProductDetailItem = {
     seo: {
       title: "Argan-Haarserum Großhandel | Marokkanische Haarpflege",
       description:
-        "Reines Argan-Haarserum im B2B-Großhandel. Schützt vor Hitze, bändigt Frizz und verleiht Glanz. Eigene Kosmetikmarke ab 50 Stück.",
+        "Jetzt kaufen: Reines Argan-Haarserum im B2B-Großhandel. Schützt vor Hitze, bändigt Frizz und verleiht Glanz. Eigene Kosmetikmarke ab 50 Stück.",
       ogTitle: 'Argan Haarserum Großhandel | Private Label Marokko',
       ogDescription:
         'Erstklassiges Argan Haarserum aus Marokko. Seidiger Glanz, Hitzeschutz, Anti-Frizz. Fassware und individuelle Markenabfüllung.',

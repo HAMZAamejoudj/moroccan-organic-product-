@@ -5,7 +5,7 @@ export const tbrimaPowder: ProductDetailItem = {
     seo: {
       title: "Marokkanisches Tbrima-Kräuterpulver Großhandel | Hammam",
       description:
-        "Traditionelle marokkanische Tbrima-Kräutermischung mit 14 Kräutern im Großhandel. Verfeinert das Hautbild für Hammam-Rituale. Bulk-Lieferung.",
+        "Jetzt kaufen: Traditionelle marokkanische Tbrima-Kräutermischung mit 14 Kräutern im Großhandel. Verfeinert das Hautbild für Hammam-Rituale. Bulk-Lieferung.",
       ogTitle: 'Marokkanische Tbrima 14-Kräuter Pulver Großhandel | B2B Spa-Lieferant',
       ogDescription:
         'Traditionelle Kräuterpackung für straffe, reine Haut im marokkanischen Hammam. Rose, Lavendel, Rosmarin und weißes Henna. Direktexport Marokko.',

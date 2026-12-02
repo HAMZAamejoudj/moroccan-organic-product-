@@ -5,7 +5,7 @@ export const tbrimaPowder: ProductDetailItem = {
     seo: {
       title: "Tbrima Marocaine en Gros | Mélange d'Herbes de Hammam",
       description:
-        "Tbrima traditionnelle aux 14 plantes du Maroc en gros : romarin, lavande et pétales de rose pour gommage corporel. Vrac et marque blanche.",
+        "Achetez en gros. Tbrima traditionnelle aux 14 plantes du Maroc en gros : romarin, lavande et pétales de rose pour gommage corporel. Vrac et marque blanche.",
       ogTitle: 'Tbrima Marocaine en Gros | Mélange Détox Hammam 14 Herbes',
       ogDescription:
         'Véritable mélange traditionnel Tbrima pour soins corporels et rituels de mariée marocains. Actifs purifiants et raffermissants, export B2B direct.',

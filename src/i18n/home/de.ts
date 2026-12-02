@@ -4,7 +4,7 @@ export const deHome: HomeDictionary = {
   seo: {
     title: "Marokkanische Bio-Produkte | Arganöl Großhandel & Pflege",
     description:
-      "Marokkanischer Bio-Hersteller: Arganöl in Großgebinden, Kaktusfeigenkernöl, schwarze Seife und Private Label Kosmetik ab 50 Stück.",
+      "Jetzt kaufen: Marokkanischer Bio-Hersteller: Arganöl in Großgebinden, Kaktusfeigenkernöl, schwarze Seife und Private Label Kosmetik ab 50 Stück.",
     ogTitle: 'Großhandel Marokkanische Bio-Produkte | Reine Öle & Naturkosmetik',
     ogDescription:
       'Reines Arganöl im Großhandel, Kaktusfeigenkernöl und Private-Label-Kosmetikherstellung direkt aus Marrakesch. Musterversand und weltweite Ausfuhr.',

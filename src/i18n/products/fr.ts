@@ -4,7 +4,7 @@ export const frProductsCatalog: ProductsCatalogDictionary = {
   seo: {
     title: "Catalogue Huiles & Cosmétiques Bio Marocains en Gros",
     description:
-      "Fournisseur en gros de produits cosmétiques marocains : huile d'argan, huile de pépins de figue de barbarie, savon noir et rhassoul certifiés.",
+      "Achetez en gros. Fournisseur en gros de produits cosmétiques marocains : huile d'argan, huile de pépins de figue de barbarie, savon noir et rhassoul certifiés.",
     ogTitle: "Huiles Cosmétiques & Produits de Beauté Marocains en Gros",
     ogDescription:
       "Huile d'argan en vrac, huile de pépins de figue de barbarie et rituels traditionnels de hammam marocain pour laboratoires, marques et distributeurs.",
@@ -122,7 +122,7 @@ export const frArganOil: ArganOilDictionary = {
   seo: {
     title: "Huile d'Argan en Vrac du Maroc | Qualité Cosmétique Pure Grossiste",
     description:
-      "Huile d'argan cosmétique pure pressée à froid en vrac, directe du producteur au Maroc. Bidons et fûts de 1 L à 200 L, certificats d'analyse COA et expédition mondiale.",
+      "Achetez en gros. Huile d'argan cosmétique pure pressée à froid en vrac, directe du producteur au Maroc. Bidons et fûts de 1 L à 200 L, certificats d'analyse COA et expédition mondiale.",
     ogTitle: "Huile d'Argan en Vrac du Maroc | Qualité Cosmétique Grossiste",
     ogDescription:
       "Approvisionnement direct en huile d'argan cosmétique pressée à froid en bidons et fûts pour laboratoires, marques et distributeurs internationaux.",
@@ -221,7 +221,7 @@ export const frPricklyPear: PricklyPearDictionary = {
   seo: {
     title: 'Huile de Pépins de Figue de Barbarie en Vrac Maroc | Grossiste Huile de Cactus Pure',
     description:
-      'Huile de pépins de figue de barbarie du Maroc 100% pure et pressée à froid en vrac. Riche en vitamine E, certifiée biologique avec analyses de lot et documents d export.',
+      'Achetez en gros. Huile de pépins de figue de barbarie du Maroc 100% pure et pressée à froid en vrac. Riche en vitamine E, certifiée biologique avec analyses de lot et documents d export.',
     ogTitle: 'Huile de Pépins de Figue de Barbarie en Vrac Maroc | Grossiste',
     ogDescription:
       "Huile de cactus marocaine pure pressée à froid en vrac et flacons compte-gouttes pour marques et fabricants de cosmétiques d'exception.",

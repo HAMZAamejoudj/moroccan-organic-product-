@@ -2,7 +2,7 @@ import type { ProductDetailItem } from '../types';
 
 export const bodyLotion: ProductDetailItem = {
     slug: "body-lotion",
-    seo: { title: "Body Lotion Wholesale | Private Label Moroccan Body Care", description: "Private label body lotion in white 100 ml bottles with pump or spray. Wholesale from 50 pieces for spas, shops and beauty brands.", ogTitle: "Wholesale Body Lotion | Private Label Supplier", ogDescription: "Ready-to-brand body lotion in white 100 ml bottles from a Moroccan producer. Bulk, retail and private label from 50 pieces." },
+    seo: { title: "Body Lotion Wholesale | Private Label Moroccan Body Care", description: "Buy private label body lotion in white 100 ml pump or spray bottles. Wholesale from 50 pieces for spas, shops and brands.", ogTitle: "Wholesale Body Lotion | Private Label Supplier", ogDescription: "Ready-to-brand body lotion in white 100 ml bottles from a Moroccan producer. Bulk, retail and private label from 50 pieces." },
     intro: { title: "Body Lotion — Wholesale & Private Label", lead: "A light daily body lotion filled in white 100 ml bottles with a pump or spray collar. We fill, cap and label the bottles for you, so your brand can launch a body care product without running its own production.", breadcrumbCurrent: "Body Lotion", btnQuote: "Request Body Lotion Quote", btnSample: "Order a Sample" },
     image: { src: "/images/body-lotion-white-pump-bottles.webp", alt: "Rows of white 100 ml pump bottles for body lotion on a steel table", label: "Body lotion" },
     facts: [

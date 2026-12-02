@@ -5,7 +5,7 @@ export const arganBeardOil: ProductDetailItem = {
     seo: {
       title: "Huile à Barbe à l'Argan en Gros | Marque Blanche Maroc",
       description:
-        "Huile à barbe bio à l'huile d'argan et cèdre de l'Atlas en gros. Nourrit la barbe et adoucit la peau. Flacons personnalisés dès 50 pièces.",
+        "Achetez en gros. Huile à barbe bio à l'huile d'argan et cèdre de l'Atlas en gros. Nourrit la barbe et adoucit la peau. Flacons personnalisés dès 50 pièces.",
       ogTitle: 'Huile à Barbe Argan en Gros | Fabricant Marocain Marque Blanche',
       ogDescription:
         'Soin pour barbe naturel d’exception fabriqué au Maroc. Nourrit en profondeur, apaise les démangeaisons, disponible en vrac et flaconnage personnalisé.',

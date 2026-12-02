@@ -2,7 +2,7 @@ import type { ProductDetailItem } from '../types';
 
 export const nilaMask: ProductDetailItem = {
     slug: "nila-mask",
-    seo: { title: "Nila-Maske Großhandel | Marokkanische Gesichts- & Körpermaske", description: "Marokkanische Nila-Maske in 100-g-Tiegeln mit Aluminiumdeckel. Großhandel und Private Label ab 50 Stück, verkaufsfertig für Spas, Hammams und Shops.", ogTitle: "Marokkanische Nila-Maske im Großhandel | Private-Label-Lieferant", ogDescription: "Gebrauchsfertige Nila-Maske in 100-g-Tiegeln aus Marokko. Handelstiegel, Großgebinde und Private Label ab 50 Stück." },
+    seo: { title: "Nila-Maske Großhandel | Marokkanische Gesichts- & Körpermaske", description: "Jetzt kaufen: Marokkanische Nila-Maske in 100-g-Tiegeln mit Aluminiumdeckel. Großhandel und Private Label ab 50 Stück, verkaufsfertig für Spas, Hammams und Shops.", ogTitle: "Marokkanische Nila-Maske im Großhandel | Private-Label-Lieferant", ogDescription: "Gebrauchsfertige Nila-Maske in 100-g-Tiegeln aus Marokko. Handelstiegel, Großgebinde und Private Label ab 50 Stück." },
     intro: { title: "Marokkanische Nila-Maske — Großhandel & Private Label", lead: "Unsere Nila-Maske ist eine gebrauchsfertige blaugraue Maske auf Basis von traditionellem marokkanischem Nila, abgefüllt in 100-g-Tiegeln mit Aluminiumdeckel. Sie ist für Spas, Hammams, Shops und Marken gedacht, die ein fertiges Nila-Produkt statt loser Pulver wollen.", breadcrumbCurrent: "Nila-Maske", btnQuote: "Angebot für Nila-Maske anfragen", btnSample: "Muster bestellen" },
     image: { src: "/images/nila-mask-cream-texture-wooden-spatula.webp", alt: "Glatte blaugraue Nila-Maskencreme, mit einem Holzspatel gerührt", label: "Nila-Maske" },
     facts: [

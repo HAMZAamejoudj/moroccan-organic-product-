@@ -5,7 +5,7 @@ export const akerFassi: ProductDetailItem = {
     seo: {
       title: "Aker Fassi Authentique en Gros | Poudre de Coquelicot",
       description:
-        "Véritable Aker Fassi de Fès en gros. Pétales de coquelicot séchés et écorce de grenade pour soins et maquillage naturel. Vrac et marque blanche.",
+        "Achetez en gros. Véritable Aker Fassi de Fès en gros. Pétales de coquelicot séchés et écorce de grenade pour soins et maquillage naturel. Vrac et marque blanche.",
       ogTitle: 'Aker Fassi Pur en Gros | Poudre & Coupelles en Terre Cuite Maroc',
       ogDescription:
         'Véritable Aker Fassi marocain pour maquillage naturel et soins de teint. Disponible en poudre pure au kilo et en coupelles artisanales personnalisées.',

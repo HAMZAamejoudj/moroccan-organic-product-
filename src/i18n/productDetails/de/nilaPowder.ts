@@ -5,7 +5,7 @@ export const nilaPowder: ProductDetailItem = {
     seo: {
       title: "Blaues Nila-Pulver Großhandel | Marokkanisches Mineral",
       description:
-        "Natürliches blaues Nila-Pulver aus der marokkanischen Sahara im Großhandel. Klärt den Hautton und mildert Pigmentflecken. Kilos und Tiegel.",
+        "Jetzt kaufen: Natürliches blaues Nila-Pulver aus der marokkanischen Sahara im Großhandel. Klärt den Hautton und mildert Pigmentflecken. Kilos und Tiegel.",
       ogTitle: 'Blaues Nila Pulver Großhandel | Direktimport Marokko',
       ogDescription:
         'Authentisches marokkanisches Sahara-Nila zur natürlichen Hautaufhellung und Verfeinerung. Hochreines Kosmetikpigment im Großhandel.',

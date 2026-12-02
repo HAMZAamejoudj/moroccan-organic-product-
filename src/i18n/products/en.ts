@@ -4,7 +4,7 @@ export const enProductsCatalog: ProductsCatalogDictionary = {
   seo: {
     title: "Moroccan Cosmetic Oils & Beauty Catalog | Wholesale",
     description:
-      "Catalog of bulk Moroccan organic beauty products: pure argan oil, prickly pear seed oil, Moroccan black soap, ghassoul clay and private label.",
+      "Buy bulk Moroccan organic beauty products: pure argan oil, prickly pear seed oil, black soap, ghassoul clay and private label.",
     ogTitle: 'Moroccan Cosmetic Oils & Beauty Products Wholesale',
     ogDescription:
       'Bulk argan oil, prickly pear seed oil and traditional Moroccan hammam products for brands, formulators and distributors.',
@@ -122,7 +122,7 @@ export const enArganOil: ArganOilDictionary = {
   seo: {
     title: 'Bulk Argan Oil From Morocco | 100% Pure Cosmetic Grade Wholesale',
     description:
-      'Cold-pressed cosmetic argan oil in bulk from a Moroccan producer. Jerrycans and drums from 1 L to 200 L, batch COA, certified organic, fast worldwide shipping.',
+      'Buy cold-pressed cosmetic argan oil in bulk from a Moroccan producer. Jerrycans and drums from 1 L to 200 L, batch COA, certified organic.',
     ogTitle: 'Bulk Argan Oil From Morocco | Cosmetic Grade Wholesale',
     ogDescription:
       'Direct from Moroccan cooperatives: cold-pressed cosmetic argan oil in jerrycans and drums for brands and formulators.',
@@ -221,7 +221,7 @@ export const enPricklyPear: PricklyPearDictionary = {
   seo: {
     title: 'Bulk Prickly Pear Seed Oil Morocco | 100% Pure Cactus Seed Oil Wholesale',
     description:
-      'Pure cold-pressed Moroccan prickly pear seed oil in bulk & dropper bottles. Certified organic, high vitamin E, batch analysis & export documentation.',
+      'Buy pure cold-pressed Moroccan prickly pear seed oil in bulk & dropper bottles. Certified organic, batch analysis & export documents.',
     ogTitle: 'Bulk Prickly Pear Seed Oil Morocco | Wholesale Cactus Seed Oil',
     ogDescription:
       'Pure unrefined Moroccan prickly pear (cactus) seed oil in bulk and retail formats for cosmetics manufacturers and beauty brands.',

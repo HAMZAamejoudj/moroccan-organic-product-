@@ -5,7 +5,7 @@ export const arganBeardOil: ProductDetailItem = {
     seo: {
       title: "Argan-Bartöl Großhandel | Private Label Bartpflege",
       description:
-        "Bio-Argan-Bartöl mit Jojoba und Zedernholz im Großhandel. Pflegt Barthaare und spendet Feuchtigkeit. Abfüllung mit Ihrem Label ab 50 Stück.",
+        "Jetzt kaufen: Bio-Argan-Bartöl mit Jojoba und Zedernholz im Großhandel. Pflegt Barthaare und spendet Feuchtigkeit. Abfüllung mit Ihrem Label ab 50 Stück.",
       ogTitle: 'Argan Bartöl Großhandel | Private Label Hersteller Marokko',
       ogDescription:
         'Hochwertiges natürliches Bartöl direkt aus Marokko. Nährt Barthaar und Gesichtshaut, verhindert Juckreiz, maskuliner Holzduft.',

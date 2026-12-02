@@ -5,7 +5,7 @@ export const nilaPowder: ProductDetailItem = {
     seo: {
       title: "Authentic Blue Nila Powder Wholesale | Sahara Mineral",
       description:
-        "100% natural blue nila powder wholesale from the Moroccan Sahara. Brightens skin tone, reduces pigmentation and dark spots. Bulk kilos & jars.",
+        "Buy 100% natural blue Nila powder wholesale from the Moroccan Sahara. Bulk kilos & jars for masks and spa treatments.",
       ogTitle: 'Wholesale Moroccan Blue Nila Powder | Saharan Brightening Secret',
       ogDescription:
         'Pure Moroccan blue Nila powder for skin brightening, evening tone, and traditional hammam body treatments. Bulk wholesale supplier in Morocco.',

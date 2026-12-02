@@ -2,7 +2,7 @@ import type { ProductDetailItem } from '../types';
 
 export const nilaMask: ProductDetailItem = {
     slug: "nila-mask",
-    seo: { title: "Masque Nila en Gros | Masque Visage et Corps Marocain", description: "Masque Nila marocain en pots de 100 g avec couvercle aluminium. Gros et marque blanche dès 50 pièces, prêt à vendre pour spas, hammams et boutiques.", ogTitle: "Masque Nila Marocain en Gros | Fournisseur Marque Blanche", ogDescription: "Masque Nila prêt à l’emploi en pots de 100 g, produit au Maroc. Pots de détail, vrac et marque blanche dès 50 pièces." },
+    seo: { title: "Masque Nila en Gros | Masque Visage et Corps Marocain", description: "Achetez en gros. Masque Nila marocain en pots de 100 g avec couvercle aluminium. Gros et marque blanche dès 50 pièces, prêt à vendre pour spas, hammams et boutiques.", ogTitle: "Masque Nila Marocain en Gros | Fournisseur Marque Blanche", ogDescription: "Masque Nila prêt à l’emploi en pots de 100 g, produit au Maroc. Pots de détail, vrac et marque blanche dès 50 pièces." },
     intro: { title: "Masque Nila Marocain — Gros et Marque Blanche", lead: "Notre masque Nila est un masque gris-bleu prêt à l’emploi, à base de Nila marocain traditionnel, conditionné en pots de 100 g avec couvercle aluminium. Il est conçu pour les spas, hammams, boutiques et marques qui veulent un produit Nila fini plutôt qu’une poudre.", breadcrumbCurrent: "Masque Nila", btnQuote: "Demander un devis masque Nila", btnSample: "Commander un échantillon" },
     image: { src: "/images/nila-mask-cream-texture-wooden-spatula.webp", alt: "Crème de masque Nila bleu-gris lisse mélangée avec une spatule en bois", label: "Masque Nila" },
     facts: [

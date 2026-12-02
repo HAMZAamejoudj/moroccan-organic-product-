@@ -5,7 +5,7 @@ export const akerFassi: ProductDetailItem = {
     seo: {
       title: "Authentisches Aker Fassi Großhandel | Mohnblütenpulver",
       description:
-        "Reines marokkanisches Aker Fassi im Großhandel aus Fès. Wilde Mohnblüten und Granatapfelrinde für Naturkosmetik. Bulk & Private Label.",
+        "Jetzt kaufen: Reines marokkanisches Aker Fassi im Großhandel aus Fès. Wilde Mohnblüten und Granatapfelrinde für Naturkosmetik. Bulk & Private Label.",
       ogTitle: 'Echtes Aker Fassi Pulver Großhandel | Direktbezug Marokko',
       ogDescription:
         'Traditionelles marokkanisches Schönheitsgeheimnis für Wangen, Lippen & strahlenden Teint. 100% vegan, ohne synthetische Farbstoffe.',

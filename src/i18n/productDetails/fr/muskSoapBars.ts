@@ -2,7 +2,7 @@ import type { ProductDetailItem } from '../types';
 
 export const muskSoapBars: ProductDetailItem = {
     slug: "musk-soap-bars",
-    seo: { title: "Savon Musc en Gros | Pains de Savon Marocain Artisanal", description: "Pains de savon artisanal marocain au musc, emballés et étiquetés. Gros et marque blanche dès 50 pièces pour boutiques, spas et coffrets.", ogTitle: "Savon Musc Artisanal en Gros | Fournisseur Marque Blanche", ogDescription: "Savons artisanaux marocains emballés un à un et étiquetés. Lots de détail, cartons en vrac et marque blanche dès 50 pièces." },
+    seo: { title: "Savon Musc en Gros | Pains de Savon Marocain Artisanal", description: "Achetez en gros. Pains de savon artisanal marocain au musc, emballés et étiquetés. Gros et marque blanche dès 50 pièces pour boutiques, spas et coffrets.", ogTitle: "Savon Musc Artisanal en Gros | Fournisseur Marque Blanche", ogDescription: "Savons artisanaux marocains emballés un à un et étiquetés. Lots de détail, cartons en vrac et marque blanche dès 50 pièces." },
     intro: { title: "Savon Musc Artisanal — Gros et Marque Blanche", lead: "Nos pains de musc sont des savons marocains artisanaux, coupés à la main, emballés sous film transparent et attachés avec une étiquette. Ils conviennent aux boutiques de hammam, aux spas, aux coffrets cadeaux et aux marques qui veulent un savon traditionnel, d’aspect naturel, sous leur nom.", breadcrumbCurrent: "Savon Musc", btnQuote: "Demander un devis savon", btnSample: "Commander un échantillon" },
     image: { src: "/images/musk-soap-bars-bins.webp", alt: "Pains de savon marocain artisanal emballés sous film transparent avec étiquette sur un tissu", label: "Savon musc" },
     facts: [

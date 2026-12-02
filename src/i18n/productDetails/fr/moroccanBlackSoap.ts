@@ -5,7 +5,7 @@ export const moroccanBlackSoap: ProductDetailItem = {
     seo: {
       title: "Savon Noir Marocain en Gros | Savon Beldi Traditionnel",
       description:
-        "Véritable savon noir marocain à l'huile d'olive en gros. Riche en vitamine E pour le gommage au hammam. Fûts et seaux pour spas et marques.",
+        "Achetez en gros. Véritable savon noir marocain à l'huile d'olive en gros. Riche en vitamine E pour le gommage au hammam. Fûts et seaux pour spas et marques.",
       ogTitle: 'Savon Noir Marocain Beldi en Gros | Producteur Direct Maroc',
       ogDescription:
         'Authentique pâte de savon noir marocain pour hammam et gommage corporel. Enrichi à l’huile d’argan ou eucalyptus. Vente en gros export mondial.',

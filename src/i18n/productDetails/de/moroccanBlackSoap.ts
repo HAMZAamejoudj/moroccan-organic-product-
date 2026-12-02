@@ -5,7 +5,7 @@ export const moroccanBlackSoap: ProductDetailItem = {
     seo: {
       title: "Schwarze Marokkanische Seife Großhandel | Savon Beldi",
       description:
-        "Traditionelle marokkanische schwarze Seife aus Olivenöl im B2B-Großhandel. Reich an Vitamin E für sanftes Peeling. Eimer und Bulkware.",
+        "Jetzt kaufen: Traditionelle marokkanische schwarze Seife aus Olivenöl im B2B-Großhandel. Reich an Vitamin E für sanftes Peeling. Eimer und Bulkware.",
       ogTitle: 'Marokkanische Schwarze Seife Großhandel | Direktexport Marokko',
       ogDescription:
         'Authentische marokkanische Peeling-Seifenpaste für Hammam & Spa. Angereichert mit Eukalyptus oder Arganöl. Weltweiter Großhandelsexport.',

@@ -5,7 +5,7 @@ export const ghassoulClay: ProductDetailItem = {
     seo: {
       title: "Moroccan Ghassoul Clay Wholesale | Pure Atlas Rhassoul",
       description:
-        "Authentic volcanic ghassoul clay wholesale from the Atlas Mountains. Cleanses and detoxifies skin and hair. Available in flakes and fine powder.",
+        "Buy authentic ghassoul clay wholesale from the Atlas Mountains, for skin and hair masks. Available in flakes and fine powder.",
       ogTitle: 'Wholesale Moroccan Ghassoul Clay (Rhassoul) | Bulk Supplier',
       ogDescription:
         '100% natural Atlas mountain mineral clay for facial masks, body wraps, and hair care. Certified organic wholesale supplier in Morocco.',

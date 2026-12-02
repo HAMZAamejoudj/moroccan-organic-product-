@@ -5,7 +5,7 @@ export const arganBeardOil: ProductDetailItem = {
     seo: {
       title: "Argan Beard Oil Wholesale | Moroccan Private Label Care",
       description:
-        "Wholesale organic argan beard oil enriched with jojoba and cedarwood. Softens facial hair and nourishes skin. Custom bottling from 50 units.",
+        "Buy wholesale organic argan beard oil with jojoba and cedarwood. Softens facial hair. Custom bottling from 50 units.",
       ogTitle: 'Wholesale Argan Beard Oil | Private Label Supplier',
       ogDescription:
         'Premium natural beard oil made in Morocco. Nourishes facial hair, prevents beard itch, bulk and custom private label packaging.',

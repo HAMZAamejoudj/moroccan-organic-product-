@@ -4,7 +4,7 @@ export const deProductsCatalog: ProductsCatalogDictionary = {
   seo: {
     title: "Marokkanische Naturkosmetik & Öle | Großhandelskatalog",
     description:
-      "Katalog für marokkanische Bio-Kosmetik: Arganöl in Großgebinden, Kaktusfeigenkernöl, schwarze Seife, Ghassoul und Private Label Produkte.",
+      "Jetzt kaufen: Katalog für marokkanische Bio-Kosmetik: Arganöl in Großgebinden, Kaktusfeigenkernöl, schwarze Seife, Ghassoul und Private Label Produkte.",
     ogTitle: 'Marokkanische Kosmetiköle & Schönheitsprodukte Großhandel',
     ogDescription:
       'Reines Arganöl im Fass, Kaktusfeigenkernöl und authentische marokkanische Hammam-Pflegeprodukte für Kosmetiklabore, Marken und Händler.',
@@ -122,7 +122,7 @@ export const deArganOil: ArganOilDictionary = {
   seo: {
     title: 'Arganöl Großhandel Marokko | Reines Kosmetik-Arganöl im Fass & Kanister',
     description:
-      'Kaltgepresstes kosmetisches Arganöl im Großhandel direkt vom marokkanischen Hersteller. Kanister und Fässer von 1 L bis 200 L, Chargenanalysen, COA und weltweiter Versand.',
+      'Jetzt kaufen: Kaltgepresstes kosmetisches Arganöl im Großhandel direkt vom marokkanischen Hersteller. Kanister und Fässer von 1 L bis 200 L, Chargenanalysen, COA und weltweiter Versand.',
     ogTitle: 'Arganöl Großhandel Marokko | Kosmetikqualität im Bulk',
     ogDescription:
       'Direktbezug von marokkanischen Erzeugern: Kaltgepresstes kosmetisches Arganöl in Kanistern und Fässern für Kosmetikhersteller und Marken.',
@@ -221,7 +221,7 @@ export const dePricklyPear: PricklyPearDictionary = {
   seo: {
     title: 'Kaktusfeigenkernöl Großhandel Marokko | 100% Reines Kaktusöl Bulk',
     description:
-      'Reines kaltgepresstes Kaktusfeigenkernöl aus Marokko im Großhandel & Pipettenflaschen. Reich an Vitamin E, bio-zertifiziert mit Chargenprüfbericht und Exportpapieren.',
+      'Jetzt kaufen: Reines kaltgepresstes Kaktusfeigenkernöl aus Marokko im Großhandel & Pipettenflaschen. Reich an Vitamin E, bio-zertifiziert mit Chargenprüfbericht und Exportpapieren.',
     ogTitle: 'Kaktusfeigenkernöl Großhandel Marokko | Reines Kaktusöl',
     ogDescription:
       'Erstklassiges marokkanisches Kaktusfeigenkernöl kaltgepresst im Großgebinde und Pipettenflaschen für anspruchsvolle Naturkosmetikmarken.',

@@ -4,7 +4,7 @@ export const enHome: HomeDictionary = {
   seo: {
     title: 'Wholesale Moroccan Beauty Products | Natural oils & skincare',
     description:
-      'Wholesale Moroccan beauty products: argan oil, prickly pear seed oil, Nila and black soap. Bulk, private label and worldwide export.',
+      'Buy wholesale Moroccan beauty products: argan oil, prickly pear seed oil, Nila and black soap. Bulk, private label and worldwide export.',
     ogTitle: 'Wholesale Moroccan Beauty Products | Natural oils & skincare',
     ogDescription:
       'Wholesale Moroccan beauty products: argan oil, prickly pear seed oil, Nila and black soap. Bulk, private label and worldwide export.',
