@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import type { Locale } from '@/i18n';
 import { getContactDictionary } from '@/i18n/contact';
 import { CheckCircle2, AlertCircle } from '@/components/Icons';
+import { submitToWeb3Forms } from '@/lib/web3forms';
 
 interface ContactFormProps {
   source?: string;
@@ -57,24 +58,17 @@ export default function ContactForm({
     setStatus({ type: 'sending', message: dict.sendingBtn });
 
     try {
-      const response = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          contactName: formData.fullName,
-          contactPhone: formData.phone,
-          contactEmail: formData.email,
-          contactCompany: formData.company,
-          contactSubject: formData.subject,
-          contactInterest: formData.subject,
-          contactMessage: formData.message,
-          contactSource: source,
-        }),
+      const result = await submitToWeb3Forms({
+        name: formData.fullName,
+        phone: formData.phone,
+        email: formData.email,
+        company: formData.company,
+        interest: formData.subject,
+        message: formData.message,
+        source,
       });
 
-      const result = await response.json();
-
-      if (response.ok && (result.type === 'message' || result.type === 'success')) {
+      if (result.ok) {
         setStatus({
           type: 'success',
           message: dict.successMessage,
@@ -91,7 +85,7 @@ export default function ContactForm({
       } else {
         setStatus({
           type: 'error',
-          message: result.text || dict.errorMessage,
+          message: result.message || dict.errorMessage,
         });
       }
     } catch {

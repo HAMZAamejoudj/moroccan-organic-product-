@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from 'react';
+import { submitToWeb3Forms } from '@/lib/web3forms';
 
 interface QuoteFormProps {
   source: string;
@@ -49,18 +50,23 @@ export default function QuoteForm({ source, interests, variant = 'full' }: Quote
     setStatus({ type: 'sending', message: 'Sending...' });
 
     try {
-      const response = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...formData, contactSource: source }),
+      const result = await submitToWeb3Forms({
+        name: formData.contactName,
+        company: formData.contactCompany,
+        email: formData.contactEmail,
+        country: formData.contactCountry,
+        phone: formData.contactWhatsapp,
+        interest: formData.contactInterest,
+        quantity: formData.contactQuantity,
+        message: formData.contactMessage,
+        source,
       });
-      const result = await response.json();
 
-      if (response.ok && result.type === 'message') {
-        setStatus({ type: 'success', message: result.text || 'Thank you. We will get back to you.' });
+      if (result.ok) {
+        setStatus({ type: 'success', message: 'Thank you. We will get back to you.' });
         setFormData(emptyForm);
       } else {
-        setStatus({ type: 'error', message: result.text || 'An error occurred. Please try again.' });
+        setStatus({ type: 'error', message: result.message || 'An error occurred. Please try again.' });
       }
     } catch {
       setStatus({ type: 'error', message: 'Sorry, no connection at the moment. Please try again.' });
