@@ -17,9 +17,22 @@ interface CardGridProps {
   priorityFirst?: boolean;
   /** Desktop column count (default 2). */
   columns?: 2 | 3 | 4;
+  /** Use non-heading titles (home page grid). */
+  plainTitles?: boolean;
 }
 
-export function ProductCard({ card, showMedia, priority = false }: { card: CardData; showMedia: boolean; priority?: boolean }) {
+export function ProductCard({
+  card,
+  showMedia,
+  priority = false,
+  plainTitle = false,
+}: {
+  card: CardData;
+  showMedia: boolean;
+  priority?: boolean;
+  /** Render the title as a styled div instead of an h3 (keeps long card grids from flooding the heading outline). */
+  plainTitle?: boolean;
+}) {
   const hasPhoto = Boolean(card.slot && slotVisible(card.slot.src));
   return (
     <article className="mop-card">
@@ -38,7 +51,7 @@ export function ProductCard({ card, showMedia, priority = false }: { card: CardD
         </div>
       )}
       <div className="mop-card__body">
-        <h3 className="mop-h3">{card.title}</h3>
+        {plainTitle ? <div className="mop-h3">{card.title}</div> : <h3 className="mop-h3">{card.title}</h3>}
         <p>{card.text}</p>
         {card.href && card.linkLabel && (
           <Link className="mop-card__link" href={card.href}>
@@ -50,7 +63,7 @@ export function ProductCard({ card, showMedia, priority = false }: { card: CardD
   );
 }
 
-export default function CardGrid({ cards, priorityFirst = false, columns = 2 }: CardGridProps) {
+export default function CardGrid({ cards, priorityFirst = false, columns = 2, plainTitles = false }: CardGridProps) {
   // Reserve the 4:3 media area only when at least one card has a visible photo, so rows stay aligned.
   const showMedia = cards.some((card) => card.slot && slotVisible(card.slot.src));
   let firstPhotoUsed = false;
@@ -61,7 +74,7 @@ export default function CardGrid({ cards, priorityFirst = false, columns = 2 }: 
         const hasPhoto = Boolean(card.slot && slotVisible(card.slot.src));
         const priority = priorityFirst && hasPhoto && !firstPhotoUsed;
         if (priority) firstPhotoUsed = true;
-        return <ProductCard key={card.title} card={card} showMedia={showMedia} priority={priority} />;
+        return <ProductCard key={card.title} card={card} showMedia={showMedia} priority={priority} plainTitle={plainTitles} />;
       })}
     </div>
   );

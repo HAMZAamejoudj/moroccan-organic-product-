@@ -177,7 +177,7 @@ export default function HomeView({ locale }: HomeViewProps) {
 
         {/* Bestsellers Section */}
         <Section title={dict.bestsellers.title}>
-          <CardGrid cards={bestsellers} columns={4} priorityFirst />
+          <CardGrid cards={bestsellers} columns={4} priorityFirst plainTitles />
           <div className="mop-actions">
             <Button href="/products" variant="secondary">
               {dict.bestsellers.btnViewAll}
