@@ -1,4 +1,6 @@
 import Link from 'next/link';
+import PhotoSlot from './PhotoSlot';
+import { slotVisible } from '@/lib/images';
 
 export interface BuyCardData {
   name: string;
@@ -55,6 +57,7 @@ export interface LaunchCardData {
   name: string;
   text: string;
   tag: string;
+  image?: { src: string; alt: string };
 }
 
 /** Product cards in a 2x2 grid: large name, short text, a "From 50 pieces" tag. */
@@ -63,9 +66,22 @@ export function LaunchCards({ cards }: { cards: LaunchCardData[] }) {
     <div className="mop-launch">
       {cards.map((card) => (
         <article className="mop-launch-card" key={card.name}>
-          <h3 className="mop-launch-card__name">{card.name}</h3>
-          <p>{card.text}</p>
-          <span className="mop-tag">{card.tag}</span>
+          {card.image && slotVisible(card.image.src) && (
+            <div className="mop-launch-card__media">
+              <PhotoSlot
+                src={card.image.src}
+                alt={card.image.alt}
+                label={card.name}
+                ratio="4:3"
+                sizes="(max-width: 700px) 100vw, 540px"
+              />
+            </div>
+          )}
+          <div className="mop-launch-card__body">
+            <h3 className="mop-launch-card__name">{card.name}</h3>
+            <p>{card.text}</p>
+            <span className="mop-tag">{card.tag}</span>
+          </div>
         </article>
       ))}
     </div>

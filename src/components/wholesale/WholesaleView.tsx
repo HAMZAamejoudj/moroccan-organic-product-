@@ -15,7 +15,7 @@ import JsonLd from '@/components/site/JsonLd';
 import { slotVisible } from '@/lib/images';
 import { absoluteUrl, breadcrumbSchema, breadcrumbTrail, graph, organizationRef, organizationSchema } from '@/lib/schema';
 
-const CONTAINERS_PHOTO = '/images/bulk-containers.webp';
+const CONTAINERS_PHOTO = '/images/wholesale-argan-oil-5l-jerrycans-bulk.webp';
 
 interface WholesaleViewProps {
   locale: Locale;

@@ -18,8 +18,8 @@ export const akerFassi: ProductDetailItem = {
       btnSample: 'Order a Sample',
     },
     image: {
-      src: '/images/aker-fassi.jpg',
-      alt: 'Aker fassi deep crimson powder in a gold-lidded jar with dried rose petals',
+      src: '/images/product-aker-fassi-bulk-and-jar.webp',
+      alt: "Bulk red Aker Fassi powder in a bucket next to an open jar of Aker Fassi",
       label: 'Aker fassi',
     },
     facts: [

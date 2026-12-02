@@ -14,7 +14,7 @@ import JsonLd from '@/components/site/JsonLd';
 import { photoExists, slotVisible } from '@/lib/images';
 import { absoluteUrl, breadcrumbSchema, breadcrumbTrail, graph, organizationRef, organizationSchema } from '@/lib/schema';
 
-const PHOTO = '/images/bulk-argan-drums-detail.jpg';
+const PHOTO = '/images/product-argan-oil-5l-jerrycans.webp';
 
 interface ArganOilViewProps {
   locale: Locale;

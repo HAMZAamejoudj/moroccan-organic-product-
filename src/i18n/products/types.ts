@@ -84,6 +84,15 @@ export interface ProductsCatalogDictionary {
       };
     };
   };
+  bodyCare: {
+    sectionTitle: string;
+    items: {
+      nilaMask: { title: string; text: string; imageAlt: string; imageLabel: string };
+      muskBars: { title: string; text: string; imageAlt: string; imageLabel: string };
+      bodyLotion: { title: string; text: string; imageAlt: string; imageLabel: string };
+      bodyScrub: { title: string; text: string; imageAlt: string; imageLabel: string };
+    };
+  };
   formatGuide: {
     sectionTitle: string;
     points: Array<{ strong: string; text: string }>;

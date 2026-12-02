@@ -1,0 +1,112 @@
+import type { BlogTranslation } from '../types';
+
+export const fr1: Record<string, BlogTranslation> = {
+  'how-to-spot-pure-argan-oil-b2b-buyers-guide': {
+    title: 'Comment reconnaître une huile d’argan pure : la checklist de l’acheteur professionnel',
+    description:
+      'Sept vérifications à faire avant de payer une commande d’huile d’argan en vrac : documents, tests sensoriels, analyses en laboratoire et signaux d’alerte.',
+    category: 'Guide d’achat',
+    excerpt:
+      'L’huile d’argan frelatée est courante et une belle étiquette ne prouve rien. Voici comment contrôler un lot en vrac avant qu’il n’arrive sur votre ligne de remplissage.',
+    imageAlt: 'Bidon de 5 litres et bouteille de 1 litre d’huile d’argan étiquetés avec numéro de lot et dates',
+    blocks: [
+      { type: 'p', text: 'L’huile d’argan est longue et laborieuse à produire : c’est donc une cible de choix pour la dilution avec des huiles végétales moins chères. Si vous achetez en vrac pour votre propre marque, un seul mauvais lot peut ruiner toute une production et votre réputation. La bonne nouvelle : la plupart des problèmes se détectent avec une routine courte et reproductible.' },
+      { type: 'h2', text: '1. Demandez d’abord les documents' },
+      { type: 'p', text: 'Un fournisseur sérieux envoie les documents avant même que vous les demandiez deux fois. Exigez au minimum un certificat d’analyse (COA) pour le lot exact que vous achetez, une fiche de données de sécurité, ainsi que le nom INCI et l’origine botanique de l’huile. Un COA générique, sans date ou sans numéro de lot est un signal d’alerte.' },
+      { type: 'ul', items: [
+        'Numéro de lot du COA identique à celui du contenant',
+        'Dates de production et de durabilité minimale',
+        'Profil en acides gras et valeurs physico-chimiques de base (indice d’acide, indice de peroxyde)',
+        'Nom et coordonnées du laboratoire émetteur',
+      ] },
+      { type: 'h2', text: '2. Lisez l’étiquette du contenant' },
+      { type: 'p', text: 'Chaque bidon ou fût doit porter le nom du produit, le volume, le numéro de lot et les dates. Un lot manuscrit ou absent rend la traçabilité impossible. Comparez l’étiquette aux documents à la réception, et non après avoir vidé le contenant.' },
+      { type: 'h2', text: '3. Fiez-vous à vos sens, mais pas uniquement' },
+      { type: 'p', text: 'L’huile d’argan cosmétique issue d’amandons non torréfiés a une odeur légère, légèrement noisettée, et une couleur or pâle. Elle doit être sèche au toucher et pénétrer sans film gras. Une forte odeur de grillé indique une huile alimentaire, et une huile inodore très fluide peut être diluée. Ces tests écartent seulement les problèmes évidents : un mélange habile peut les passer.' },
+      { type: 'h2', text: '4. Ne comptez pas sur le test du réfrigérateur' },
+      { type: 'p', text: 'On lit souvent que la vraie huile d’argan doit se figer au frais. En pratique, le comportement à basse température dépend du profil en acides gras, et de nombreuses huiles végétales font de même. Ce test n’apprend presque rien. Préférez les données de laboratoire.' },
+      { type: 'h2', text: '5. Envoyez un échantillon à un laboratoire indépendant' },
+      { type: 'p', text: 'Pour une première commande, payez une analyse indépendante. Le profil en acides gras par chromatographie en phase gazeuse est la méthode standard pour vérifier l’authenticité, et les laboratoires peuvent aussi analyser les stérols et les tocophérols. Comparez les résultats à la plage publiée pour l’huile d’argan et au COA du fournisseur. Répétez le test sur un lot pris au hasard toutes les quelques commandes.' },
+      { type: 'h2', text: '6. Testez le lot, pas seulement l’échantillon' },
+      { type: 'p', text: 'Un échantillon parfait suivi d’un lot en vrac différent est un grand classique. Demandez un échantillon de pré-expédition prélevé sur le lot réel, conservez un échantillon témoin de chaque livraison et inscrivez-y le numéro de lot. Si une réclamation arrive des mois plus tard, vous serez content de l’avoir fait.' },
+      { type: 'h2', text: '7. Surveillez le prix' },
+      { type: 'p', text: 'Le pressage des amandons donne très peu d’huile par kilo, et l’huile cosmétique pressée à froid a un vrai coût. Un prix très inférieur au marché pour une huile d’argan cosmétique certifiée signale généralement une dilution, une huile raffinée ou un vieux stock. Comparez des devis pour le même grade et le même conditionnement.' },
+      { type: 'h2', text: 'Checklist rapide avant de payer' },
+      { type: 'ol', items: [
+        'COA du lot exact, avec les coordonnées du laboratoire',
+        'Lot, date et volume imprimés sur chaque contenant',
+        'Échantillon issu du lot que vous allez recevoir',
+        'Analyse indépendante des acides gras sur la première commande',
+        'Échantillon témoin conservé pour chaque livraison',
+        'Cahier des charges écrit : grade cosmétique ou alimentaire, pressé à froid, amandons non torréfiés',
+      ] },
+      { type: 'p', text: 'Nous étiquetons chaque bidon avec son numéro de lot et ses dates et envoyons un échantillon avant toute commande en vrac. Si vous voulez comparer notre huile d’argan cosmétique à votre cahier des charges, demandez un échantillon et nos documents à jour.' },
+    ],
+  },
+  'cosmetic-vs-food-grade-argan-oil': {
+    title: 'Huile d’argan cosmétique ou alimentaire : quelle différence ?',
+    description:
+      'Les huiles d’argan cosmétique et culinaire viennent du même arbre mais ne sont pas fabriquées de la même façon. Torréfaction, usage et cahier des charges : ce qu’il faut acheter.',
+    category: 'Ingrédients',
+    excerpt:
+      'Même arbre, deux produits très différents. La torréfaction, la réglementation et l’usage final décident du grade qui convient à votre formule.',
+    imageAlt: 'Deux bidons étiquetés de 5 litres d’huile d’argan marocaine',
+    blocks: [
+      { type: 'p', text: 'Les deux huiles proviennent de l’amandon du fruit de l’arganier, mais le traitement des amandons avant pressage est différent. Acheter le mauvais grade est une erreur fréquente et coûteuse : mieux vaut comprendre la différence avant de commander.' },
+      { type: 'h2', text: 'L’huile d’argan cosmétique' },
+      { type: 'p', text: 'L’huile cosmétique est pressée à partir d’amandons non torréfiés. Sans torréfaction, l’odeur reste douce et la couleur pâle, ce qui convient à une huile visage, un sérum capillaire ou un produit corps. C’est le grade utilisé pour les soins de la peau, les soins capillaires, les savons et les huiles à barbe.' },
+      { type: 'h2', text: 'L’huile d’argan alimentaire (culinaire)' },
+      { type: 'p', text: 'L’huile culinaire est faite à partir d’amandons légèrement torréfiés. La torréfaction développe le goût de noisette grillée attendu sur du pain, en salade ou dans l’amlou. L’huile est plus foncée et l’arôme bien plus fort : elle convient mal à la plupart des formules cosmétiques.' },
+      { type: 'h2', text: 'Côte à côte' },
+      { type: 'ul', items: [
+        'Amandons : non torréfiés pour le cosmétique, torréfiés pour l’alimentaire',
+        'Odeur : douce et légère contre forte et grillée',
+        'Couleur : or pâle contre ambre plus profond',
+        'Usage : peau, cheveux, ongles et soins de la barbe contre alimentation et cuisine',
+        'Documentation : cahier des charges cosmétique et nom INCI contre dossier de sécurité alimentaire',
+      ] },
+      { type: 'h2', text: 'Peut-on utiliser l’huile alimentaire en cosmétique ?' },
+      { type: 'p', text: 'C’est techniquement possible, mais l’odeur entrera en conflit avec le parfum et peut réduire l’acceptation des clients. Cela modifie aussi votre dossier de conformité, car les produits cosmétiques doivent respecter la réglementation cosmétique du marché de vente. Achetez toujours le grade correspondant à l’usage final et indiquez-le par écrit sur votre bon de commande.' },
+      { type: 'h2', text: 'Ce qu’il faut dire à votre fournisseur' },
+      { type: 'ol', items: [
+        'L’usage final : cosmétique ou alimentaire',
+        'Si les amandons doivent être non torréfiés et l’huile pressée à froid',
+        'Les conditionnements voulus, des bouteilles de 1 L aux bidons de 25 L et fûts de 200 L',
+        'Les documents exigés pour votre marché cible',
+      ] },
+      { type: 'p', text: 'Nous fournissons de l’huile d’argan cosmétique pressée à froid, issue d’amandons non torréfiés, en bidons de 1 L, 5 L, 10 L et 25 L et en fûts de 200 L. Indiquez-nous votre usage final et nous confirmerons le bon grade et enverrons un échantillon.' },
+    ],
+  },
+  'how-argan-oil-is-made-in-morocco': {
+    title: 'Du fruit à la bouteille : comment l’huile d’argan cosmétique est fabriquée au Maroc',
+    description:
+      'Un regard étape par étape sur la production d’huile d’argan au Maroc : récolte, concassage, tri des amandons, pressage à froid, repos, filtration et remplissage.',
+    category: 'Production',
+    excerpt:
+      'Il faut beaucoup de fruits et beaucoup de mains pour faire un litre d’huile d’argan. Voici le parcours, étape par étape.',
+    imageAlt: 'Amandons d’argan pressés à froid pour obtenir de l’huile dans un atelier marocain',
+    blocks: [
+      { type: 'p', text: 'L’arganier pousse à l’état sauvage dans le sud-ouest du Maroc et son aire est protégée en réserve de biosphère. Transformer son fruit en huile cosmétique est un long processus avec de nombreuses étapes manuelles. Les connaître vous aide à poser de meilleures questions lors de l’audit d’un fournisseur.' },
+      { type: 'h2', text: '1. La récolte des fruits' },
+      { type: 'p', text: 'Les fruits mûrs de l’arganier sont ramassés au sol en été. La cueillette sur l’arbre est déconseillée car les fruits non mûrs diminuent la qualité. Après la collecte, la pulpe charnue est retirée et séchée.' },
+      { type: 'h2', text: '2. Le concassage de la noix' },
+      { type: 'p', text: 'Chaque noix contient une coque très dure abritant un à trois petits amandons. Le concassage se fait encore à la main dans de nombreuses coopératives, car les machines ont tendance à écraser les amandons. C’est l’étape la plus lente et la plus laborieuse de toute la chaîne.' },
+      { type: 'h2', text: '3. Le tri des amandons' },
+      { type: 'p', text: 'Les amandons sont triés pour retirer les fragments de coque, les moisissures et les morceaux abîmés. Pour l’huile cosmétique, ils restent crus. Pour l’huile culinaire, ils sont torréfiés à ce stade, ce qui constitue la principale différence entre les deux grades.' },
+      { type: 'h2', text: '4. Le pressage à froid' },
+      { type: 'p', text: 'Les amandons crus passent dans une presse qui extrait l’huile sans chaleur ajoutée ni solvants. Des températures basses protègent les tocophérols et autres composés délicats. Le rendement est modeste, ce qui explique en partie le prix élevé de la véritable huile d’argan.' },
+      { type: 'h2', text: '5. Repos et filtration' },
+      { type: 'p', text: 'L’huile fraîchement pressée est trouble. On la laisse décanter pour que les fines particules se déposent, puis on la filtre pour obtenir une huile claire et stable. Sauter cette étape provoque des dépôts dans les flacons finis.' },
+      { type: 'h2', text: '6. Remplissage, étiquetage et suivi des lots' },
+      { type: 'p', text: 'L’huile claire est conditionnée en bidons, fûts ou flacons. Chaque contenant reçoit une étiquette avec le numéro de lot et les dates, afin que toute réclamation soit rattachée à un seul pressage. C’est là que les bons fournisseurs se distinguent : la traçabilité est intégrée, pas ajoutée après coup.' },
+      { type: 'h2', text: 'Questions à poser à votre fournisseur' },
+      { type: 'ul', items: [
+        'Les amandons sont-ils crus (cosmétique) ou torréfiés (alimentaire) ?',
+        'L’huile est-elle pressée à froid, sans solvant ?',
+        'Combien de temps l’huile repose-t-elle avant le remplissage ?',
+        'Pouvez-vous rattacher chaque contenant à une date de pressage ?',
+      ] },
+      { type: 'p', text: 'Vous pouvez voir notre presse, nos cuves de repos et notre ligne de remplissage sur les photos de la page À propos, et nous répondons volontiers à vos questions de production avant toute commande.' },
+    ],
+  },
+};

@@ -15,9 +15,9 @@ import { slotVisible } from '@/lib/images';
 import { absoluteUrl, breadcrumbSchema, breadcrumbTrail, graph, organizationRef, organizationSchema } from '@/lib/schema';
 
 const PHOTOS = {
-  pressing: '/images/workshop-pressing.webp',
-  team: '/images/team-packing.webp',
-  filling: '/images/filling-labelling.webp',
+  pressing: '/images/about-press-machines.webp',
+  team: '/images/about-cartons-export.webp',
+  filling: '/images/about-jerrycans-labeled.webp',
 };
 
 interface AboutUsViewProps {

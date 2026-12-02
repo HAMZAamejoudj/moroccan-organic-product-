@@ -65,6 +65,22 @@ export interface HomeDictionary {
       imageLabel: string;
     }>;
   };
+  video: {
+    title: string;
+    text: string;
+    btnLabel: string;
+    /** Used for the player label and the VideoObject structured data (Google video results). */
+    name: string;
+    description: string;
+    posterAlt: string;
+  };
+  readyToSell: {
+    title: string;
+    lead: string;
+    bullets: string[];
+    btnLabel: string;
+    imageAlt: string;
+  };
   waysToBuy: {
     title: string;
     items: Array<{
@@ -86,6 +102,7 @@ export interface HomeDictionary {
     href: string;
   };
   bulkSupplier: {
+    imageAlt: string;
     title: string;
     lead: string;
     bullets: string[];

@@ -18,8 +18,8 @@ export const ghassoulClay: ProductDetailItem = {
       btnSample: 'طلب عينة تجريبية',
     },
     image: {
-      src: '/images/ghassoul-clay.jpg',
-      alt: 'صفائح طين الغاسول المغربي الخام المجفف بالشمس مع مسحوق بودرة في إناء خشبي',
+      src: '/images/product-ghassoul-mask-jar.webp',
+      alt: "علبة ماسك الغاسول 100 غ فوق سطح معدني",
       label: 'طين الغاسول المغربي الأصيل',
     },
     facts: [

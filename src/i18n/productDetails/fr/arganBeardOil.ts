@@ -18,8 +18,8 @@ export const arganBeardOil: ProductDetailItem = {
       btnSample: 'Commander un Échantillon',
     },
     image: {
-      src: '/images/argan-beard-oil.jpg',
-      alt: 'Flacon d’huile à barbe à l’argan avec peigne en bois et noix d’argan',
+      src: '/images/product-beard-oil-black-droppers.webp',
+      alt: "Rangées de flacons pipette noirs à collerette dorée prêts à être remplis",
       label: 'Huile à barbe argan',
     },
     facts: [

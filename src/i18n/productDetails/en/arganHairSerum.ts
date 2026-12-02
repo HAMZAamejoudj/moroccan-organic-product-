@@ -18,8 +18,8 @@ export const arganHairSerum: ProductDetailItem = {
       btnSample: 'Order a Sample',
     },
     image: {
-      src: '/images/argan-hair-serum.jpg',
-      alt: 'Argan hair serum bottle with raw argan nuts and green leaves',
+      src: '/images/product-hair-serum-droppers.webp',
+      alt: "Dropper bottles of hair serum labelled anti hair loss and multi-restorative serum",
       label: 'Argan hair serum',
     },
     facts: [

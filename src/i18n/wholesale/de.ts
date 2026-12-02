@@ -36,7 +36,7 @@ export const deWholesale: WholesaleDictionary = {
         text: 'die verkaufsfertige Flaschen für den Wiederverkauf oder professionelle Kabinenformate suchen.',
       },
     ],
-    imageAlt: 'Industriebehälter, Kanister und Fässer mit marokkanischem Arganöl bereit für den Großhandelsexport',
+    imageAlt: "Reihen etikettierter 5-Liter-Kanister marokkanisches Arganöl, bereit für den Großhandelsversand",
     imageLabel: 'Kanister und Fässer im Großgebinde',
   },
   formats: {

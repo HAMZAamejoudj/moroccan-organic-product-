@@ -4,7 +4,8 @@ import Button from '@/components/site/Button';
 import Section from '@/components/site/Section';
 import SectionStack from '@/components/site/SectionStack';
 import PageIntro from '@/components/site/PageIntro';
-import CardGrid, { type CardData } from '@/components/site/CardGrid';
+import { ProductCard, type CardData } from '@/components/site/CardGrid';
+import CatalogBrowser, { type CatalogItem } from './CatalogBrowser';
 import CtaBand from '@/components/site/CtaBand';
 import JsonLd from '@/components/site/JsonLd';
 import { absoluteUrl, breadcrumbSchema, breadcrumbTrail, graph, organizationRef } from '@/lib/schema';
@@ -17,6 +18,13 @@ function getLocalizedPath(path: string, locale: Locale): string {
   if (locale === 'en') return path;
   return `/${locale}${path}`;
 }
+
+const CATALOG_LABELS: Record<Locale, import('./CatalogBrowser').CatalogLabels> = {
+  en: { searchPlaceholder: 'Search products…', searchLabel: 'Search', categories: 'Categories', all: 'All products', noResults: 'No products match your search.', reset: 'Clear filters', productsWord: 'products' },
+  fr: { searchPlaceholder: 'Rechercher un produit…', searchLabel: 'Recherche', categories: 'Catégories', all: 'Tous les produits', noResults: 'Aucun produit ne correspond à votre recherche.', reset: 'Réinitialiser', productsWord: 'produits' },
+  ar: { searchPlaceholder: 'ابحث عن منتج…', searchLabel: 'بحث', categories: 'الفئات', all: 'كل المنتجات', noResults: 'لا توجد منتجات مطابقة لبحثك.', reset: 'مسح التصفية', productsWord: 'منتج' },
+  de: { searchPlaceholder: 'Produkte suchen…', searchLabel: 'Suche', categories: 'Kategorien', all: 'Alle Produkte', noResults: 'Keine Produkte gefunden.', reset: 'Filter zurücksetzen', productsWord: 'Produkte' },
+};
 
 const VIEW_PRODUCT_LABEL: Record<Locale, string> = {
   en: 'View product details',
@@ -43,6 +51,10 @@ export default function ProductsCatalogView({ locale }: ProductsCatalogViewProps
     { name: dict.traditional.items.akerFassi.title, path: getLocalizedPath('/products/aker-fassi', locale) },
     { name: dict.traditional.items.nila.title, path: getLocalizedPath('/products/nila-powder', locale) },
     { name: dict.traditional.items.tbrima.title, path: getLocalizedPath('/products/tbrima-powder', locale) },
+    { name: dict.bodyCare.items.nilaMask.title, path: getLocalizedPath('/products/nila-mask', locale) },
+    { name: dict.bodyCare.items.muskBars.title, path: getLocalizedPath('/products/musk-soap-bars', locale) },
+    { name: dict.bodyCare.items.bodyLotion.title, path: getLocalizedPath('/products/body-lotion', locale) },
+    { name: dict.bodyCare.items.bodyScrub.title, path: getLocalizedPath('/products/body-scrub', locale) },
   ];
 
   const cosmeticOils: CardData[] = [
@@ -52,7 +64,7 @@ export default function ProductsCatalogView({ locale }: ProductsCatalogViewProps
       href: getLocalizedPath('/products/argan-oil-bulk', locale),
       linkLabel: dict.cosmeticOils.items.argan.linkLabel,
       slot: {
-        src: '/images/argan-oil-bulk.jpg',
+        src: '/images/product-argan-oil-5l-jerrycans.webp',
         alt: dict.cosmeticOils.items.argan.imageAlt,
         label: dict.cosmeticOils.items.argan.imageLabel,
       },
@@ -63,7 +75,7 @@ export default function ProductsCatalogView({ locale }: ProductsCatalogViewProps
       href: getLocalizedPath('/products/prickly-pear-seed-oil-bulk', locale),
       linkLabel: dict.cosmeticOils.items.pricklyPear.linkLabel,
       slot: {
-        src: '/images/prickly-pear-seed-oil.jpg',
+        src: '/images/product-prickly-pear-seed-oil-5l-jerrycans.webp',
         alt: dict.cosmeticOils.items.pricklyPear.imageAlt,
         label: dict.cosmeticOils.items.pricklyPear.imageLabel,
       },
@@ -77,7 +89,7 @@ export default function ProductsCatalogView({ locale }: ProductsCatalogViewProps
       href: getLocalizedPath('/products/argan-hair-serum', locale),
       linkLabel: dict.readyToBrand.items.hairSerum.linkLabel,
       slot: {
-        src: '/images/argan-hair-serum.jpg',
+        src: '/images/product-hair-serum-droppers.webp',
         alt: dict.readyToBrand.items.hairSerum.imageAlt,
         label: dict.readyToBrand.items.hairSerum.imageLabel,
       },
@@ -88,7 +100,7 @@ export default function ProductsCatalogView({ locale }: ProductsCatalogViewProps
       href: getLocalizedPath('/products/argan-beard-oil', locale),
       linkLabel: dict.readyToBrand.items.beardOil.linkLabel,
       slot: {
-        src: '/images/argan-beard-oil.jpg',
+        src: '/images/product-beard-oil-black-droppers.webp',
         alt: dict.readyToBrand.items.beardOil.imageAlt,
         label: dict.readyToBrand.items.beardOil.imageLabel,
       },
@@ -102,7 +114,7 @@ export default function ProductsCatalogView({ locale }: ProductsCatalogViewProps
       href: getLocalizedPath('/products/moroccan-black-soap', locale),
       linkLabel: VIEW_PRODUCT_LABEL[locale],
       slot: {
-        src: '/images/moroccan-black-soap.jpg',
+        src: '/images/product-black-soap-beldi-jar.webp',
         alt: dict.traditional.items.blackSoap.imageAlt,
         label: dict.traditional.items.blackSoap.imageLabel,
       },
@@ -113,7 +125,7 @@ export default function ProductsCatalogView({ locale }: ProductsCatalogViewProps
       href: getLocalizedPath('/products/ghassoul-clay', locale),
       linkLabel: VIEW_PRODUCT_LABEL[locale],
       slot: {
-        src: '/images/ghassoul-clay.jpg',
+        src: '/images/product-ghassoul-mask-jar.webp',
         alt: dict.traditional.items.ghassoul.imageAlt,
         label: dict.traditional.items.ghassoul.imageLabel,
       },
@@ -124,7 +136,7 @@ export default function ProductsCatalogView({ locale }: ProductsCatalogViewProps
       href: getLocalizedPath('/products/aker-fassi', locale),
       linkLabel: VIEW_PRODUCT_LABEL[locale],
       slot: {
-        src: '/images/aker-fassi.jpg',
+        src: '/images/product-aker-fassi-bulk-and-jar.webp',
         alt: dict.traditional.items.akerFassi.imageAlt,
         label: dict.traditional.items.akerFassi.imageLabel,
       },
@@ -135,7 +147,7 @@ export default function ProductsCatalogView({ locale }: ProductsCatalogViewProps
       href: getLocalizedPath('/products/nila-powder', locale),
       linkLabel: VIEW_PRODUCT_LABEL[locale],
       slot: {
-        src: '/images/nila-powder.jpg',
+        src: '/images/product-nila-powder-bulk-and-jar.webp',
         alt: dict.traditional.items.nila.imageAlt,
         label: dict.traditional.items.nila.imageLabel,
       },
@@ -146,11 +158,73 @@ export default function ProductsCatalogView({ locale }: ProductsCatalogViewProps
       href: getLocalizedPath('/products/tbrima-powder', locale),
       linkLabel: VIEW_PRODUCT_LABEL[locale],
       slot: {
-        src: '/images/tbrima-powder.jpg',
+        src: '/images/product-tbrima-mask-jar.webp',
         alt: dict.traditional.items.tbrima.imageAlt,
         label: dict.traditional.items.tbrima.imageLabel,
       },
     },
+  ];
+
+  const bodyCare: CardData[] = [
+    {
+      title: dict.bodyCare.items.nilaMask.title,
+      text: dict.bodyCare.items.nilaMask.text,
+      href: getLocalizedPath('/products/nila-mask', locale),
+      linkLabel: VIEW_PRODUCT_LABEL[locale],
+      slot: {
+        src: '/images/nila-mask-cream-texture-wooden-spatula.webp',
+        alt: dict.bodyCare.items.nilaMask.imageAlt,
+        label: dict.bodyCare.items.nilaMask.imageLabel,
+      },
+    },
+    {
+      title: dict.bodyCare.items.muskBars.title,
+      text: dict.bodyCare.items.muskBars.text,
+      href: getLocalizedPath('/products/musk-soap-bars', locale),
+      linkLabel: VIEW_PRODUCT_LABEL[locale],
+      slot: {
+        src: '/images/musk-soap-bars-bins.webp',
+        alt: dict.bodyCare.items.muskBars.imageAlt,
+        label: dict.bodyCare.items.muskBars.imageLabel,
+      },
+    },
+    {
+      title: dict.bodyCare.items.bodyLotion.title,
+      text: dict.bodyCare.items.bodyLotion.text,
+      href: getLocalizedPath('/products/body-lotion', locale),
+      linkLabel: VIEW_PRODUCT_LABEL[locale],
+      slot: {
+        src: '/images/body-lotion-white-pump-bottles.webp',
+        alt: dict.bodyCare.items.bodyLotion.imageAlt,
+        label: dict.bodyCare.items.bodyLotion.imageLabel,
+      },
+    },
+    {
+      title: dict.bodyCare.items.bodyScrub.title,
+      text: dict.bodyCare.items.bodyScrub.text,
+      href: getLocalizedPath('/products/body-scrub', locale),
+      linkLabel: VIEW_PRODUCT_LABEL[locale],
+      slot: {
+        src: '/images/body-scrub-golden-jar.webp',
+        alt: dict.bodyCare.items.bodyScrub.imageAlt,
+        label: dict.bodyCare.items.bodyScrub.imageLabel,
+      },
+    },
+  ];
+
+  const showMedia = true;
+  const toItems = (category: string, cards: CardData[]): CatalogItem[] =>
+    cards.map((card) => ({
+      id: card.href ?? card.title,
+      category,
+      search: `${card.title} ${card.text}`,
+      node: <ProductCard card={card} showMedia={showMedia} />,
+    }));
+  const catalogItems: CatalogItem[] = [
+    ...toItems('oils', cosmeticOils),
+    ...toItems('brand', readyToBrand),
+    ...toItems('traditional', traditional),
+    ...toItems('body', bodyCare),
   ];
 
   const canonicalPath = getLocalizedPath('/products', locale);
@@ -186,16 +260,17 @@ export default function ProductsCatalogView({ locale }: ProductsCatalogViewProps
       />
 
       <SectionStack>
-        <Section title={dict.cosmeticOils.sectionTitle}>
-          <CardGrid cards={cosmeticOils} priorityFirst />
-        </Section>
-
-        <Section title={dict.readyToBrand.sectionTitle}>
-          <CardGrid cards={readyToBrand} />
-        </Section>
-
-        <Section title={dict.traditional.sectionTitle}>
-          <CardGrid cards={traditional} columns={3} />
+        <Section>
+          <CatalogBrowser
+            items={catalogItems}
+            categories={[
+              { id: 'oils', label: dict.cosmeticOils.sectionTitle },
+              { id: 'brand', label: dict.readyToBrand.sectionTitle },
+              { id: 'traditional', label: dict.traditional.sectionTitle },
+              { id: 'body', label: dict.bodyCare.sectionTitle },
+            ]}
+            labels={CATALOG_LABELS[locale]}
+          />
         </Section>
 
         <Section title={dict.formatGuide.sectionTitle} split>

@@ -18,8 +18,8 @@ export const ghassoulClay: ProductDetailItem = {
       btnSample: 'Muster bestellen',
     },
     image: {
-      src: '/images/ghassoul-clay.jpg',
-      alt: 'Sonnengereifte Ghassoul-Brocken und feines Tonerde-Pulver in Holzschale',
+      src: '/images/product-ghassoul-mask-jar.webp',
+      alt: "Tiegel mit Ghassoul-Maske, 100 g, auf einer Edelstahlfläche",
       label: 'Marokkanische Ghassoul Tonerde',
     },
     facts: [

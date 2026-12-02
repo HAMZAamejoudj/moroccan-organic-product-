@@ -18,8 +18,8 @@ export const nilaPowder: ProductDetailItem = {
       btnSample: 'Commander un Échantillon',
     },
     image: {
-      src: '/images/nila-powder.jpg',
-      alt: 'Bol en céramique rempli de poudre de nila bleu intense d’origine saharienne',
+      src: '/images/product-nila-powder-bulk-and-jar.webp',
+      alt: "Poudre de Nila bleue en vrac à côté d’un pot ouvert de poudre de Nila marocaine",
       label: 'Poudre de nila bleu du Sahara',
     },
     facts: [

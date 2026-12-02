@@ -18,8 +18,8 @@ export const moroccanBlackSoap: ProductDetailItem = {
       btnSample: 'طلب عينة تجريبية',
     },
     image: {
-      src: '/images/moroccan-black-soap.jpg',
-      alt: 'وعاء فخاري تقليدي يحتوي على معجون الصابون المغربي الأسود البلدي مع أغصان الزيتون',
+      src: '/images/product-black-soap-beldi-jar.webp',
+      alt: "علبة صابون بلدي أسود 200 غ مع نبتة خضراء في الخلفية",
       label: 'الصابون المغربي الأسود البلدي',
     },
     facts: [

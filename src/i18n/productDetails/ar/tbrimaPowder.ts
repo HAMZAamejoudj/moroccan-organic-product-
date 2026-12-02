@@ -18,8 +18,8 @@ export const tbrimaPowder: ProductDetailItem = {
       btnSample: 'طلب عينة تجريبية',
     },
     image: {
-      src: '/images/tbrima-powder.jpg',
-      alt: 'صحن خزفي تقليدي يحتوي على مسحوق خلطة التبريمة المغربية مع براعم الورد والخزامى',
+      src: '/images/product-tbrima-mask-jar.webp',
+      alt: "علبة ماسك التبريمة 100 غ بغطاء ألومنيوم فضي",
       label: 'التبريمة المغربية بـ 14 عشبة',
     },
     facts: [

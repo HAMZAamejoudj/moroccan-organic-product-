@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     images: [
       {
-        url: `${SITE_URL}/images/private-label-bottles.jpg`,
+        url: `${SITE_URL}/images/private-label-dropper-bottles.webp`,
         alt: dePrivateLabel.intro.imageAlt,
       },
     ],

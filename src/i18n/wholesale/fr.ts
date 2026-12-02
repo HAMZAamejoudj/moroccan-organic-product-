@@ -36,7 +36,7 @@ export const frWholesale: WholesaleDictionary = {
         text: 'recherchant des flacons prêts à la revente ou des formats cabine professionnels.',
       },
     ],
-    imageAlt: "Conteneurs industriels, bidons et fûts d'huile d'argan marocaine prêts pour l'exportation en gros",
+    imageAlt: "Rangées de bidons de 5 litres étiquetés d’huile d’argan marocaine prêts pour l’expédition en gros",
     imageLabel: 'Bidons et fûts en vrac',
   },
   formats: {

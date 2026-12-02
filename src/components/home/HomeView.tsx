@@ -9,6 +9,7 @@ import { BuyCards } from '@/components/site/InfoCards';
 import PhotoSlot from '@/components/site/PhotoSlot';
 import SpecSheet from '@/components/site/SpecSheet';
 import Steps from '@/components/site/Steps';
+import VideoShowcase from '@/components/site/VideoShowcase';
 import FaqList, { type FaqItem } from '@/components/site/FaqList';
 import CtaBand from '@/components/site/CtaBand';
 import Related from '@/components/site/Related';
@@ -46,7 +47,7 @@ export default function HomeView({ locale }: HomeViewProps) {
   const bestsellers: CardData[] = dict.bestsellers.items.map((item) => ({
     title: item.title,
     text: item.text,
-    href: item.href,
+    href: locale === 'en' ? item.href : `/${locale}${item.href}`,
     linkLabel: item.linkLabel,
     slot: {
       src: item.imageSrc,
@@ -129,7 +130,7 @@ export default function HomeView({ locale }: HomeViewProps) {
           <div className="mop-brand-split">
             <div className="mop-brand-split__media">
               <PhotoSlot
-                src="/images/workshop-filling.jpg"
+                src="/images/home-workshop-filling-machine.webp"
                 alt="Moroccan argan oil production workshop in Marrakech"
                 label="Workshop"
                 ratio="3:4"
@@ -189,6 +190,52 @@ export default function HomeView({ locale }: HomeViewProps) {
           <Steps items={steps} />
         </Section>
 
+        {/* Cold press video */}
+        <Section>
+          <VideoShowcase
+            src="/videos/prickly-pear-seed-oil-cold-pressing-morocco.mp4"
+            poster="/videos/prickly-pear-seed-oil-cold-pressing-morocco-poster.webp"
+            posterAlt={dict.video.posterAlt}
+            name={dict.video.name}
+            description={dict.video.description}
+            duration="PT22S"
+            uploadDate="2026-12-02"
+          >
+            <h2 className="mop-h2">{dict.video.title}</h2>
+            <p className="mop-lead">{dict.video.text}</p>
+            <div className="mop-actions">
+              <Button href="/products/prickly-pear-seed-oil-bulk">{dict.video.btnLabel}</Button>
+            </div>
+          </VideoShowcase>
+        </Section>
+
+        {/* Ready-to-sell bottles */}
+        <Section>
+          <div className="mop-brand-split">
+            <div className="mop-brand-split__media">
+              <PhotoSlot
+                src="/images/ready-to-sell-oils-glass-bottles.webp"
+                alt={dict.readyToSell.imageAlt}
+                label="Ready-to-sell oils"
+                ratio="4:5"
+                sizes="(max-width: 959px) 100vw, 480px"
+              />
+            </div>
+            <div className="mop-brand-split__copy">
+              <h2 className="mop-h2">{dict.readyToSell.title}</h2>
+              <p className="mop-lead">{dict.readyToSell.lead}</p>
+              <ul className="mop-list">
+                {dict.readyToSell.bullets.map((bullet) => (
+                  <li key={bullet}>{bullet}</li>
+                ))}
+              </ul>
+              <div className="mop-actions">
+                <Button href="/wholesale">{dict.readyToSell.btnLabel}</Button>
+              </div>
+            </div>
+          </div>
+        </Section>
+
         {/* Three Ways to Buy */}
         <Section title={dict.waysToBuy.title}>
           <BuyCards cards={dict.waysToBuy.items} />
@@ -238,7 +285,23 @@ export default function HomeView({ locale }: HomeViewProps) {
 
       <SectionStack>
         {/* Bulk Supplier Section */}
-        <Section title={dict.bulkSupplier.title} split>
+        <Section
+          split
+          head={
+            <>
+              <h2 className="mop-h2">{dict.bulkSupplier.title}</h2>
+              <div className="mop-split12__photo">
+                <PhotoSlot
+                  src="/images/bulk-argan-oil-5l-jerrycan-1l-bottle.webp"
+                  alt={dict.bulkSupplier.imageAlt}
+                  label="Bulk oil"
+                  ratio="3:4"
+                  sizes="(max-width: 899px) 100vw, 400px"
+                />
+              </div>
+            </>
+          }
+        >
           <div>
             <p>{dict.bulkSupplier.lead}</p>
             <ul className="mop-list">

@@ -6,6 +6,10 @@ export const ALL_PRODUCT_SLUGS = [
   'aker-fassi',
   'nila-powder',
   'tbrima-powder',
+  'nila-mask',
+  'musk-soap-bars',
+  'body-lotion',
+  'body-scrub',
 ] as const;
 
 export type ProductDetailSlug = (typeof ALL_PRODUCT_SLUGS)[number];

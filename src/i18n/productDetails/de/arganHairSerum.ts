@@ -18,8 +18,8 @@ export const arganHairSerum: ProductDetailItem = {
       btnSample: 'Muster anfordern',
     },
     image: {
-      src: '/images/argan-hair-serum.jpg',
-      alt: 'Argan Haarserum Flasche mit natürlichen Argannüssen und grünen Blättern',
+      src: '/images/product-hair-serum-droppers.webp',
+      alt: "Pipettenflaschen mit Haarserum, beschriftet als Anti-Haarausfall und Multi-Repair-Serum",
       label: 'Argan Haarserum',
     },
     facts: [

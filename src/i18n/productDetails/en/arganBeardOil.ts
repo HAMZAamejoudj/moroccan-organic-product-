@@ -18,8 +18,8 @@ export const arganBeardOil: ProductDetailItem = {
       btnSample: 'Order a Sample',
     },
     image: {
-      src: '/images/argan-beard-oil.jpg',
-      alt: 'Argan beard oil bottle with wooden beard comb and argan nuts',
+      src: '/images/product-beard-oil-black-droppers.webp',
+      alt: "Rows of black dropper bottles with gold collars ready for filling",
       label: 'Argan beard oil',
     },
     facts: [

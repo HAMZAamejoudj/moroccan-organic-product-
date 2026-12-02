@@ -18,8 +18,8 @@ export const ghassoulClay: ProductDetailItem = {
       btnSample: 'Commander un Échantillon',
     },
     image: {
-      src: '/images/ghassoul-clay.jpg',
-      alt: 'Plaquettes de ghassoul brut séchées au soleil et poudre d’argile dans un bol en bois',
+      src: '/images/product-ghassoul-mask-jar.webp',
+      alt: "Pot de masque au ghassoul de 100 g sur un plan en inox",
       label: 'Argile ghassoul marocaine',
     },
     facts: [

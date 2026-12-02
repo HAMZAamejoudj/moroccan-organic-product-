@@ -18,8 +18,8 @@ export const tbrimaPowder: ProductDetailItem = {
       btnSample: 'Commander un Échantillon',
     },
     image: {
-      src: '/images/tbrima-powder.jpg',
-      alt: 'Bol traditionnel avec mélange de poudre de tbrima marocaine, boutons de rose et lavande',
+      src: '/images/product-tbrima-mask-jar.webp',
+      alt: "Pot de masque Tebrima de 100 g avec couvercle aluminium argent",
       label: 'Tbrima marocaine aux 14 plantes',
     },
     facts: [

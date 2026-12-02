@@ -18,8 +18,8 @@ export const ghassoulClay: ProductDetailItem = {
       btnSample: 'Order a Sample',
     },
     image: {
-      src: '/images/ghassoul-clay.jpg',
-      alt: 'Jar of fine Ghassoul clay powder with raw natural clay rocks and olive branch',
+      src: '/images/product-ghassoul-mask-jar.webp',
+      alt: "Jar of Ghassoul mask, 100 g, on a steel counter",
       label: 'Ghassoul clay',
     },
     facts: [

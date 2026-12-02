@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     images: [
       {
-        url: `${SITE_URL}/images/workshop-pressing.webp`,
+        url: `${SITE_URL}/images/about-press-machines.webp`,
         alt: arAboutUs.whyOils.photos.pressingAlt,
       },
     ],

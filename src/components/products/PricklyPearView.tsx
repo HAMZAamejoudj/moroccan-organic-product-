@@ -13,7 +13,7 @@ import JsonLd from '@/components/site/JsonLd';
 import { photoExists, slotVisible } from '@/lib/images';
 import { absoluteUrl, breadcrumbSchema, breadcrumbTrail, graph, organizationRef, organizationSchema } from '@/lib/schema';
 
-const PHOTO = '/images/prickly-pear-seeds-detail.jpg';
+const PHOTO = '/images/product-prickly-pear-seed-oil-5l-jerrycans.webp';
 
 interface PricklyPearViewProps {
   locale: Locale;

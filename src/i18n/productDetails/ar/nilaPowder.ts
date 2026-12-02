@@ -18,8 +18,8 @@ export const nilaPowder: ProductDetailItem = {
       btnSample: 'طلب عينة تجريبية',
     },
     image: {
-      src: '/images/nila-powder.jpg',
-      alt: 'وعاء فخاري مملوء ببودرة النيلة الزرقاء الصحراوية بلونها الأزرق الملكي الجذاب',
+      src: '/images/product-nila-powder-bulk-and-jar.webp',
+      alt: "مسحوق النيلة الزرقاء بالجملة بجانب علبة مفتوحة من النيلة المغربية",
       label: 'بودرة النيلة الزرقاء الصحراوية',
     },
     facts: [

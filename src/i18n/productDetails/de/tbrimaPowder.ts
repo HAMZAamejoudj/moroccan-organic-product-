@@ -18,8 +18,8 @@ export const tbrimaPowder: ProductDetailItem = {
       btnSample: 'Muster bestellen',
     },
     image: {
-      src: '/images/tbrima-powder.jpg',
-      alt: 'Traditionelle Schale mit marokkanischem Tbrima Kräuterpulver, Rosenblüten und Lavendel',
+      src: '/images/product-tbrima-mask-jar.webp',
+      alt: "Tiegel mit Tebrima-Maske, 100 g, mit silbernem Aluminiumdeckel",
       label: 'Marokkanische Tbrima mit 14 Kräutern',
     },
     facts: [

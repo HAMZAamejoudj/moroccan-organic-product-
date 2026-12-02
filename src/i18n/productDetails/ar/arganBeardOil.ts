@@ -18,8 +18,8 @@ export const arganBeardOil: ProductDetailItem = {
       btnSample: 'طلب عينة تجريبية',
     },
     image: {
-      src: '/images/argan-beard-oil.jpg',
-      alt: 'عبوة زيت لحية بالأركان مع مشط خشبي وثمار الأركان الطبيعية',
+      src: '/images/product-beard-oil-black-droppers.webp',
+      alt: "صفوف من قنينات القطارة السوداء بحلقات ذهبية جاهزة للتعبئة",
       label: 'زيت لحية بالأركان المغربي',
     },
     facts: [

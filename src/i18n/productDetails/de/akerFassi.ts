@@ -18,8 +18,8 @@ export const akerFassi: ProductDetailItem = {
       btnSample: 'Muster bestellen',
     },
     image: {
-      src: '/images/aker-fassi.jpg',
-      alt: 'Traditionelles marokkanisches Tontöpfchen mit leuchtend rotem Aker Fassi Pulver und Mohnblüten',
+      src: '/images/product-aker-fassi-bulk-and-jar.webp',
+      alt: "Rotes Aker-Fassi-Pulver als Schüttgut im Eimer neben einem offenen Glas Aker Fassi",
       label: 'Aker Fassi aus Fès',
     },
     facts: [

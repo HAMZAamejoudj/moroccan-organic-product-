@@ -18,8 +18,8 @@ export const moroccanBlackSoap: ProductDetailItem = {
       btnSample: 'Commander un Échantillon',
     },
     image: {
-      src: '/images/moroccan-black-soap.jpg',
-      alt: 'Bol traditionnel en céramique contenant de la pâte de savon noir marocain avec branches d’olivier',
+      src: '/images/product-black-soap-beldi-jar.webp',
+      alt: "Pot de savon noir beldi de 200 g avec une plante verte en arrière-plan",
       label: 'Savon noir marocain beldi',
     },
     facts: [

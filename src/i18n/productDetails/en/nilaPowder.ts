@@ -18,8 +18,8 @@ export const nilaPowder: ProductDetailItem = {
       btnSample: 'Order a Sample',
     },
     image: {
-      src: '/images/nila-powder.jpg',
-      alt: 'Vibrant royal blue Moroccan Nila cosmetic powder in a bowl',
+      src: '/images/product-nila-powder-bulk-and-jar.webp',
+      alt: "Bulk blue Nila powder next to an open jar of Moroccan Nila powder",
       label: 'Moroccan nila powder',
     },
     facts: [

@@ -49,6 +49,13 @@ const nextConfig: NextConfig = {
   transpilePackages: ['lucide-react'],
   async redirects() {
     return [
+      // www -> apex, one hop, so the canonical and hreflang URLs always match the URL that is served.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: WWW_HOST }],
+        destination: `${SITE}/:path*`,
+        statusCode: 301,
+      },
       ...redirectMap.map(([from, to]) => ({
         source: from,
         destination: to,

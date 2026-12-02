@@ -18,8 +18,8 @@ export const nilaPowder: ProductDetailItem = {
       btnSample: 'Muster bestellen',
     },
     image: {
-      src: '/images/nila-powder.jpg',
-      alt: 'Keramikschale mit intensiv königsblauem marokkanischem Nila-Pulver',
+      src: '/images/product-nila-powder-bulk-and-jar.webp',
+      alt: "Blaues Nila-Pulver als Schüttgut neben einem offenen Glas marokkanischem Nila-Pulver",
       label: 'Blaues Nila Pulver aus der Sahara',
     },
     facts: [

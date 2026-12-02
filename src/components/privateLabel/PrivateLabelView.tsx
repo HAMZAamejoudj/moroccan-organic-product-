@@ -7,6 +7,7 @@ import SectionStack from '@/components/site/SectionStack';
 import PageIntro from '@/components/site/PageIntro';
 import PhotoSlot from '@/components/site/PhotoSlot';
 import { LaunchCards } from '@/components/site/InfoCards';
+import { getProductsCatalogDictionary } from '@/i18n/products';
 import Steps from '@/components/site/Steps';
 import FaqList from '@/components/site/FaqList';
 import Related from '@/components/site/Related';
@@ -14,8 +15,8 @@ import JsonLd from '@/components/site/JsonLd';
 import { slotVisible } from '@/lib/images';
 import { absoluteUrl, breadcrumbSchema, breadcrumbTrail, graph, organizationRef, organizationSchema } from '@/lib/schema';
 
-const HERO_PHOTO = '/images/private-label-bottles.jpg';
-const FILLING_PHOTO = '/images/private-label-production.webp';
+const HERO_PHOTO = '/images/private-label-dropper-bottles.webp';
+const FILLING_PHOTO = '/images/private-label-bulk-batch.webp';
 
 interface PrivateLabelViewProps {
   locale: Locale;
@@ -28,6 +29,17 @@ function getLocalizedPath(path: string, locale: Locale): string {
 
 export default function PrivateLabelView({ locale }: PrivateLabelViewProps) {
   const dict = getPrivateLabelDictionary(locale);
+
+  const catalog = getProductsCatalogDictionary(locale);
+  const launchImages = [
+    { src: '/images/product-argan-oil-5l-jerrycans.webp', alt: catalog.cosmeticOils.items.argan.imageAlt },
+    { src: '/images/product-prickly-pear-seed-oil-5l-jerrycans.webp', alt: catalog.cosmeticOils.items.pricklyPear.imageAlt },
+    { src: '/images/product-hair-serum-droppers.webp', alt: catalog.readyToBrand.items.hairSerum.imageAlt },
+    { src: '/images/product-beard-oil-black-droppers.webp', alt: catalog.readyToBrand.items.beardOil.imageAlt },
+    { src: '/images/product-black-soap-beldi-jar.webp', alt: catalog.traditional.items.blackSoap.imageAlt },
+    { src: '/images/product-nila-powder-bulk-and-jar.webp', alt: catalog.traditional.items.nila.imageAlt },
+  ];
+  const launchCards = dict.whatYouCanLaunch.cards.map((card, i) => ({ ...card, image: launchImages[i] }));
 
   const canonicalPath = getLocalizedPath('/private-label-moroccan-beauty-products', locale);
 
@@ -78,7 +90,7 @@ export default function PrivateLabelView({ locale }: PrivateLabelViewProps) {
 
       <SectionStack>
         <Section title={dict.whatYouCanLaunch.sectionTitle}>
-          <LaunchCards cards={dict.whatYouCanLaunch.cards} />
+          <LaunchCards cards={launchCards} />
         </Section>
 
         <Section

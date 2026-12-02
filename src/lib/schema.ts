@@ -55,6 +55,8 @@ export interface Crumb {
 
 /** Home is always the first crumb. */
 export function breadcrumbTrail(...crumbs: Crumb[]): Crumb[] {
+  // Views that already pass their own (localized) home crumb must not get a second one.
+  if (crumbs[0] && /^\/((fr|ar|de)\/?)?$/.test(crumbs[0].path)) return crumbs;
   return [{ name: 'Home', path: '/' }, ...crumbs];
 }
 

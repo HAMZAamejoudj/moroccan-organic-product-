@@ -18,8 +18,8 @@ export const arganBeardOil: ProductDetailItem = {
       btnSample: 'Muster bestellen',
     },
     image: {
-      src: '/images/argan-beard-oil.jpg',
-      alt: 'Argan Bartöl Flasche mit traditionellem Holzkamm und Argannüssen',
+      src: '/images/product-beard-oil-black-droppers.webp',
+      alt: "Reihen schwarzer Pipettenflaschen mit goldenem Ring, bereit zur Abfüllung",
       label: 'Argan Bartöl',
     },
     facts: [

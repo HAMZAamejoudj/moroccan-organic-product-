@@ -36,7 +36,7 @@ export const enWholesale: WholesaleDictionary = {
         text: 'who want ready-to-sell bottles and professional salon treatments.',
       },
     ],
-    imageAlt: 'Bulk containers, jerrycans, and drums of Moroccan argan oil and prickly pear seed oil ready for wholesale shipping',
+    imageAlt: "Rows of labelled 5 litre jerrycans of Moroccan argan oil ready for wholesale shipping",
     imageLabel: 'Jerrycans and drums',
   },
   formats: {

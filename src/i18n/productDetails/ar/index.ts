@@ -6,6 +6,10 @@ import { ghassoulClay } from './ghassoulClay';
 import { akerFassi } from './akerFassi';
 import { nilaPowder } from './nilaPowder';
 import { tbrimaPowder } from './tbrimaPowder';
+import { nilaMask } from './nilaMask';
+import { muskSoapBars } from './muskSoapBars';
+import { bodyLotion } from './bodyLotion';
+import { bodyScrub } from './bodyScrub';
 
 export const arProductDetails: ProductDetailsDictionary = {
   'argan-hair-serum': arganHairSerum,
@@ -15,4 +19,8 @@ export const arProductDetails: ProductDetailsDictionary = {
   'aker-fassi': akerFassi,
   'nila-powder': nilaPowder,
   'tbrima-powder': tbrimaPowder,
+  'nila-mask': nilaMask,
+  'musk-soap-bars': muskSoapBars,
+  'body-lotion': bodyLotion,
+  'body-scrub': bodyScrub,
 };

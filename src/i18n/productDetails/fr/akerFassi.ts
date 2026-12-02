@@ -18,8 +18,8 @@ export const akerFassi: ProductDetailItem = {
       btnSample: 'Commander un Échantillon',
     },
     image: {
-      src: '/images/aker-fassi.jpg',
-      alt: 'Coupelle artisanale en terre cuite contenant de l’aker fassi rouge intense et pétales de coquelicot',
+      src: '/images/product-aker-fassi-bulk-and-jar.webp',
+      alt: "Poudre rouge Aker Fassi en vrac dans un seau à côté d’un pot ouvert d’Aker Fassi",
       label: 'Aker fassi traditionnel de Fès',
     },
     facts: [

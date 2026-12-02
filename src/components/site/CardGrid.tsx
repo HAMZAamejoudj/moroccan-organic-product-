@@ -19,6 +19,37 @@ interface CardGridProps {
   columns?: 2 | 3 | 4;
 }
 
+export function ProductCard({ card, showMedia, priority = false }: { card: CardData; showMedia: boolean; priority?: boolean }) {
+  const hasPhoto = Boolean(card.slot && slotVisible(card.slot.src));
+  return (
+    <article className="mop-card">
+      {showMedia && (
+        <div className="mop-card__media">
+          {hasPhoto && card.slot && (
+            <PhotoSlot
+              src={card.slot.src}
+              alt={card.slot.alt}
+              label={card.slot.label}
+              ratio="4:3"
+              priority={priority}
+              sizes="(max-width: 700px) 100vw, 560px"
+            />
+          )}
+        </div>
+      )}
+      <div className="mop-card__body">
+        <h3 className="mop-h3">{card.title}</h3>
+        <p>{card.text}</p>
+        {card.href && card.linkLabel && (
+          <Link className="mop-card__link" href={card.href}>
+            {card.linkLabel}
+          </Link>
+        )}
+      </div>
+    </article>
+  );
+}
+
 export default function CardGrid({ cards, priorityFirst = false, columns = 2 }: CardGridProps) {
   // Reserve the 4:3 media area only when at least one card has a visible photo, so rows stay aligned.
   const showMedia = cards.some((card) => card.slot && slotVisible(card.slot.src));
@@ -30,33 +61,7 @@ export default function CardGrid({ cards, priorityFirst = false, columns = 2 }: 
         const hasPhoto = Boolean(card.slot && slotVisible(card.slot.src));
         const priority = priorityFirst && hasPhoto && !firstPhotoUsed;
         if (priority) firstPhotoUsed = true;
-        return (
-          <article className="mop-card" key={card.title}>
-            {showMedia && (
-              <div className="mop-card__media">
-                {hasPhoto && card.slot && (
-                  <PhotoSlot
-                    src={card.slot.src}
-                    alt={card.slot.alt}
-                    label={card.slot.label}
-                    ratio="4:3"
-                    priority={priority}
-                    sizes="(max-width: 700px) 100vw, 540px"
-                  />
-                )}
-              </div>
-            )}
-            <div className="mop-card__body">
-              <h3 className="mop-h3">{card.title}</h3>
-              <p>{card.text}</p>
-              {card.href && card.linkLabel && (
-                <Link className="mop-card__link" href={card.href}>
-                  {card.linkLabel}
-                </Link>
-              )}
-            </div>
-          </article>
-        );
+        return <ProductCard key={card.title} card={card} showMedia={showMedia} priority={priority} />;
       })}
     </div>
   );

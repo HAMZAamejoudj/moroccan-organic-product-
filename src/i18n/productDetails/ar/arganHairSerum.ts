@@ -18,8 +18,8 @@ export const arganHairSerum: ProductDetailItem = {
       btnSample: 'طلب عينة تجريبية',
     },
     image: {
-      src: '/images/argan-hair-serum.jpg',
-      alt: 'عبوة سيروم شعر بزيت الأركان المغربي مع ثمار أركان وأوراق خضراء طبيعية',
+      src: '/images/product-hair-serum-droppers.webp',
+      alt: "قنينات قطارة لسيروم الشعر موسومة مضاد لتساقط الشعر وسيروم مرمم",
       label: 'سيروم شعر بزيت الأركان',
     },
     facts: [

@@ -18,8 +18,8 @@ export const tbrimaPowder: ProductDetailItem = {
       btnSample: 'Order a Sample',
     },
     image: {
-      src: '/images/tbrima-powder.jpg',
-      alt: 'Bowl of fragrant green-brown Moroccan Tbrima herbal body powder with dried chamomile and lavender',
+      src: '/images/product-tbrima-mask-jar.webp',
+      alt: "Jar of Tebrima mask, 100 g, with a silver aluminium lid",
       label: 'Moroccan tbrima powder',
     },
     facts: [

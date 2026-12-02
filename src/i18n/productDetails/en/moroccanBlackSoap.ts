@@ -18,8 +18,8 @@ export const moroccanBlackSoap: ProductDetailItem = {
       btnSample: 'Order a Sample',
     },
     image: {
-      src: '/images/moroccan-black-soap.jpg',
-      alt: 'Glass jar of authentic Moroccan black soap with fresh olive branch',
+      src: '/images/product-black-soap-beldi-jar.webp',
+      alt: "Jar of Beldi black soap, 200 g, with a green plant in the background",
       label: 'Moroccan black soap',
     },
     facts: [

@@ -18,8 +18,8 @@ export const akerFassi: ProductDetailItem = {
       btnSample: 'طلب عينة تجريبية',
     },
     image: {
-      src: '/images/aker-fassi.jpg',
-      alt: 'كوب فخاري تقليدي من فاس يحتوي على العكر الفاسي الأحمر القرمزي وأزهار شقائق النعمان',
+      src: '/images/product-aker-fassi-bulk-and-jar.webp',
+      alt: "مسحوق عكر فاسي الأحمر بالجملة داخل دلو بجانب علبة مفتوحة من عكر فاسي",
       label: 'العكر الفاسي التقليدي الأصيل',
     },
     facts: [

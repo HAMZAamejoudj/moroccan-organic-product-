@@ -19,6 +19,8 @@ const productLinks = [
 
 const companyLinks = [
   { href: '/about-us', label: 'About Us' },
+  { href: '/benefits', label: 'Benefits' },
+  { href: '/blog', label: 'Blog' },
   { href: '/faq', label: 'FAQ' },
   { href: '/contact-us', label: 'Contact Us' },
 ];

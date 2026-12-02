@@ -18,8 +18,8 @@ export const moroccanBlackSoap: ProductDetailItem = {
       btnSample: 'Muster bestellen',
     },
     image: {
-      src: '/images/moroccan-black-soap.jpg',
-      alt: 'Traditionelle Keramikschale mit marokkanischer schwarzer Seifenpaste und Olivenzweigen',
+      src: '/images/product-black-soap-beldi-jar.webp',
+      alt: "Glas mit schwarzer Beldi-Seife, 200 g, mit grüner Pflanze im Hintergrund",
       label: 'Marokkanische schwarze Seife Beldi',
     },
     facts: [

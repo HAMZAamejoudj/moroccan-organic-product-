@@ -1,0 +1,112 @@
+import type { BlogTranslation } from '../types';
+
+export const de1: Record<string, BlogTranslation> = {
+  'how-to-spot-pure-argan-oil-b2b-buyers-guide': {
+    title: 'Reines Arganöl erkennen: Eine praktische Checkliste für B2B-Einkäufer',
+    description:
+      'Sieben Prüfungen vor der Bezahlung einer Arganöl-Großbestellung: Dokumente, Sinnestests, Laboranalysen und Warnsignale.',
+    category: 'Einkaufsratgeber',
+    excerpt:
+      'Gestrecktes Arganöl ist verbreitet, und ein schönes Etikett beweist nichts. So prüfen Sie eine Großcharge, bevor sie Ihre Abfüllanlage erreicht.',
+    imageAlt: '5-Liter-Kanister und 1-Liter-Flasche Arganöl mit Chargennummer und Datumsangaben',
+    blocks: [
+      { type: 'p', text: 'Arganöl ist aufwendig und langsam herzustellen und daher ein beliebtes Ziel für Verschnitt mit billigeren Pflanzenölen. Wer in großen Mengen für die eigene Marke einkauft, riskiert mit einer schlechten Charge einen ganzen Produktionslauf und den eigenen Ruf. Die gute Nachricht: Die meisten Probleme lassen sich mit einer kurzen, wiederholbaren Routine erkennen.' },
+      { type: 'h2', text: '1. Zuerst die Unterlagen anfordern' },
+      { type: 'p', text: 'Ein seriöser Lieferant schickt Dokumente, bevor Sie zweimal fragen. Fordern Sie mindestens ein Analysenzertifikat (COA) für genau die Charge an, die Sie kaufen, dazu ein Sicherheitsdatenblatt sowie den INCI-Namen und die botanische Herkunft des Öls. Ein allgemeines, undatiertes COA ohne Chargennummer ist ein Warnsignal.' },
+      { type: 'ul', items: [
+        'Chargennummer im COA stimmt mit der auf dem Gebinde überein',
+        'Herstellungs- und Mindesthaltbarkeitsdatum',
+        'Fettsäureprofil und grundlegende physikalisch-chemische Werte (Säurezahl, Peroxidzahl)',
+        'Name und Kontakt des ausstellenden Labors',
+      ] },
+      { type: 'h2', text: '2. Das Gebindeetikett lesen' },
+      { type: 'p', text: 'Jeder Kanister oder jedes Fass sollte Produktname, Volumen, Chargennummer und Daten tragen. Handschriftliche oder fehlende Chargen machen Rückverfolgung unmöglich. Vergleichen Sie das Etikett bei Ankunft mit den Dokumenten, nicht erst nach dem Leeren des Gebindes.' },
+      { type: 'h2', text: '3. Auf die Sinne achten, aber nicht allein' },
+      { type: 'p', text: 'Kosmetisches Arganöl aus ungerösteten Kernen riecht mild und leicht nussig und hat eine hellgoldene Farbe. Es fühlt sich trocken an und zieht ohne Fettfilm ein. Ein starker Röstgeruch deutet auf Speiseöl hin, ein geruchloses, sehr dünnes Öl kann verdünnt sein. Diese Tests sortieren nur offensichtliche Probleme aus; eine geschickte Mischung kann sie bestehen.' },
+      { type: 'h2', text: '4. Nicht auf den Kühlschranktest verlassen' },
+      { type: 'p', text: 'Oft heißt es, echtes Arganöl müsse im Kühlschrank fest werden. In der Praxis hängt das Verhalten bei niedriger Temperatur vom Fettsäureprofil ab, und viele Pflanzenöle verhalten sich ebenso. Der Test sagt kaum etwas aus. Verlassen Sie sich auf Labordaten.' },
+      { type: 'h2', text: '5. Eine Probe an ein unabhängiges Labor senden' },
+      { type: 'p', text: 'Zahlen Sie bei der ersten Bestellung für eine unabhängige Analyse. Das Fettsäureprofil per Gaschromatographie ist das Standardverfahren zur Echtheitsprüfung, und Labore können auch Sterine und Tocopherole untersuchen. Vergleichen Sie die Ergebnisse mit dem veröffentlichten Bereich für Arganöl und mit dem COA des Lieferanten. Wiederholen Sie die Analyse alle paar Bestellungen an einer zufälligen Charge.' },
+      { type: 'h2', text: '6. Die Charge testen, nicht nur die Probe' },
+      { type: 'p', text: 'Eine perfekte Probe mit anschließend abweichender Großcharge ist ein Klassiker. Fordern Sie eine Vorversandprobe aus der tatsächlichen Charge an, bewahren Sie von jeder Lieferung eine Rückstellprobe auf und notieren Sie die Chargennummer. Kommt Monate später eine Reklamation, werden Sie froh sein.' },
+      { type: 'h2', text: '7. Den Preis beobachten' },
+      { type: 'p', text: 'Das Pressen der Kerne liefert nur wenig Öl pro Kilogramm, und kaltgepresstes kosmetisches Öl hat seinen Preis. Ein Preis weit unter dem Markt für zertifiziertes kosmetisches Arganöl deutet meist auf Verschnitt, raffiniertes Öl oder Altware hin. Vergleichen Sie Angebote für dieselbe Qualität und Gebindegröße.' },
+      { type: 'h2', text: 'Schnelle Checkliste vor der Zahlung' },
+      { type: 'ol', items: [
+        'COA für die genaue Charge mit Laborangaben',
+        'Charge, Datum und Volumen auf jedem Gebinde aufgedruckt',
+        'Muster aus der Charge, die Sie erhalten werden',
+        'Unabhängige Fettsäureanalyse bei der ersten Bestellung',
+        'Rückstellprobe für jede Lieferung',
+        'Schriftliche Spezifikation: kosmetisch oder Speiseöl, kaltgepresst, ungeröstete Kerne',
+      ] },
+      { type: 'p', text: 'Wir versehen jeden Kanister mit Chargennummer und Daten und senden vor einer Großbestellung ein Muster. Wenn Sie unser kosmetisches Arganöl an Ihrer Spezifikation messen möchten, fordern Sie ein Muster und unsere aktuellen Dokumente an.' },
+    ],
+  },
+  'cosmetic-vs-food-grade-argan-oil': {
+    title: 'Kosmetisches oder Speise-Arganöl: Was ist der Unterschied?',
+    description:
+      'Kosmetisches und kulinarisches Arganöl stammen vom selben Baum, werden aber unterschiedlich hergestellt. Rösten, Verwendung und Spezifikation: was Sie kaufen sollten.',
+    category: 'Inhaltsstoffe',
+    excerpt:
+      'Derselbe Baum, zwei sehr verschiedene Produkte. Rösten, Regulierung und Verwendungszweck bestimmen, welche Qualität in Ihre Rezeptur gehört.',
+    imageAlt: 'Zwei etikettierte 5-Liter-Kanister marokkanisches Arganöl',
+    blocks: [
+      { type: 'p', text: 'Beide Öle stammen aus dem Kern der Arganfrucht, doch die Behandlung der Kerne vor dem Pressen unterscheidet sich. Die falsche Qualität zu kaufen ist ein häufiger und teurer Fehler, daher lohnt es sich, den Unterschied vor der Bestellung zu verstehen.' },
+      { type: 'h2', text: 'Kosmetisches Arganöl' },
+      { type: 'p', text: 'Kosmetisches Öl wird aus ungerösteten Kernen gepresst. Ohne Rösten bleiben Duft mild und Farbe hell, genau richtig für Gesichtsöl, Haarserum oder Körperprodukte. Es ist die Qualität für Hautpflege, Haarpflege, Seifen und Bartöle.' },
+      { type: 'h2', text: 'Speise-Arganöl (kulinarisch)' },
+      { type: 'p', text: 'Kulinarisches Öl wird aus leicht gerösteten Kernen hergestellt. Das Rösten erzeugt den nussigen, gerösteten Geschmack, den man auf Brot, im Salat oder im Amlou erwartet. Das Öl ist dunkler und das Aroma viel stärker, daher passt es schlecht zu den meisten kosmetischen Rezepturen.' },
+      { type: 'h2', text: 'Im direkten Vergleich' },
+      { type: 'ul', items: [
+        'Kerne: ungeröstet für Kosmetik, geröstet für Speiseöl',
+        'Duft: mild und leicht gegenüber kräftig und geröstet',
+        'Farbe: hellgolden gegenüber tieferem Bernstein',
+        'Verwendung: Haut, Haar, Nägel und Bartpflege gegenüber Essen und Kochen',
+        'Dokumentation: kosmetische Spezifikation und INCI-Name gegenüber Lebensmittelsicherheitsunterlagen',
+      ] },
+      { type: 'h2', text: 'Kann man Speiseöl in Kosmetik verwenden?' },
+      { type: 'p', text: 'Technisch möglich, aber der Geruch kollidiert mit Parfüm und kann die Kundenakzeptanz senken. Außerdem verändert es Ihre Compliance-Unterlagen, denn Kosmetika müssen die Kosmetikvorschriften des Verkaufsmarkts erfüllen. Kaufen Sie stets die zum Verwendungszweck passende Qualität und geben Sie sie schriftlich in der Bestellung an.' },
+      { type: 'h2', text: 'Was Sie Ihrem Lieferanten mitteilen sollten' },
+      { type: 'ol', items: [
+        'Den Verwendungszweck: kosmetisch oder Lebensmittel',
+        'Ob die Kerne ungeröstet und das Öl kaltgepresst sein müssen',
+        'Die gewünschten Gebindegrößen, von 1-Liter-Flaschen bis zu 25-Liter-Kanistern und 200-Liter-Fässern',
+        'Die für Ihren Zielmarkt erforderlichen Dokumente',
+      ] },
+      { type: 'p', text: 'Wir liefern kaltgepresstes kosmetisches Arganöl aus ungerösteten Kernen in 1-, 5-, 10- und 25-Liter-Kanistern sowie 200-Liter-Fässern. Nennen Sie uns Ihren Verwendungszweck, wir bestätigen die passende Qualität und senden ein Muster.' },
+    ],
+  },
+  'how-argan-oil-is-made-in-morocco': {
+    title: 'Von der Frucht zur Flasche: So wird kosmetisches Arganöl in Marokko hergestellt',
+    description:
+      'Die Arganölproduktion in Marokko Schritt für Schritt: Ernte, Knacken, Kernauswahl, Kaltpressung, Ruhen, Filtern und Abfüllen.',
+    category: 'Produktion',
+    excerpt:
+      'Für einen Liter Arganöl braucht es viele Früchte und viele Hände. Hier ist der Weg, Schritt für Schritt.',
+    imageAlt: 'Arganenkerne werden in einer marokkanischen Werkstatt kalt zu Öl gepresst',
+    blocks: [
+      { type: 'p', text: 'Der Arganbaum wächst wild im Südwesten Marokkos, sein Verbreitungsgebiet ist als Biosphärenreservat geschützt. Aus der Frucht kosmetisches Öl zu gewinnen, ist ein langer Prozess mit vielen Handarbeitsschritten. Sie zu kennen hilft, bei einem Lieferantenaudit bessere Fragen zu stellen.' },
+      { type: 'h2', text: '1. Die Früchte ernten' },
+      { type: 'p', text: 'Reife Arganfrüchte werden im Sommer vom Boden gesammelt. Vom Pflücken am Baum wird abgeraten, weil unreife Früchte die Qualität senken. Nach dem Sammeln wird das Fruchtfleisch entfernt und getrocknet.' },
+      { type: 'h2', text: '2. Die Nuss knacken' },
+      { type: 'p', text: 'In jeder Nuss steckt eine sehr harte Schale mit ein bis drei kleinen Kernen. In vielen Kooperativen wird noch von Hand geknackt, weil Maschinen die Kerne tendenziell zerdrücken. Es ist der langsamste und arbeitsintensivste Schritt der gesamten Kette.' },
+      { type: 'h2', text: '3. Die Kerne sortieren' },
+      { type: 'p', text: 'Die Kerne werden sortiert, um Schalenreste, Schimmel und beschädigte Stücke zu entfernen. Für kosmetisches Öl bleiben sie roh. Für kulinarisches Öl werden sie in dieser Phase geröstet, der Hauptunterschied zwischen beiden Qualitäten.' },
+      { type: 'h2', text: '4. Kaltpressung' },
+      { type: 'p', text: 'Die rohen Kerne kommen in eine Presse, die das Öl ohne zusätzliche Wärme oder Lösungsmittel auspresst. Niedrige Temperaturen schützen Tocopherole und andere empfindliche Stoffe. Die Ausbeute ist bescheiden, einer der Gründe, warum echtes Arganöl teuer ist.' },
+      { type: 'h2', text: '5. Ruhen und Filtern' },
+      { type: 'p', text: 'Frisch gepresstes Öl ist trüb. Es ruht, damit feine Partikel absinken, und wird dann zu einem klaren, stabilen Öl gefiltert. Ohne diesen Schritt entsteht Bodensatz in den fertigen Flaschen.' },
+      { type: 'h2', text: '6. Abfüllen, Etikettieren und Chargenverfolgung' },
+      { type: 'p', text: 'Das klare Öl wird in Kanister, Fässer oder Flaschen abgefüllt. Jedes Gebinde erhält ein Etikett mit Chargennummer und Daten, damit jede Reklamation auf eine einzelne Pressung zurückgeführt werden kann. Hier unterscheiden sich gute Lieferanten: Rückverfolgbarkeit ist eingebaut, nicht nachträglich hinzugefügt.' },
+      { type: 'h2', text: 'Fragen an Ihren Lieferanten' },
+      { type: 'ul', items: [
+        'Sind die Kerne roh (kosmetisch) oder geröstet (Lebensmittel)?',
+        'Ist das Öl kaltgepresst und ohne Lösungsmittel?',
+        'Wie lange ruht das Öl vor dem Abfüllen?',
+        'Können Sie jedes Gebinde einem Pressdatum zuordnen?',
+      ] },
+      { type: 'p', text: 'Unsere Presse, die Ruhetanks und die Abfülllinie sehen Sie auf den Fotos der Seite Über uns, und wir beantworten Produktionsfragen gern vor einer Bestellung.' },
+    ],
+  },
+};

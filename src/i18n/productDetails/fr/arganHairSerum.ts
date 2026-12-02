@@ -18,8 +18,8 @@ export const arganHairSerum: ProductDetailItem = {
       btnSample: 'Commander un Échantillon',
     },
     image: {
-      src: '/images/argan-hair-serum.jpg',
-      alt: 'Flacon de sérum capillaire à l’argan avec amandons d’argan et feuilles vertes',
+      src: '/images/product-hair-serum-droppers.webp',
+      alt: "Flacons pipette de sérum capillaire étiquetés anti-chute et sérum multi-réparateur",
       label: 'Sérum capillaire argan',
     },
     facts: [
