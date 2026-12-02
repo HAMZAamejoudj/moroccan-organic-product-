@@ -1745,7 +1745,7 @@ button.mop-btn--cream,
 
 @media (min-width: 960px) {
   .mop-contact-layout {
-    grid-template-columns: 380px 1fr;
+    grid-template-columns: 400px 1fr;
     gap: 36px;
     align-items: start;
   }
@@ -1840,6 +1840,12 @@ button.mop-btn--cream,
 
 .mop-contact-info-value:hover {
   color: var(--mop-gold);
+}
+
+.mop-contact-info-value--email {
+  white-space: nowrap;
+  word-break: normal;
+  font-size: clamp(0.74rem, 3.1vw, 0.86rem);
 }
 
 /* Quick Action Buttons */

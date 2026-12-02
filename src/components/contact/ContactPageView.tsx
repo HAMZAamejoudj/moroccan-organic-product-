@@ -132,7 +132,7 @@ export default function ContactPageView({ locale }: ContactPageViewProps) {
                     </div>
                     <div className="mop-contact-info-text">
                       <span className="mop-contact-info-label">{dict.directCard.emailLabel}</span>
-                      <a className="mop-contact-info-value" href={`mailto:${email}`}>
+                      <a className="mop-contact-info-value mop-contact-info-value--email" href={`mailto:${email}`}>
                         {email}
                       </a>
                     </div>
@@ -185,11 +185,6 @@ export default function ContactPageView({ locale }: ContactPageViewProps) {
               </div>
 
               {/* Highlight Stat Chips */}
-              <div className="mop-contact-chip">
-                <span className="mop-contact-chip__label">{dict.directCard.chip1Label}</span>
-                <span className="mop-contact-chip__value">{dict.directCard.chip1Value}</span>
-              </div>
-
               <div className="mop-contact-chip">
                 <span className="mop-contact-chip__label">{dict.directCard.chip2Label}</span>
                 <span className="mop-contact-chip__value">{dict.directCard.chip2Value}</span>
