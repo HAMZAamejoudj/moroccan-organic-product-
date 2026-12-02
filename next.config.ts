@@ -1,7 +1,6 @@
 import type { NextConfig } from "next";
 
 const SITE = "https://moroccanorganicproducts.com";
-const WWW_HOST = "www.moroccanorganicproducts.com";
 
 // Old URL -> FINAL URL. Every entry is a single hop (no chains).
 // Covers the old .php site and the routes of the current Next.js version that Google already indexes.
@@ -50,12 +49,6 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       // www -> apex, one hop, so the canonical and hreflang URLs always match the URL that is served.
-      {
-        source: "/:path*",
-        has: [{ type: "host", value: WWW_HOST }],
-        destination: `${SITE}/:path*`,
-        statusCode: 301,
-      },
       ...redirectMap.map(([from, to]) => ({
         source: from,
         destination: to,
