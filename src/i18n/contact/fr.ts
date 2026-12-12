@@ -25,7 +25,7 @@ export const frContact: ContactDictionary = {
     phoneLabel: 'Téléphone Direct & WhatsApp',
     emailLabel: 'Courriel Officiel',
     locationLabel: 'Atelier de Production & Export',
-    locationValue: 'Marrakech, Maroc',
+    locationValue: 'Route de Safi 2159, Marrakech, Maroc',
     hoursLabel: 'Heures d’Ouverture',
     hoursValue: 'Du lundi au vendredi : 9h00 – 18h00 (GMT+1)',
     btnWhatsApp: 'WhatsApp',

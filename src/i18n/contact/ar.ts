@@ -25,7 +25,7 @@ export const arContact: ContactDictionary = {
     phoneLabel: 'الهاتف المباشر وواتساب التجاري',
     emailLabel: 'البريد الإلكتروني الرسمي',
     locationLabel: 'مقر الإنتاج والمعمل والتصدير',
-    locationValue: 'مراكش، المملكة المغربية',
+    locationValue: 'طريق آسفي 2159، مراكش، المملكة المغربية',
     hoursLabel: 'أوقات العمل الرسمية',
     hoursValue: 'من الإثنين إلى الجمعة: 9:00 صباحاً – 6:00 مساءً (GMT+1)',
     btnWhatsApp: 'واتساب WhatsApp',

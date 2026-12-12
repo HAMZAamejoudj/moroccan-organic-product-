@@ -67,7 +67,7 @@ export const frAboutUs: AboutUsDictionary = {
   visitWorkshop: {
     sectionTitle: 'Visitez Notre Atelier de Production au Maroc',
     addressLabel: 'Localisation',
-    addressValue: 'Marrakech, Royaume du Maroc',
+    addressValue: 'Route de Safi 2159, Marrakech, Royaume du Maroc',
     emailLabel: 'Courriel Professionnel',
     phoneLabel: 'Téléphone / WhatsApp B2B',
     hoursLabel: 'Heures d’Ouverture',

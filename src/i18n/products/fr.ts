@@ -91,7 +91,7 @@ export const frProductsCatalog: ProductsCatalogDictionary = {
   bodyCare: {
     sectionTitle: "Soins du Corps et du Hammam",
     items: {
-      nilaMask: { title: "Masque Nila", text: "Masque Nila visage et corps prêt à l’emploi en pots de 100 g, pour spas et rituels de hammam.", imageAlt: "Crème de masque Nila bleu-gris lisse mélangée avec une spatule en bois", imageLabel: "Masque Nila" },
+      nilaMask: { title: "Masque Nila", text: "Masque Nila visage et corps prêt à l’emploi en pots de 100 g, pour spas et rituels de hammam.", imageAlt: "Crème de masque Nila bleu-gris lisse dans un bol", imageLabel: "Masque Nila" },
       muskBars: { title: "Savon musc", text: "Savons marocains artisanaux emballés et étiquetés, pour boutiques et coffrets cadeaux.", imageAlt: "Pains de savon marocain artisanal emballés sous film transparent avec étiquette sur un tissu", imageLabel: "Savon musc" },
       bodyLotion: { title: "Lait corporel", text: "Lait corporel léger pour usage quotidien en flacons blancs de 100 ml à pompe ou spray. Marque blanche dès 50 pièces.", imageAlt: "Rangées de flacons blancs à pompe de 100 ml pour lait corporel sur une table en inox", imageLabel: "Lait corporel" },
       bodyScrub: { title: "Gommage corps", text: "Gommage corps doré et granuleux en pots noirs pour les soins hammam et spa.", imageAlt: "Pot noir ouvert de gommage corps doré et granuleux à côté d’un pot de masque gris", imageLabel: "Gommage corps" },

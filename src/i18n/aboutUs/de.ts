@@ -67,7 +67,7 @@ export const deAboutUs: AboutUsDictionary = {
   visitWorkshop: {
     sectionTitle: 'Besuchen Sie unsere Produktionsstätte in Marokko',
     addressLabel: 'Standort',
-    addressValue: 'Marrakesch, Königreich Marokko',
+    addressValue: 'Route de Safi 2159, Marrakesch, Königreich Marokko',
     emailLabel: 'Direkte E-Mail',
     phoneLabel: 'Telefon / WhatsApp B2B',
     hoursLabel: 'Bürozeiten',

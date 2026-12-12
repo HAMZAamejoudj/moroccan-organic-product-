@@ -38,7 +38,7 @@ export const tbrimaPowder: ProductDetailItem = {
         ['Rosa Damascena (Atlas Rose Petals)', 'Astringent, tone-enhancer, infuses radiant feminine aroma'],
         ['Rosmarinus Officinalis (Rosemary)', 'Stimulates blood microcirculation, firms tissue, purifies pores'],
         ['Matricaria Chamomilla (Chamomile)', 'Deeply soothes irritation, softens keratin, lightens blemishes'],
-        ['Eucalyptus Globulus (Eucalyptus)', 'Opens respiratory pathways, stimulates cellular detoxification'],
+        ['Eucalyptus Globulus (Eucalyptus)', 'Traditional aromatic plant ingredient'],
         ['Artemisia Herba-Alba (White Wormwood / Chih)', 'Powerful traditional purifying and antimicrobial botanical'],
         ['Lawsonia Inermis (Neutral Henna / Henna)', 'Fortifies skin barrier, imparts silky smooth protective touch'],
         ['Myrtus Communis (Myrtle / Rihan)', 'Tightens slackened pores, balances skin oiliness, revitalizes tone'],

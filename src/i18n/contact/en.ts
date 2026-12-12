@@ -25,7 +25,7 @@ export const enContact: ContactDictionary = {
     phoneLabel: 'Direct Phone & WhatsApp',
     emailLabel: 'Official Email',
     locationLabel: 'Production & Export Facility',
-    locationValue: 'Marrakech, Morocco',
+    locationValue: 'Route de Safi 2159, Marrakech, Morocco',
     hoursLabel: 'Working Hours',
     hoursValue: 'Mon – Fri: 9:00 – 18:00 (GMT+1)',
     btnWhatsApp: 'WhatsApp',

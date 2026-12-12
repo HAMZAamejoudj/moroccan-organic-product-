@@ -1,97 +1,226 @@
 import type { ProductDetailItem } from '../types';
 
 export const nilaPowder: ProductDetailItem = {
-    slug: 'nila-powder',
-    seo: {
-      title: "Authentic Blue Nila Powder Wholesale | Sahara Mineral",
-      description:
-        "Buy 100% natural blue Nila powder wholesale from the Moroccan Sahara. Bulk kilos & jars for masks and spa treatments.",
-      ogTitle: 'Wholesale Moroccan Blue Nila Powder | Saharan Brightening Secret',
-      ogDescription:
-        'Pure Moroccan blue Nila powder for skin brightening, evening tone, and traditional hammam body treatments. Bulk wholesale supplier in Morocco.',
+  "slug": "nila-powder",
+  "category": "Traditional colour and cosmetic ingredients",
+  "seo": {
+    "title": "Moroccan Blue Nila Powder & Stone | Formats & Quality Information",
+    "description": "Buy Moroccan blue Nila in powder or stone format. Compare formats, see what we confirm per batch and request documents, samples and wholesale terms.",
+    "ogTitle": "Moroccan Blue Nila Powder & Stone | Wholesale",
+    "ogDescription": "Blue Nila in powder and stone formats. Ingredient identity, particle size and documents confirmed per batch on request."
+  },
+  "intro": {
+    "title": "Moroccan Blue Nila — Powder & Stone Formats",
+    "lead": "Blue Nila is a traditional Moroccan blue colour sold as a loose powder or as a solid stone. This page compares the two formats and lists what we confirm for each batch. Ingredient identity and quality data are confirmed per batch through documentation, not assumed.",
+    "breadcrumbCurrent": "Blue Nila Powder & Stone",
+    "btnQuote": "Request Nila Specifications",
+    "btnSample": "Ask About a Sample"
+  },
+  "image": {
+    "src": "/images/product-nila-powder-bulk-and-jar.webp",
+    "alt": "Blue Nila powder in bulk and in a jar",
+    "label": "Blue Nila powder"
+  },
+  "facts": [
+    {
+      "label": "Product",
+      "value": "Moroccan blue Nila"
     },
-    intro: {
-      title: 'Moroccan Blue Nila Powder Wholesale & Bulk',
-      lead: 'The celebrated beauty secret of Saharan and Berber women. Authentic Moroccan Blue Nila is a natural botanical and mineral blue pigment renowned for its exceptional ability to brighten the complexion, lighten dark areas (knees, elbows, underarms), fade hyperpigmentation, and impart velvety softness.',
-      breadcrumbCurrent: 'Moroccan Nila Powder',
-      btnQuote: 'Request Nila Quote',
-      btnSample: 'Order a Sample',
+    {
+      "label": "Formats",
+      "value": "Powder and stone"
     },
-    image: {
-      src: '/images/product-nila-powder-bulk-and-jar.webp',
-      alt: "Bulk blue Nila powder next to an open jar of Moroccan Nila powder",
-      label: 'Moroccan nila powder',
+    {
+      "label": "Particle size",
+      "value": "Confirmed per batch"
     },
-    facts: [
-      { label: 'INCI Composition', value: 'Indigofera Tinctoria Leaf Extract / Natural Mineral Indigo' },
-      { label: 'Origin', value: 'Southern Morocco / Saharan Oasis Region' },
-      { label: 'Appearance', value: 'Ultra-fine, matte royal blue cosmetic powder' },
-      { label: 'Primary Benefit', value: 'Complexion brightening, dark spot fading, tone evening' },
-      { label: 'Packaging', value: '1 kg, 5 kg, 25 kg sealed bags & 50 g, 100 g, 200 g retail cosmetic jars' },
+    {
+      "label": "Ingredient identity",
+      "value": "Confirmed per batch through documentation"
+    },
+    {
+      "label": "MOQ",
+      "value": "On request"
+    }
+  ],
+  "specs": {
+    "title": "Format and Quality Information",
+    "caption": "Blue Nila: information confirmed per batch",
+    "head": [
+      "Item",
+      "Details"
     ],
-    specs: {
-      title: 'Technical Data & Purity Specifications',
-      caption: 'Physicochemical profile of authentic Moroccan blue Nila',
-      head: ['Parameter', 'Details'],
-      rows: [
-        ['Color & Hue', 'Intense royal blue, uniform matte powder with zero lumps'],
-        ['Particle Size', 'Micronized cosmetic grade (< 50 microns for smooth skin spreadability)'],
-        ['Solubility', 'Insoluble in water; forms stable dispersions in pastes, oils, soaps, and emulsions'],
-        ['Chemical Additives', 'Zero synthetic dye, zero copper sulfate, 100% pure plant/mineral origin'],
-        ['Skin Compatibility', 'Suitable for all skin types, dermatologically well-tolerated on body and face'],
-        ['Applications', 'Brightening facial masks, hammam whitening body wraps, black soap additive'],
-        ['Heavy Metals', 'Tested free of toxic heavy metals, compliant with EU cosmetic directive 1223/2009'],
-        ['Shelf Life', '36 months in airtight packaging protected from direct sunlight'],
+    "rows": [
+      [
+        "Available formats",
+        "Powder and solid stone, subject to availability"
       ],
-    },
-    benefits: {
-      title: 'The Legendary Saharan Skin-Brightening Phenomenon',
-      paragraphs: [
-        'Used for centuries by Saharan brides prior to wedding celebrations, Moroccan Blue Nila acts through gentle micro-pigmentation and natural botanical compounds that help reduce the appearance of sun spots, melasma, and localized skin darkening.',
-        'When incorporated into body wraps or clay masks, it visibly tightens pores, refines skin texture, and counters dull, sallow undertones to leave the skin looking radiant and clarified.',
+      [
+        "Ingredient identity",
+        "Confirmed per batch through INCI or material documentation"
       ],
-      bulletsTitle: 'Key Benefits for Spa & Formulations:',
-      bullets: [
-        'Targeted Brightening: Fades hyperpigmentation on knees, elbows, neck, and bikini line.',
-        'Complexion Clarifier: Evens out mottled skin tone and illuminates lackluster complexions.',
-        'Visual Color Neutralization: The optical blue hue naturally counteracts yellow and brown undertones.',
-        'Ultra-Gentle: Non-irritating formula compatible with sensitive, reactive skin types.',
+      [
+        "Colour",
+        "Blue; shade can vary between batches, compare with a sample"
       ],
-    },
-    usageGuide: {
-      title: 'Professional Spa & At-Home Recipes',
-      text: 'Brightening Mask: Mix 1/2 teaspoon of Nila powder with 2 tablespoons of Greek yogurt or goat milk and 1 teaspoon of argan oil. Apply to face or body, leave for 15 minutes, then rinse with warm water. Hammam Wrap: Blend into Moroccan black soap or Ghassoul clay for full-body exfoliation.',
-    },
-    howToOrder: {
-      title: 'Wholesale Ordering & Delivery',
-      steps: [
-        { title: 'Quantity Selection', text: 'Available in 1 kg, 5 kg, and 25 kg bulk sealed bags, or custom-labelled jars.' },
-        { title: 'Purity Testing', text: 'Receive our lab report certifying zero synthetic dyes, heavy metals, or chemical additives.' },
-        { title: 'Private Labeling', text: 'Custom jars with your brand artwork, barcode, and multilingual directions.' },
-        { title: 'Global Dispatch', text: 'Fast express courier or consolidated air freight directly from Marrakech.' },
+      [
+        "Particle size",
+        "Confirmed per batch"
       ],
-    },
-    faq: {
-      title: 'Frequently Asked Questions',
-      items: [
-        {
-          question: 'Does Moroccan Nila powder permanently stain the skin blue?',
-          answer: 'No. Authentic cosmetic Nila rinses off completely with warm water and a touch of soap or argan oil, leaving behind only brightened, glowing skin with zero blue tint.',
-        },
-        {
-          question: 'How do you distinguish real Nila from counterfeit blue powder?',
-          answer: 'Counterfeit Nila is often synthetic methylene blue or laundry bluing powder, which stains skin aggressively and contains harmful chemicals. Real Moroccan Nila is a soft, botanical-mineral powder that rinses clean easily and carries laboratory safety clearance.',
-        },
-        {
-          question: 'Can Nila powder be added to cosmetic creams and lotions?',
-          answer: 'Yes, cosmetic formulators use Nila powder as a natural brightening active in soaps, body scrubs, clay masks, and targeted hyperpigmentation salves.',
-        },
+      [
+        "Packaging",
+        "Bulk bags, jars or pouches, confirmed in your quotation"
       ],
-      relatedText: 'Frequently paired with:',
-      relatedLinks: [
-        { label: 'Moroccan Black Soap', href: '/products/moroccan-black-soap' },
-        { label: 'Ghassoul Clay', href: '/products/ghassoul-clay' },
-        { label: 'Moroccan Tbrima Powder', href: '/products/tbrima-powder' },
+      [
+        "Shelf life",
+        "Confirmed per batch, only where verified"
       ],
-    },
-  };
+      [
+        "Documents",
+        "COA, SDS and technical data on request, per batch"
+      ],
+      [
+        "Private label",
+        "Packaged formats on request"
+      ],
+      [
+        "MOQ",
+        "On request"
+      ]
+    ]
+  },
+  "comparison": {
+    "title": "Blue Nila Powder vs Stone",
+    "head": [
+      "Point",
+      "Powder",
+      "Stone"
+    ],
+    "rows": [
+      [
+        "Form",
+        "Loose blue powder",
+        "Solid blue piece"
+      ],
+      [
+        "Typical buyer use",
+        "Repacking, jars, retail assortments",
+        "Traditional assortments, specialist retail"
+      ],
+      [
+        "Handling",
+        "Easy to portion and repack",
+        "Usually ground or dissolved by the end user"
+      ],
+      [
+        "What to verify",
+        "Ingredient identity, particle size, colour consistency",
+        "Ingredient identity, origin of the stone, piece weight"
+      ],
+      [
+        "Documentation",
+        "COA, SDS and technical data on request",
+        "COA, SDS and technical data on request"
+      ],
+      [
+        "Packaging",
+        "Bags, jars, pouches",
+        "Boxes, bags, individual pieces"
+      ]
+    ]
+  },
+  "benefits": {
+    "title": "About Blue Nila",
+    "paragraphs": [
+      "Blue Nila is a traditional blue colour used in Moroccan beauty and household traditions. It is sold as a powder or as a stone. The same name is used for products that can differ in identity and quality, so we confirm each batch through documentation before we quote.",
+      "For deeper product-level content on Nila, including the stone format, the specialist site below gives more detail. This page focuses on supplying Nila to wholesale and private-label buyers."
+    ],
+    "bulletsTitle": "What to confirm before ordering:",
+    "bullets": [
+      "The format you need: powder, stone or both.",
+      "The ingredient identity, with documentation.",
+      "The particle size and colour you expect.",
+      "The intended use, since suitability depends on the identity and the use."
+    ]
+  },
+  "usageGuide": {
+    "title": "Intended Use and Precautions",
+    "text": "The suitable use of Nila depends on its confirmed identity. Do not assume it is suitable for skin, lips or the eye area without documentation of the colourant and its intended use. Do a patch test on a small area before any use on skin. Keep the product dry and tightly closed."
+  },
+  "howToOrder": {
+    "title": "Ordering Steps",
+    "steps": [
+      {
+        "title": "Choose the format",
+        "text": "Powder, stone or both, with the quantity you expect."
+      },
+      {
+        "title": "Receive the specification",
+        "text": "We confirm identity, particle size and packaging for the batch."
+      },
+      {
+        "title": "Request documents",
+        "text": "Ask for COA, SDS and technical data for the batch."
+      },
+      {
+        "title": "Order a sample",
+        "text": "Compare the shade and texture before a larger order."
+      }
+    ]
+  },
+  "documents": {
+    "title": "Documents You Can Request",
+    "text": "Provided per batch where available. We do not publish documents we have not issued.",
+    "items": [
+      "Certificate of analysis (COA)",
+      "Safety data sheet (SDS)",
+      "INCI or material identity",
+      "Technical specification",
+      "Packaging information"
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "What is blue Nila?",
+        "answer": "A traditional Moroccan blue colour sold as a powder or as a stone."
+      },
+      {
+        "question": "What is the difference between powder and stone?",
+        "answer": "The powder is loose and easy to portion and repack. The stone is a solid piece. See the comparison table above."
+      },
+      {
+        "question": "What is it made of?",
+        "answer": "Identity can differ between suppliers and batches. We confirm it through documentation for each batch."
+      },
+      {
+        "question": "Can I order a sample?",
+        "answer": "Yes, ask when you request the specification. Availability depends on the batch."
+      },
+      {
+        "question": "What documents are available?",
+        "answer": "COA, SDS and technical data, per batch, on request."
+      },
+      {
+        "question": "What are the wholesale quantities?",
+        "answer": "The MOQ is confirmed on request for each format."
+      }
+    ],
+    "relatedText": "See also:",
+    "relatedLinks": [
+      {
+        "label": "Nila Mask",
+        "href": "/products/nila-mask"
+      },
+      {
+        "label": "Aker Fassi",
+        "href": "/products/aker-fassi"
+      },
+      {
+        "label": "Ghassoul Clay",
+        "href": "/products/ghassoul-clay"
+      }
+    ]
+  }
+};

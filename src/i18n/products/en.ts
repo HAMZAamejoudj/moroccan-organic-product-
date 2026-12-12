@@ -91,7 +91,7 @@ export const enProductsCatalog: ProductsCatalogDictionary = {
   bodyCare: {
     sectionTitle: "Body & Hammam Care Products",
     items: {
-      nilaMask: { title: "Nila mask", text: "Ready-to-use Nila face and body mask in 100 g jars, for spas and hammam rituals.", imageAlt: "Smooth blue-grey Nila mask cream being stirred with a wooden spatula", imageLabel: "Nila mask" },
+      nilaMask: { title: "Nila mask", text: "Ready-to-use Nila face and body mask in 100 g jars, for spas and hammam rituals.", imageAlt: "Smooth blue-grey Nila mask cream in a bowl", imageLabel: "Nila mask" },
       muskBars: { title: "Musk soap bars", text: "Handmade Moroccan soap bars, wrapped and labelled, for shops and gift sets.", imageAlt: "Handmade Moroccan soap bars wrapped in clear film and tied with labels on a cloth", imageLabel: "Musk soap bars" },
       bodyLotion: { title: "Body lotion", text: "Light daily body lotion in white 100 ml pump or spray bottles. Private label from 50 pieces.", imageAlt: "Rows of white 100 ml pump bottles for body lotion on a steel table", imageLabel: "Body lotion" },
       bodyScrub: { title: "Body scrub", text: "Golden granular body scrub in black jars for hammam and spa care.", imageAlt: "Open black jar of golden granular body scrub next to a jar of grey mask", imageLabel: "Body scrub" },
@@ -154,7 +154,7 @@ export const enArganOil: ArganOilDictionary = {
     rows: [
       ['INCI', 'Argania Spinosa Kernel Oil'],
       ['Grade', 'Cosmetic, unroasted, cold-pressed, deodorized on request'],
-      ['Certification', 'Organic certified (USDA / EU equivalent available)'],
+      ['Certification', 'Certification status confirmed per batch on request'],
       ['Acidity', '< 0.8% (Cosmetic grade standard)'],
       ['Packaging', '1 L, 5 L, 10 L, 25 L jerrycans and 200 L drums'],
       ['Minimum order', '5 litres'],
@@ -252,7 +252,7 @@ export const enPricklyPear: PricklyPearDictionary = {
     rows: [
       ['INCI', 'Opuntia Ficus-Indica Seed Oil'],
       ['Process', 'Cold-pressed, 100% pure, unrefined'],
-      ['Certification', 'Organic certified (USDA / EU equivalent available)'],
+      ['Certification', 'Certification status confirmed per batch on request'],
       ['Packaging', '1 L, 5 L, 10 L, 25 L HDPE drums and 15-30 ml bottles'],
       ['Minimum order', '1 litre'],
       ['Documents', 'Certificate of Analysis (COA), MSDS, Technical Data Sheet'],

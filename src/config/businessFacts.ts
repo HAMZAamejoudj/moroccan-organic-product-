@@ -117,7 +117,7 @@ export const businessFacts: BusinessFacts = {
   whatsapp: '+212 641 517 831',
   email: 'contact@moroccanorganicproducts.com',
   address: {
-    street: null,
+    street: 'Route de Safi 2159',
     city: 'Marrakech',
     postalCode: null,
     country: 'Morocco',

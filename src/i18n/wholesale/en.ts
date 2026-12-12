@@ -100,7 +100,6 @@ export const enWholesale: WholesaleDictionary = {
     ],
     certificationsTitle: 'Certifications & Accreditations',
     certifications: [
-      { name: 'Organic Production Certification', body: 'Ecocert / USDA NOP equivalent', number: 'MA-BIO-154' },
       { name: 'Food & Cosmetic Safety Registration', body: 'ONSSA Morocco', number: 'CAP.25.182.14' },
     ],
   },

@@ -25,7 +25,7 @@ export const deContact: ContactDictionary = {
     phoneLabel: 'Telefon & WhatsApp B2B',
     emailLabel: 'Offizielle E-Mail',
     locationLabel: 'Produktions- & Exportbetrieb',
-    locationValue: 'Marrakesch, Marokko',
+    locationValue: 'Route de Safi 2159, Marrakesch, Marokko',
     hoursLabel: 'Geschäftszeiten',
     hoursValue: 'Montag – Freitag: 9:00 – 18:00 Uhr (GMT+1)',
     btnWhatsApp: 'WhatsApp',

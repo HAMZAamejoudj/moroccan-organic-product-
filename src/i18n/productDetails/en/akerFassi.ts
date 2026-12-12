@@ -41,7 +41,7 @@ export const akerFassi: ProductDetailItem = {
         ['Authenticity Test', 'Turns vibrant red when moistened; rubs clean with water; zero chemical residue'],
         ['Cosmetic Functions', 'Long-lasting natural lip stain, cheek blush, radiance-enhancing facial mask booster'],
         ['Bulk MOQ', '1 kg in double-sealed opaque aluminum bags'],
-        ['Compliance', 'Heavy metals negative, synthetic azo dye test negative, vegan, cruelty-free'],
+        ['Compliance', 'Compliance documents confirmed per batch on request'],
       ],
     },
     benefits: {
@@ -89,6 +89,7 @@ export const akerFassi: ProductDetailItem = {
       ],
       relatedText: 'Frequently paired with:',
       relatedLinks: [
+        { label: "Matliya pot", href: "/products/moroccan-matliya" },
         { label: 'Bulk Argan Oil', href: '/products/argan-oil-bulk' },
         { label: 'Moroccan Black Soap', href: '/products/moroccan-black-soap' },
         { label: 'Ghassoul Clay', href: '/products/ghassoul-clay' },

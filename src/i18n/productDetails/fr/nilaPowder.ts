@@ -1,97 +1,226 @@
 import type { ProductDetailItem } from '../types';
 
 export const nilaPowder: ProductDetailItem = {
-    slug: 'nila-powder',
-    seo: {
-      title: "Poudre de Nila Bleue du Maroc en Gros | Minéral Saharien",
-      description:
-        "Achetez en gros. Poudre de nila bleue 100% naturelle du Sahara marocain en gros. Éclaircit le teint et estompe les taches brunes. Vrac et pots cosmétiques.",
-      ogTitle: 'Poudre de Nila Bleu Pur en Gros | Fournisseur Direct Maroc',
-      ogDescription:
-        'Poudre minérale et végétale de Nila bleu authentique du Sahara. Réduit les taches pigmentaires, unifie le teint, fournisseur B2B export mondial.',
+  "slug": "nila-powder",
+  "category": "Colorants et ingrédients cosmétiques traditionnels",
+  "seo": {
+    "title": "Nila bleu marocain en poudre et en pierre | Formats et qualité",
+    "description": "Achetez le Nila bleu marocain en poudre ou en pierre. Comparez les formats, voyez ce que nous confirmons par lot et demandez documents, échantillons et conditions de gros.",
+    "ogTitle": "Nila bleu marocain poudre et pierre | Gros",
+    "ogDescription": "Nila bleu en poudre et en pierre. Identité de l’ingrédient, granulométrie et documents confirmés par lot sur demande."
+  },
+  "intro": {
+    "title": "Nila bleu marocain — Formats poudre et pierre",
+    "lead": "Le Nila bleu est une couleur bleue traditionnelle marocaine vendue en poudre libre ou en pierre solide. Cette page compare les deux formats et indique ce que nous confirmons pour chaque lot. L’identité de l’ingrédient et les données de qualité sont confirmées par lot via la documentation, pas présumées.",
+    "breadcrumbCurrent": "Nila bleu poudre et pierre",
+    "btnQuote": "Demander les spécifications Nila",
+    "btnSample": "Se renseigner sur un échantillon"
+  },
+  "image": {
+    "src": "/images/product-nila-powder-bulk-and-jar.webp",
+    "alt": "Poudre de Nila bleu en vrac et en pot",
+    "label": "Poudre de Nila bleu"
+  },
+  "facts": [
+    {
+      "label": "Produit",
+      "value": "Nila bleu marocain"
     },
-    intro: {
-      title: 'Poudre de Nila Bleu Pur du Sahara — Vente en Gros',
-      lead: 'Le secret précieux des femmes sahraouies pour éclaircir et illuminer la peau. La poudre de Nila bleu est un pigment minéral et botanique naturel réputé pour son pouvoir éclaircissant spectaculaire. Elle atténue les taches brunes, unifie le teint, adoucit les zones sombres (coudes, genoux, aisselles) et protège la peau des agressions solaires.',
-      breadcrumbCurrent: 'Poudre de Nila Bleu',
-      btnQuote: 'Demander un Devis Nila',
-      btnSample: 'Commander un Échantillon',
+    {
+      "label": "Formats",
+      "value": "Poudre et pierre"
     },
-    image: {
-      src: '/images/product-nila-powder-bulk-and-jar.webp',
-      alt: "Poudre de Nila bleue en vrac à côté d’un pot ouvert de poudre de Nila marocaine",
-      label: 'Poudre de nila bleu du Sahara',
+    {
+      "label": "Granulométrie",
+      "value": "Confirmée par lot"
     },
-    facts: [
-      { label: 'Origine', value: 'Région saharienne du Sud Marocain (Guelmim, Tan-Tan, Laâyoune)' },
-      { label: 'Couleur & Texture', value: 'Poudre fine bleu roi profond, toucher soyeux' },
-      { label: 'Propriété Majeure', value: 'Éclaircissement naturel des taches sombres et unification du grain de peau' },
-      { label: 'Pureté', value: '100% pure sans additifs chimiques ni azurants optiques synthétiques' },
-      { label: 'Conditionnement Pro', value: 'Poudre en vrac 1 kg à 25 kg & pots cosmétiques hermétiques 100 g / 200 g' },
+    {
+      "label": "Identité de l’ingrédient",
+      "value": "Confirmée par lot via la documentation"
+    },
+    {
+      "label": "MOQ",
+      "value": "Sur demande"
+    }
+  ],
+  "specs": {
+    "title": "Formats et informations qualité",
+    "caption": "Nila bleu : informations confirmées par lot",
+    "head": [
+      "Élément",
+      "Détails"
     ],
-    specs: {
-      title: 'Spécifications Techniques & Pureté',
-      caption: 'Fiche d’analyse de la poudre de Nila bleu véritable',
-      head: ['Paramètre', 'Spécification'],
-      rows: [
-        ['Désignation INCI', 'Indigofera Tinctoria Leaf Powder / Mineral Blue Pigment'],
-        ['Couleur', 'Bleu cobalt intense et profond'],
-        ['Odeur', 'Minérale subtile et neutre'],
-        ['Action Cutanée', 'Inhibition de l’hyperpigmentation, effet lissant, action unifiante'],
-        ['Compatibilité Formulations', 'Masques argileux, crèmes éclaircissantes, gommages corporels, savons solides et savon noir'],
-        ['Granulométrie', 'Poudre micronisée ultra-fine pour dissolution et application uniforme'],
-        ['Quantité Minimale (MOQ)', 'Vrac : 1 kg | Pots Marque Blanche : 50 unités'],
-        ['Sécurité & Contrôle', 'Analysé sans métaux lourds toxiques, certifié conforme cosmétique UE et FDA'],
+    "rows": [
+      [
+        "Formats disponibles",
+        "Poudre et pierre solide, selon disponibilité"
       ],
-    },
-    benefits: {
-      title: 'L’Arme Secrète Anti-Taches et Teint Radieux',
-      paragraphs: [
-        'Utilisée depuis des générations dans les régions désertiques du Sahara marocain, la poudre de Nila bleu est le soin traditionnel par excellence pour préserver la clarté du teint face aux méfaits du soleil ardent.',
-        'Ses principes actifs agissent en diminuant visiblement l’intensité des taches pigmentaires, des cicatrices d’acné et de l’hyperpigmentation frictionnelle observée sur les coudes, genoux et zones intimes.',
+      [
+        "Identité de l’ingrédient",
+        "Confirmée par lot via INCI ou documentation matière"
       ],
-      bulletsTitle: 'Avantages Majeurs Pour Vos Formules Éclaircissantes :',
-      bullets: [
-        'Unification Visible du Teint : Estompe le mélasma (masque de grossesse) et les taches de soleil sans hydroquinone décapante.',
-        'Éclaircissement des Zones Rugueuses : Redonne douceur et clarté aux zones de frottement sombres du corps.',
-        'Effet Bonne Mine & Anti-Âge : Resserre le grain de peau et réduit l’apparence des ridules.',
-        'Synergie Exceptionnelle Hammam : Se combine remarquablement avec le savon noir ou l’argile blanche.',
+      [
+        "Couleur",
+        "Bleue ; la teinte peut varier d’un lot à l’autre, comparez avec un échantillon"
       ],
-    },
-    usageGuide: {
-      title: 'Protocoles de Soin Visage & Corps',
-      text: 'En masque visage : mélanger une demi-cuillère à café de Nila avec du yaourt nature ou de l’eau de rose et un peu d’argile blanche. Laisser poser 15 minutes puis rincer. En soin corps : incorporer une pincée de Nila dans le savon noir marocain avant le gommage au gant Kessa.',
-    },
-    howToOrder: {
-      title: 'Commande en Gros & Vrac Nila',
-      steps: [
-        { title: 'Validation de la pureté', text: 'Nous fournissons des échantillons pour certifier la haute pureté de notre Nila sans colorants industriels.' },
-        { title: 'Sélection du contenant', text: 'Vrac en sacs aluminisés scellés ou pots cosmétiques avec bouchon aluminium.' },
-        { title: 'Étiquetage sur mesure', text: 'Conception graphique et impression de vos étiquettes multilingues conformes.' },
-        { title: 'Livraison sécurisée', text: 'Expédition soignée avec suivi international direct depuis nos entrepôts marocains.' },
+      [
+        "Granulométrie",
+        "Confirmée par lot"
       ],
-    },
-    faq: {
-      title: 'Questions Fréquentes — Poudre de Nila',
-      items: [
-        {
-          question: 'La poudre de Nila teinte-t-elle la peau en bleu de façon permanente ?',
-          answer: 'Non, le bleu se rince parfaitement à l’eau tiède avec un savon doux ou un gant de toilette humide. Il ne laisse aucune coloration résiduelle sur la peau.',
-        },
-        {
-          question: 'Peut-on utiliser le Nila sur le visage et le corps ?',
-          answer: 'Oui, sa composition est douce et convient aussi bien pour des masques visage anti-taches que pour des gommages corps complets.',
-        },
-        {
-          question: 'Combien de temps faut-il pour observer des résultats sur les taches brunes ?',
-          answer: 'Les utilisatrices constatent un teint plus éclatant dès la première application, et une réduction visible des taches après 3 à 4 semaines d’application bimensuelle.',
-        },
+      [
+        "Emballage",
+        "Sacs en vrac, pots ou sachets, confirmés dans votre devis"
       ],
-      relatedText: 'Produits souvent associés :',
-      relatedLinks: [
-        { label: 'Aker Fassi Authentique', href: '/fr/products/aker-fassi' },
-        { label: 'Savon Noir Beldi', href: '/fr/products/moroccan-black-soap' },
-        { label: 'Huile de Figue de Barbarie', href: '/fr/products/prickly-pear-seed-oil-bulk' },
+      [
+        "Durée de conservation",
+        "Confirmée par lot, uniquement si vérifiée"
       ],
-    },
-  };
+      [
+        "Documents",
+        "COA, SDS et données techniques sur demande, par lot"
+      ],
+      [
+        "Marque blanche",
+        "Formats conditionnés sur demande"
+      ],
+      [
+        "MOQ",
+        "Sur demande"
+      ]
+    ]
+  },
+  "comparison": {
+    "title": "Nila bleu : poudre ou pierre",
+    "head": [
+      "Point",
+      "Poudre",
+      "Pierre"
+    ],
+    "rows": [
+      [
+        "Forme",
+        "Poudre bleue libre",
+        "Morceau bleu solide"
+      ],
+      [
+        "Usage acheteur typique",
+        "Reconditionnement, pots, assortiments de vente",
+        "Assortiments traditionnels, commerce spécialisé"
+      ],
+      [
+        "Manipulation",
+        "Facile à doser et à reconditionner",
+        "Généralement broyée ou dissoute par l’utilisateur final"
+      ],
+      [
+        "À vérifier",
+        "Identité de l’ingrédient, granulométrie, régularité de couleur",
+        "Identité de l’ingrédient, origine de la pierre, poids de la pièce"
+      ],
+      [
+        "Documentation",
+        "COA, SDS et données techniques sur demande",
+        "COA, SDS et données techniques sur demande"
+      ],
+      [
+        "Emballage",
+        "Sacs, pots, sachets",
+        "Boîtes, sacs, pièces individuelles"
+      ]
+    ]
+  },
+  "benefits": {
+    "title": "À propos du Nila bleu",
+    "paragraphs": [
+      "Le Nila bleu est une couleur bleue traditionnelle utilisée dans les traditions de beauté et domestiques marocaines. Il se vend en poudre ou en pierre. Le même nom désigne des produits dont l’identité et la qualité peuvent différer ; nous confirmons donc chaque lot par la documentation avant de chiffrer.",
+      "Pour un contenu produit plus détaillé sur le Nila, y compris le format pierre, le site spécialisé ci-dessous donne plus d’informations. Cette page se concentre sur l’approvisionnement en Nila pour les acheteurs en gros et en marque blanche."
+    ],
+    "bulletsTitle": "À confirmer avant de commander :",
+    "bullets": [
+      "Le format souhaité : poudre, pierre ou les deux.",
+      "L’identité de l’ingrédient, avec documentation.",
+      "La granulométrie et la couleur attendues.",
+      "L’usage prévu, car l’aptitude dépend de l’identité et de l’usage."
+    ]
+  },
+  "usageGuide": {
+    "title": "Usage prévu et précautions",
+    "text": "L’usage approprié du Nila dépend de son identité confirmée. Ne présumez pas qu’il convient à la peau, aux lèvres ou au contour des yeux sans documentation sur le colorant et son usage prévu. Faites un test cutané sur une petite zone avant tout usage sur la peau. Conservez le produit au sec et bien fermé."
+  },
+  "howToOrder": {
+    "title": "Étapes de commande",
+    "steps": [
+      {
+        "title": "Choisir le format",
+        "text": "Poudre, pierre ou les deux, avec la quantité prévue."
+      },
+      {
+        "title": "Recevoir la spécification",
+        "text": "Nous confirmons identité, granulométrie et emballage du lot."
+      },
+      {
+        "title": "Demander les documents",
+        "text": "Demandez COA, SDS et données techniques du lot."
+      },
+      {
+        "title": "Commander un échantillon",
+        "text": "Comparez teinte et texture avant une commande plus importante."
+      }
+    ]
+  },
+  "documents": {
+    "title": "Documents que vous pouvez demander",
+    "text": "Fournis par lot si disponibles. Nous ne publions pas de documents que nous n’avons pas établis.",
+    "items": [
+      "Certificat d’analyse (COA)",
+      "Fiche de données de sécurité (SDS)",
+      "INCI ou identité de la matière",
+      "Spécification technique",
+      "Informations d’emballage"
+    ]
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "items": [
+      {
+        "question": "Qu’est-ce que le Nila bleu ?",
+        "answer": "Une couleur bleue traditionnelle marocaine vendue en poudre ou en pierre."
+      },
+      {
+        "question": "Quelle différence entre poudre et pierre ?",
+        "answer": "La poudre est libre et facile à doser et reconditionner. La pierre est une pièce solide. Voir le tableau comparatif ci-dessus."
+      },
+      {
+        "question": "De quoi est-il fait ?",
+        "answer": "L’identité peut différer selon les fournisseurs et les lots. Nous la confirmons par la documentation pour chaque lot."
+      },
+      {
+        "question": "Puis-je commander un échantillon ?",
+        "answer": "Oui, demandez-le avec la spécification. La disponibilité dépend du lot."
+      },
+      {
+        "question": "Quels documents sont disponibles ?",
+        "answer": "COA, SDS et données techniques, par lot, sur demande."
+      },
+      {
+        "question": "Quelles sont les quantités de gros ?",
+        "answer": "Le MOQ est confirmé sur demande pour chaque format."
+      }
+    ],
+    "relatedText": "Voir aussi :",
+    "relatedLinks": [
+      {
+        "label": "Masque Nila",
+        "href": "/products/nila-mask"
+      },
+      {
+        "label": "Aker Fassi",
+        "href": "/products/aker-fassi"
+      },
+      {
+        "label": "Argile ghassoul",
+        "href": "/products/ghassoul-clay"
+      }
+    ]
+  }
+};

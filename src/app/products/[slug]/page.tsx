@@ -1,3 +1,4 @@
+import { photoExists } from '@/lib/images';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { SITE_URL, SITE_NAME } from '@/config/site';
@@ -50,7 +51,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       siteName: SITE_NAME,
       images: [
         {
-          url: `${SITE_URL}${item.image.src}`,
+          url: `${SITE_URL}${photoExists(item.image.src) ? item.image.src : '/logo.png'}`,
           alt: item.image.alt,
         },
       ],

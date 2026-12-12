@@ -10,12 +10,18 @@ export const ALL_PRODUCT_SLUGS = [
   'musk-soap-bars',
   'body-lotion',
   'body-scrub',
+  'moroccan-matliya',
+  'olive-oil',
+  'amlou',
+  'honey',
+  'cyperus-rotundus-oil',
 ] as const;
 
 export type ProductDetailSlug = (typeof ALL_PRODUCT_SLUGS)[number];
 
 export interface ProductDetailItem {
   slug: ProductDetailSlug;
+  category?: string;
   seo: {
     title: string;
     description: string;
@@ -40,6 +46,16 @@ export interface ProductDetailItem {
     caption: string;
     head: [string, string];
     rows: Array<[string, string]>;
+  };
+  comparison?: {
+    title: string;
+    head: string[];
+    rows: string[][];
+  };
+  documents?: {
+    title: string;
+    text: string;
+    items: string[];
   };
   benefits: {
     title: string;

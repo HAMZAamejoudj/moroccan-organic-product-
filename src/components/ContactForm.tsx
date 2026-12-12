@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import type { Locale } from '@/i18n';
 import { getContactDictionary } from '@/i18n/contact';
 import { CheckCircle2, AlertCircle } from '@/components/Icons';
@@ -28,6 +28,16 @@ export default function ContactForm({
     message: '',
     spamCheck: '',
   });
+
+  // Preselect the product when arriving from a product page (?product=<slug>&format=<format>).
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const product = params.get('product');
+    if (!product || !/^[a-z0-9-]{1,60}$/.test(product)) return;
+    const format = params.get('format');
+    const label = product.replace(/-/g, ' ') + (format && /^[a-z0-9-]{1,30}$/.test(format) ? ` (${format})` : '');
+    setFormData((prev) => (prev.message ? prev : { ...prev, message: `Product: ${label}\n` }));
+  }, []);
 
   const [status, setStatus] = useState<{
     type: 'idle' | 'sending' | 'success' | 'error';

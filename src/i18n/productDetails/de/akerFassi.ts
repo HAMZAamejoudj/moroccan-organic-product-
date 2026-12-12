@@ -89,6 +89,7 @@ export const akerFassi: ProductDetailItem = {
       ],
       relatedText: 'Weitere marokkanische Kostbarkeiten:',
       relatedLinks: [
+        { label: "Matliya-Topf", href: "/products/moroccan-matliya" },
         { label: 'Blaues Nila Pulver', href: '/de/products/nila-powder' },
         { label: 'Ghassoul Tonerde', href: '/de/products/ghassoul-clay' },
         { label: 'Reines Arganöl Kosmetik', href: '/de/products/argan-oil-bulk' },

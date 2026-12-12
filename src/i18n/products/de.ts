@@ -91,7 +91,7 @@ export const deProductsCatalog: ProductsCatalogDictionary = {
   bodyCare: {
     sectionTitle: "Körper- & Hammam-Pflege",
     items: {
-      nilaMask: { title: "Nila-Maske", text: "Gebrauchsfertige Nila-Maske für Gesicht und Körper in 100-g-Tiegeln, für Spas und Hammam-Rituale.", imageAlt: "Glatte blaugraue Nila-Maskencreme, mit einem Holzspatel gerührt", imageLabel: "Nila-Maske" },
+      nilaMask: { title: "Nila-Maske", text: "Gebrauchsfertige Nila-Maske für Gesicht und Körper in 100-g-Tiegeln, für Spas und Hammam-Rituale.", imageAlt: "Glatte blaugraue Nila-Maskencreme in einer Schüssel", imageLabel: "Nila-Maske" },
       muskBars: { title: "Moschus-Seife", text: "Handgemachte marokkanische Seifenstücke, verpackt und etikettiert, für Shops und Geschenksets.", imageAlt: "Handgemachte marokkanische Seifenstücke in Klarsichtfolie mit Etiketten auf einem Tuch", imageLabel: "Moschus-Seife" },
       bodyLotion: { title: "Körperlotion", text: "Leichte tägliche Körperlotion in weißen 100-ml-Pump- oder Sprühflaschen. Private Label ab 50 Stück.", imageAlt: "Reihen weißer 100-ml-Pumpflaschen für Körperlotion auf einem Edelstahltisch", imageLabel: "Körperlotion" },
       bodyScrub: { title: "Körperpeeling", text: "Goldenes, körniges Körperpeeling in schwarzen Tiegeln für Hammam- und Spa-Pflege.", imageAlt: "Geöffneter schwarzer Tiegel mit goldenem, körnigem Körperpeeling neben einem Tiegel mit grauer Maske", imageLabel: "Körperpeeling" },

@@ -1,97 +1,226 @@
 import type { ProductDetailItem } from '../types';
 
 export const nilaPowder: ProductDetailItem = {
-    slug: 'nila-powder',
-    seo: {
-      title: "Blaues Nila-Pulver Großhandel | Marokkanisches Mineral",
-      description:
-        "Jetzt kaufen: Natürliches blaues Nila-Pulver aus der marokkanischen Sahara im Großhandel. Klärt den Hautton und mildert Pigmentflecken. Kilos und Tiegel.",
-      ogTitle: 'Blaues Nila Pulver Großhandel | Direktimport Marokko',
-      ogDescription:
-        'Authentisches marokkanisches Sahara-Nila zur natürlichen Hautaufhellung und Verfeinerung. Hochreines Kosmetikpigment im Großhandel.',
+  "slug": "nila-powder",
+  "category": "Traditionelle Farb- und Kosmetikrohstoffe",
+  "seo": {
+    "title": "Marokkanisches blaues Nila als Pulver und Stein | Formate und Qualität",
+    "description": "Marokkanisches blaues Nila als Pulver oder Stein kaufen. Formate vergleichen, Chargenbestätigungen sehen und Dokumente, Muster und Großhandelskonditionen anfragen.",
+    "ogTitle": "Marokkanisches blaues Nila Pulver und Stein | Großhandel",
+    "ogDescription": "Blaues Nila als Pulver und Stein. Rohstoffidentität, Partikelgröße und Dokumente je Charge auf Anfrage bestätigt."
+  },
+  "intro": {
+    "title": "Marokkanisches blaues Nila — Pulver- und Steinformate",
+    "lead": "Blaues Nila ist eine traditionelle marokkanische blaue Farbe, die als loses Pulver oder als fester Stein verkauft wird. Diese Seite vergleicht beide Formate und zeigt, was wir je Charge bestätigen. Rohstoffidentität und Qualitätsdaten werden je Charge per Dokumentation bestätigt, nicht vorausgesetzt.",
+    "breadcrumbCurrent": "Blaues Nila Pulver und Stein",
+    "btnQuote": "Nila-Spezifikation anfragen",
+    "btnSample": "Nach einem Muster fragen"
+  },
+  "image": {
+    "src": "/images/product-nila-powder-bulk-and-jar.webp",
+    "alt": "Blaues Nila-Pulver als Großgebinde und im Glas",
+    "label": "Blaues Nila-Pulver"
+  },
+  "facts": [
+    {
+      "label": "Produkt",
+      "value": "Marokkanisches blaues Nila"
     },
-    intro: {
-      title: 'Blaues Nila Pulver aus der Sahara — Großhandel & Aufhellung',
-      lead: 'Das kostbare Schönheitsritual der Sahara-Frauen im Süden Marokkos. Blaues Nila-Pulver ist ein traditionelles botanisch-mineralisches Pigment mit nachgewiesener aufhellender und hautausgleichender Wirkung. Es mildert Pigment- und Sonnenflecken, gleicht den Hautton aus, verfeinert dunkle Reibungsstellen an Knien, Ellbogen und Achseln und regeneriert sonnenstrapazierte Haut.',
-      breadcrumbCurrent: 'Blaues Nila Pulver',
-      btnQuote: 'Nila-Angebot anfordern',
-      btnSample: 'Muster bestellen',
+    {
+      "label": "Formate",
+      "value": "Pulver und Stein"
     },
-    image: {
-      src: '/images/product-nila-powder-bulk-and-jar.webp',
-      alt: "Blaues Nila-Pulver als Schüttgut neben einem offenen Glas marokkanischem Nila-Pulver",
-      label: 'Blaues Nila Pulver aus der Sahara',
+    {
+      "label": "Partikelgröße",
+      "value": "Je Charge bestätigt"
     },
-    facts: [
-      { label: 'Herkunftsregion', value: 'Sahara-Oasen in Südmarokko (Guelmim, Tan-Tan, Laâyoune)' },
-      { label: 'Farbe & Textur', value: 'Tiefes Königsblau, samtweiches mikrofeines Puder' },
-      { label: 'Hauptwirkung', value: 'Sanfte Aufhellung von Hyperpigmentierungen und Glättung des Hautbildes' },
-      { label: 'Reinheitsgrad', value: '100% rein, ohne synthetische optische Aufheller oder Chemiefarben' },
-      { label: 'Gebindegrößen', value: 'Bulk-Alubeutel 1 kg bis 25 kg & Kosmetiktiegel 100 g / 200 g' },
+    {
+      "label": "Rohstoffidentität",
+      "value": "Je Charge per Dokumentation bestätigt"
+    },
+    {
+      "label": "MOQ",
+      "value": "Auf Anfrage"
+    }
+  ],
+  "specs": {
+    "title": "Formate und Qualitätsinformationen",
+    "caption": "Blaues Nila: je Charge bestätigte Angaben",
+    "head": [
+      "Punkt",
+      "Details"
     ],
-    specs: {
-      title: 'Technische Daten & Reinheitsstandards',
-      caption: 'Analytische Spezifikation des echten marokkanischen Nila-Pulvers',
-      head: ['Parameter', 'Spezifikation'],
-      rows: [
-        ['INCI-Bezeichnung', 'Indigofera Tinctoria Leaf Powder / Natural Mineral Blue Pigment'],
-        ['Farbton', 'Tiefes, sattes Kobalt- / Königsblau'],
-        ['Geruch', 'Dezent mineralisch-pflanzlich, vollkommen neutral'],
-        ['Dermatologische Wirkung', 'Aufhellung dunkler Hautpartien, Glättung der Textur, Ausgleich des Teints'],
-        ['Formulierungseignung', 'Tonerde-Masken, Aufhellungscremes, Körperpeelings, Savon Noir und Naturseifen'],
-        ['Partikelgröße', 'Mikronisiert für homogene Verteilung ohne Kratzeffekt auf der Haut'],
-        ['Mindestbestellmenge', 'Bulk: 1 kg | Private Label Tiegel: 50 Stück'],
-        ['Sicherheitsprüfung', 'Frei von toxischen Schwermetallen (Blei/Quecksilber), konform mit EU- und FDA-Kosmetikstandards'],
+    "rows": [
+      [
+        "Verfügbare Formate",
+        "Pulver und fester Stein, je nach Verfügbarkeit"
       ],
-    },
-    benefits: {
-      title: 'Der traditionelle Geheimtipp gegen Pigmentflecken und Unebenheiten',
-      paragraphs: [
-        'Seit Jahrhunderten schützt und pflegt das blaue Nila-Pulver die Haut der Sahraoui-Frauen vor den extremen Witterungsbedingungen der Wüste. Es gilt als stärkstes natürliches Schönheitsmittel für strahlende Helligkeit.',
-        'Die pflanzlichen Wirkstoffe hemmen sichtbar die Intensität von Melasma (Schwangerschaftsmaske), Altersflecken und Aknenarben. Zudem eignet es sich hervorragend, um rau gewordene, dunkle Körperzonen an Ellbogen und Knien aufzuhellen.',
+      [
+        "Rohstoffidentität",
+        "Je Charge per INCI oder Materialdokumentation bestätigt"
       ],
-      bulletsTitle: 'Exzellente Eigenschaften für aufhellende Kosmetikprodukte:',
-      bullets: [
-        'Ebenmäßiger Teint: Hellt Pigmentverschiebungen sanft auf ohne aggressive chemische Bleichmittel.',
-        'Sanft zu rauen Zonen: Regeneriert verhornte und dunkle Körperpartien spürbar.',
-        'Verfeinerte Poren & Anti-Aging: Wirkt straffend und minimiert feine Trockenheitsfältchen.',
-        'Ideale Hammam-Kombination: Entfaltet in schwarzer Seife oder Tonerde maximale Synergieeffekte.',
+      [
+        "Farbe",
+        "Blau; der Farbton kann zwischen Chargen variieren, mit Muster vergleichen"
       ],
-    },
-    usageGuide: {
-      title: 'Anwendungsrituale für Gesicht & Körper',
-      text: 'Als Gesichtsmaske: Einen halben Teelöffel Nila mit Naturjoghurt oder Rosenwasser und etwas weißer Tonerde verrühren. 15 Minuten einwirken lassen, danach mit warmem Wasser abwaschen. Als Körperbehandlung: Einen Teelöffel Nila in marokkanische schwarze Seife einrühren und vor dem Peeling mit dem Kessa-Handschuh anwenden.',
-    },
-    howToOrder: {
-      title: 'Großhandelsbezug & Eigenmarke',
-      steps: [
-        { title: 'Qualitätsprüfung', text: 'Wir stellen Vorabmuster bereit, um die Echtheit und Freiheit von Textilfarben zu belegen.' },
-        { title: 'Verpackungsvarianten', text: 'Lichtdichte Aluminiumbeutel im Großhandel oder versiegelte Tiegel mit Aludeckel.' },
-        { title: 'Etikettierung', text: 'Mehrsprachige Etikettengestaltung nach geltenden Kosmetikvorschriften.' },
-        { title: 'Zuverlässiger Versand', text: 'Verlässliche internationale Logistik direkt von unserem marokkanischen Standort.' },
+      [
+        "Partikelgröße",
+        "Je Charge bestätigt"
       ],
-    },
-    faq: {
-      title: 'Häufige Fragen — Blaues Nila Pulver',
-      items: [
-        {
-          question: 'Färbt das Nila-Pulver die Haut dauerhaft blau?',
-          answer: 'Nein, das Pigment lässt sich nach der Einwirkzeit mit warmem Wasser und milder Seife oder einem feuchten Waschlappen rückstandsfrei abwaschen.',
-        },
-        {
-          question: 'Ist Nila für empfindliche Gesichts- und Körperzonen sicher?',
-          answer: 'Ja, unser Nila ist 100% naturbelassen und frei von chemischen Zusätzen, wodurch es für empfindliche Partien bestens verträglich ist.',
-        },
-        {
-          question: 'Wann sind erste Aufhellungsergebnisse sichtbar?',
-          answer: 'Bereits nach der ersten Anwendung wirkt die Haut frischer und strahlender. Signifikante Aufhellungen von Pigmentflecken zeigen sich bei regelmäßiger Anwendung nach 3 bis 4 Wochen.',
-        },
+      [
+        "Verpackung",
+        "Großgebinde, Gläser oder Beutel, im Angebot bestätigt"
       ],
-      relatedText: 'Ergänzende Produkte:',
-      relatedLinks: [
-        { label: 'Echtes Aker Fassi', href: '/de/products/aker-fassi' },
-        { label: 'Schwarze Hammam-Seife', href: '/de/products/moroccan-black-soap' },
-        { label: 'Kaktusfeigenkernöl', href: '/de/products/prickly-pear-seed-oil-bulk' },
+      [
+        "Haltbarkeit",
+        "Je Charge bestätigt, nur wenn verifiziert"
       ],
-    },
-  };
+      [
+        "Dokumente",
+        "COA, SDS und technische Daten auf Anfrage, je Charge"
+      ],
+      [
+        "Private Label",
+        "Abgepackte Formate auf Anfrage"
+      ],
+      [
+        "MOQ",
+        "Auf Anfrage"
+      ]
+    ]
+  },
+  "comparison": {
+    "title": "Blaues Nila: Pulver oder Stein",
+    "head": [
+      "Punkt",
+      "Pulver",
+      "Stein"
+    ],
+    "rows": [
+      [
+        "Form",
+        "Loses blaues Pulver",
+        "Festes blaues Stück"
+      ],
+      [
+        "Typische Käuferverwendung",
+        "Umfüllen, Gläser, Verkaufssortimente",
+        "Traditionelle Sortimente, Fachhandel"
+      ],
+      [
+        "Handhabung",
+        "Leicht zu dosieren und umzufüllen",
+        "Wird meist vom Endnutzer zerrieben oder gelöst"
+      ],
+      [
+        "Zu prüfen",
+        "Rohstoffidentität, Partikelgröße, Farbkonstanz",
+        "Rohstoffidentität, Herkunft des Steins, Stückgewicht"
+      ],
+      [
+        "Dokumentation",
+        "COA, SDS und technische Daten auf Anfrage",
+        "COA, SDS und technische Daten auf Anfrage"
+      ],
+      [
+        "Verpackung",
+        "Beutel, Gläser, Säckchen",
+        "Schachteln, Beutel, Einzelstücke"
+      ]
+    ]
+  },
+  "benefits": {
+    "title": "Über blaues Nila",
+    "paragraphs": [
+      "Blaues Nila ist eine traditionelle blaue Farbe aus marokkanischen Schönheits- und Haushaltstraditionen. Es wird als Pulver oder als Stein verkauft. Derselbe Name steht für Produkte, die sich in Identität und Qualität unterscheiden können, daher bestätigen wir jede Charge per Dokumentation vor dem Angebot.",
+      "Ausführlichere Produktinhalte zu Nila, auch zum Steinformat, bietet die unten genannte Spezialseite. Diese Seite konzentriert sich auf die Belieferung von Großhandels- und Private-Label-Käufern."
+    ],
+    "bulletsTitle": "Vor der Bestellung zu klären:",
+    "bullets": [
+      "Das benötigte Format: Pulver, Stein oder beides.",
+      "Die Rohstoffidentität, mit Dokumentation.",
+      "Die erwartete Partikelgröße und Farbe.",
+      "Die vorgesehene Verwendung, denn die Eignung hängt von Identität und Verwendung ab."
+    ]
+  },
+  "usageGuide": {
+    "title": "Vorgesehene Verwendung und Hinweise",
+    "text": "Die geeignete Verwendung von Nila hängt von seiner bestätigten Identität ab. Gehen Sie nicht davon aus, dass es für Haut, Lippen oder die Augenpartie geeignet ist, solange Farbmittel und vorgesehene Verwendung nicht dokumentiert sind. Vor jeder Anwendung auf der Haut an einer kleinen Stelle testen. Trocken und gut verschlossen aufbewahren."
+  },
+  "howToOrder": {
+    "title": "Bestellschritte",
+    "steps": [
+      {
+        "title": "Format wählen",
+        "text": "Pulver, Stein oder beides, mit der erwarteten Menge."
+      },
+      {
+        "title": "Spezifikation erhalten",
+        "text": "Wir bestätigen Identität, Partikelgröße und Verpackung der Charge."
+      },
+      {
+        "title": "Dokumente anfragen",
+        "text": "Fragen Sie COA, SDS und technische Daten der Charge an."
+      },
+      {
+        "title": "Muster bestellen",
+        "text": "Vergleichen Sie Farbton und Textur vor einer größeren Bestellung."
+      }
+    ]
+  },
+  "documents": {
+    "title": "Anfragbare Dokumente",
+    "text": "Je Charge bereitgestellt, soweit vorhanden. Wir veröffentlichen keine Dokumente, die wir nicht ausgestellt haben.",
+    "items": [
+      "Analysezertifikat (COA)",
+      "Sicherheitsdatenblatt (SDS)",
+      "INCI oder Materialidentität",
+      "Technische Spezifikation",
+      "Verpackungsinformationen"
+    ]
+  },
+  "faq": {
+    "title": "Häufige Fragen",
+    "items": [
+      {
+        "question": "Was ist blaues Nila?",
+        "answer": "Eine traditionelle marokkanische blaue Farbe, verkauft als Pulver oder Stein."
+      },
+      {
+        "question": "Was ist der Unterschied zwischen Pulver und Stein?",
+        "answer": "Das Pulver ist lose und leicht zu dosieren und umzufüllen. Der Stein ist ein festes Stück. Siehe Vergleichstabelle oben."
+      },
+      {
+        "question": "Woraus besteht es?",
+        "answer": "Die Identität kann je Lieferant und Charge unterschiedlich sein. Wir bestätigen sie je Charge per Dokumentation."
+      },
+      {
+        "question": "Kann ich ein Muster bestellen?",
+        "answer": "Ja, fragen Sie zusammen mit der Spezifikation danach. Die Verfügbarkeit hängt von der Charge ab."
+      },
+      {
+        "question": "Welche Dokumente gibt es?",
+        "answer": "COA, SDS und technische Daten, je Charge, auf Anfrage."
+      },
+      {
+        "question": "Welche Großhandelsmengen gibt es?",
+        "answer": "Die MOQ wird für jedes Format auf Anfrage bestätigt."
+      }
+    ],
+    "relatedText": "Siehe auch:",
+    "relatedLinks": [
+      {
+        "label": "Nila-Maske",
+        "href": "/products/nila-mask"
+      },
+      {
+        "label": "Aker Fassi",
+        "href": "/products/aker-fassi"
+      },
+      {
+        "label": "Ghassoul-Ton",
+        "href": "/products/ghassoul-clay"
+      }
+    ]
+  }
+};

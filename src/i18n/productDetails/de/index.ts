@@ -10,6 +10,11 @@ import { nilaMask } from './nilaMask';
 import { muskSoapBars } from './muskSoapBars';
 import { bodyLotion } from './bodyLotion';
 import { bodyScrub } from './bodyScrub';
+import { cyperusRotundusOil } from './cyperusRotundusOil';
+import { honey } from './honey';
+import { amlou } from './amlou';
+import { oliveOil } from './oliveOil';
+import { moroccanMatliya } from './moroccanMatliya';
 
 export const deProductDetails: ProductDetailsDictionary = {
   'argan-hair-serum': arganHairSerum,
@@ -23,4 +28,9 @@ export const deProductDetails: ProductDetailsDictionary = {
   'musk-soap-bars': muskSoapBars,
   'body-lotion': bodyLotion,
   'body-scrub': bodyScrub,
+  'moroccan-matliya': moroccanMatliya,
+  'olive-oil': oliveOil,
+  'amlou': amlou,
+  'honey': honey,
+  'cyperus-rotundus-oil': cyperusRotundusOil,
 };

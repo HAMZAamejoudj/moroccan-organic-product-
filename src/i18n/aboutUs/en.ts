@@ -67,7 +67,7 @@ export const enAboutUs: AboutUsDictionary = {
   visitWorkshop: {
     sectionTitle: 'Visit Our Workshop in Morocco',
     addressLabel: 'Location',
-    addressValue: 'Marrakech, Kingdom of Morocco',
+    addressValue: 'Route de Safi 2159, Marrakech, Kingdom of Morocco',
     emailLabel: 'Direct Email',
     phoneLabel: 'Phone / WhatsApp B2B',
     hoursLabel: 'Office Hours',

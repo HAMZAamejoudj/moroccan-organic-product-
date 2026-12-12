@@ -89,6 +89,7 @@ export const akerFassi: ProductDetailItem = {
       ],
       relatedText: 'منتجات مغربية أصيلة أخرى:',
       relatedLinks: [
+        { label: "وعاء المطلية", href: "/products/moroccan-matliya" },
         { label: 'بودرة النيلة الزرقاء الصحراوية', href: '/ar/products/nila-powder' },
         { label: 'طين الغاسول المغربي الطبيعي', href: '/ar/products/ghassoul-clay' },
         { label: 'زيت أركان تجميلي نقي', href: '/ar/products/argan-oil-bulk' },

@@ -89,6 +89,7 @@ export const akerFassi: ProductDetailItem = {
       ],
       relatedText: 'Découvrez d’autres trésors marocains :',
       relatedLinks: [
+        { label: "Pot Matliya", href: "/products/moroccan-matliya" },
         { label: 'Poudre de Nila Bleu du Sahara', href: '/fr/products/nila-powder' },
         { label: 'Argile Ghassoul Pure', href: '/fr/products/ghassoul-clay' },
         { label: 'Huile d’Argan Pure Cosmétique', href: '/fr/products/argan-oil-bulk' },

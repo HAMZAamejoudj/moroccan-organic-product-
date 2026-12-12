@@ -100,7 +100,6 @@ export const arWholesale: WholesaleDictionary = {
     ],
     certificationsTitle: 'شهادات الجودة والاعتمادات',
     certifications: [
-      { name: 'شهادة الزراعة العضوية المعتمدة', body: 'مطابقة لمعايير الاتحاد الأوروبي و USDA', number: 'MA-BIO-154' },
       { name: 'اعتماد السلامة الصحية والغذائية', body: 'المكتب الوطني للسلامة الصحية (ONSSA) - المغرب', number: 'CAP.25.182.14' },
     ],
   },

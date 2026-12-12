@@ -11,7 +11,7 @@ body {
   --mop-green-dark: #243a2d;
   --mop-border: #e8e0d4;
   --mop-pad: 24px;
-  --mop-space: 64px;
+  --mop-space: 40px;
   --mop-font-body: var(--font-body), system-ui, -apple-system, "Segoe UI", sans-serif;
   --mop-font-head: var(--font-head), Georgia, "Times New Roman", serif;
 }
@@ -20,8 +20,8 @@ body {
   :root,
   html,
   body {
-    --mop-pad: 40px;
-    --mop-space: 96px;
+    --mop-pad: 32px;
+    --mop-space: 56px;
   }
 }
 
@@ -51,7 +51,7 @@ body {
 
 .mop-container {
   width: 100%;
-  max-width: 1200px;
+  max-width: 1320px;
   margin: 0 auto;
   padding: 0 var(--mop-pad);
 }
@@ -3225,3 +3225,18 @@ a.mop-whatsapp-fab__btn:active {
 .mop-footer .mop-share__list a:hover {
   background: rgba(255, 255, 255, 0.12);
 }
+
+/* Catalog: 3 larger cards per row on wide screens */
+.mop-catalog__grid { gap: 28px; }
+@media (min-width: 960px) {
+  .mop-catalog__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+}
+.mop-catalog__cell .mop-card__body { padding: 28px; }
+.mop-catalog__cell .mop-card__body h2,
+.mop-catalog__cell .mop-card__body h3 { font-size: 1.5rem; }
+.mop-catalog__cell .mop-card__body p { font-size: 1.05rem; line-height: 1.6; }
+
+/* Equal-height cards: the photo keeps a fixed 4:3 frame, the text area absorbs extra height */
+.mop-catalog__cell > .mop-card { height: 100%; }
+.mop-card__media { flex: none; width: 100%; aspect-ratio: 4 / 3; overflow: hidden; }
+.mop-card__media .mop-photo, .mop-card__media .mop-photo img { width: 100%; height: 100%; object-fit: cover; }

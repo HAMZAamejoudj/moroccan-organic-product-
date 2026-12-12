@@ -67,7 +67,7 @@ export const arAboutUs: AboutUsDictionary = {
   visitWorkshop: {
     sectionTitle: 'زيارة معملنا ومقر الإنتاج في المغرب',
     addressLabel: 'المقر الجغرافي',
-    addressValue: 'مراكش، المملكة المغربية',
+    addressValue: 'طريق آسفي 2159، مراكش، المملكة المغربية',
     emailLabel: 'البريد الإلكتروني المباشر',
     phoneLabel: 'الهاتف / واتساب المبيعات',
     hoursLabel: 'أوقات العمل الرسمية',

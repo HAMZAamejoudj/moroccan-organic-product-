@@ -65,7 +65,7 @@ export default function ProductDetailView({ slug, locale }: ProductDetailViewPro
     { name: item.intro.breadcrumbCurrent, path: canonicalPath },
   );
 
-  const contactPath = getLocalizedPath('/contact-us', locale);
+  const contactPath = getLocalizedPath(`/contact-us?product=${slug}`, locale);
   const cta = CTA_LOCALIZED[locale] || CTA_LOCALIZED.en;
 
   return (
@@ -78,7 +78,7 @@ export default function ProductDetailView({ slug, locale }: ProductDetailViewPro
             url: absoluteUrl(canonicalPath),
             name: item.intro.title,
             description: item.seo.description,
-            category: 'Cosmetics & Personal Care',
+            ...(item.category ? { category: item.category } : {}),
             brand: { '@type': 'Brand', name: 'Moroccan Organic Products' },
             manufacturer: organizationRef,
             ...(photoExists(item.image.src) ? { image: absoluteUrl(item.image.src) } : {}),
@@ -125,6 +125,12 @@ export default function ProductDetailView({ slug, locale }: ProductDetailViewPro
           />
         </Block>
 
+        {item.comparison && (
+          <Block title={item.comparison.title}>
+            <DataTable caption={item.comparison.title} head={item.comparison.head} rows={item.comparison.rows} />
+          </Block>
+        )}
+
         <Block title={item.benefits.title}>
           {item.benefits.paragraphs.map((p, idx) => (
             <p key={idx} style={{ marginBottom: '1rem', lineHeight: 1.7 }}>
@@ -159,6 +165,17 @@ export default function ProductDetailView({ slug, locale }: ProductDetailViewPro
         <Block title={item.howToOrder.title}>
           <Steps maxColumns={2} items={item.howToOrder.steps} />
         </Block>
+
+        {item.documents && (
+          <Block title={item.documents.title}>
+            <p style={{ lineHeight: 1.7, marginBottom: '1rem' }}>{item.documents.text}</p>
+            <ul className="mop-list">
+              {item.documents.items.map((d, idx) => (
+                <li key={idx}>{d}</li>
+              ))}
+            </ul>
+          </Block>
+        )}
 
         <Block title={item.faq.title}>
           <FaqList items={item.faq.items} />

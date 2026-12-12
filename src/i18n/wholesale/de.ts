@@ -100,7 +100,6 @@ export const deWholesale: WholesaleDictionary = {
     ],
     certificationsTitle: 'Zertifizierungen & Registrierungen',
     certifications: [
-      { name: 'Zertifizierter ökologischer Landbau', body: 'Ecocert / EU-Bio & USDA-Äquivalent', number: 'MA-BIO-154' },
       { name: 'Lebensmittel- & Kosmetikzulassung', body: 'ONSSA Marokko', number: 'CAP.25.182.14' },
     ],
   },

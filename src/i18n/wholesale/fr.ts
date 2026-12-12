@@ -100,7 +100,6 @@ export const frWholesale: WholesaleDictionary = {
     ],
     certificationsTitle: 'Certifications & Enregistrements',
     certifications: [
-      { name: 'Certification Agriculture Biologique', body: 'Ecocert / Équivalence UE & USDA', number: 'MA-BIO-154' },
       { name: 'Agrément Sanitaire & Cosmétique', body: 'ONSSA Maroc', number: 'CAP.25.182.14' },
     ],
   },

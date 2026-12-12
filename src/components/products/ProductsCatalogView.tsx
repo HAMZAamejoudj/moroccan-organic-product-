@@ -1,5 +1,6 @@
 import type { Locale } from '@/i18n';
 import { getProductsCatalogDictionary } from '@/i18n/products';
+import { getProductDetail } from '@/i18n/productDetails';
 import Button from '@/components/site/Button';
 import Section from '@/components/site/Section';
 import SectionStack from '@/components/site/SectionStack';
@@ -41,6 +42,12 @@ export default function ProductsCatalogView({ locale }: ProductsCatalogViewProps
     path: getLocalizedPath('/products', locale),
   });
 
+  const NEW_SLUGS = ['moroccan-matliya', 'olive-oil', 'amlou', 'honey', 'cyperus-rotundus-oil'] as const;
+  const newItems = NEW_SLUGS.flatMap((s) => {
+    const d = getProductDetail(s, locale);
+    return d ? [{ slug: s, d }] : [];
+  });
+
   const productPages = [
     { name: dict.cosmeticOils.items.argan.title, path: getLocalizedPath('/products/argan-oil-bulk', locale) },
     { name: dict.cosmeticOils.items.pricklyPear.title, path: getLocalizedPath('/products/prickly-pear-seed-oil-bulk', locale) },
@@ -55,6 +62,7 @@ export default function ProductsCatalogView({ locale }: ProductsCatalogViewProps
     { name: dict.bodyCare.items.muskBars.title, path: getLocalizedPath('/products/musk-soap-bars', locale) },
     { name: dict.bodyCare.items.bodyLotion.title, path: getLocalizedPath('/products/body-lotion', locale) },
     { name: dict.bodyCare.items.bodyScrub.title, path: getLocalizedPath('/products/body-scrub', locale) },
+    ...newItems.map(({ slug, d }) => ({ name: d.intro.breadcrumbCurrent, path: getLocalizedPath(`/products/${slug}`, locale) })),
   ];
 
   const cosmeticOils: CardData[] = [
@@ -163,6 +171,13 @@ export default function ProductsCatalogView({ locale }: ProductsCatalogViewProps
         label: dict.traditional.items.tbrima.imageLabel,
       },
     },
+    ...newItems.map(({ slug, d }) => ({
+      title: d.intro.breadcrumbCurrent,
+      text: d.seo.ogDescription,
+      href: getLocalizedPath(`/products/${slug}`, locale),
+      linkLabel: VIEW_PRODUCT_LABEL[locale],
+      slot: { src: d.image.src, alt: d.image.alt, label: d.image.label },
+    })),
   ];
 
   const bodyCare: CardData[] = [
@@ -172,7 +187,7 @@ export default function ProductsCatalogView({ locale }: ProductsCatalogViewProps
       href: getLocalizedPath('/products/nila-mask', locale),
       linkLabel: VIEW_PRODUCT_LABEL[locale],
       slot: {
-        src: '/images/nila-mask-cream-texture-wooden-spatula.webp',
+        src: '/images/nila-mask-cream-bowl.webp',
         alt: dict.bodyCare.items.nilaMask.imageAlt,
         label: dict.bodyCare.items.nilaMask.imageLabel,
       },

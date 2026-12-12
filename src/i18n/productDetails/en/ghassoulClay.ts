@@ -41,7 +41,7 @@ export const ghassoulClay: ProductDetailItem = {
         ['Iron Oxide (Fe2O3)', '1.0% – 2.0% (Microcirculation stimulation)'],
         ['Potassium & Sodium (K2O / Na2O)', '0.5% – 1.8% (Osmotic balance)'],
         ['Microbiological Standard', 'Aerobic mesophilic count < 100 CFU/g, Pathogen free, E. coli & Salmonella absent'],
-        ['Heavy Metals', 'Lead (Pb) < 10 ppm, Arsenic (As) < 3 ppm, Cadmium (Cd) < 0.5 ppm, compliant with EU regulations'],
+        ['Heavy Metals', 'Analysis results provided per batch where available, on request'],
       ],
     },
     benefits: {
@@ -52,7 +52,7 @@ export const ghassoulClay: ProductDetailItem = {
       ],
       bulletsTitle: 'Key Professional Applications:',
       bullets: [
-        'Detoxifying Face Mask: Clears stubborn blackheads, unclogs congested pores, and tightens skin texture.',
+        'Traditional Face Mask: used in the Moroccan hammam to cleanse the skin.',
         'Natural Volumizing Shampoo: Absorbs excess oil at the scalp roots, cleanses hair without surfactants, and adds remarkable volume.',
         'Full Body Hammam Wrap: Relieves tired muscles, remineralizes the epidermis, and leaves the skin feeling baby-soft.',
         'Scalp Soother: Eliminates dandruff flakes and soothes irritated, sensitive scalp conditions.',
@@ -67,7 +67,7 @@ export const ghassoulClay: ProductDetailItem = {
       steps: [
         { title: 'Choose format', text: 'Select ultra-fine cosmetic micronized powder or natural sun-dried raw flakes (plaquettes).' },
         { title: 'Quantity & packaging', text: '25 kg heavy-duty paper sacks with PE liner or retail-ready branded pouches.' },
-        { title: 'Quality documentation', text: 'Full COA with heavy metal analysis, microbial safety report, and Ecocert certificate.' },
+        { title: 'Quality documentation', text: 'Documents such as COA and SDS are provided per batch where available, on request.' },
         { title: 'Dispatch', text: 'Available for consolidated pallet shipping or full 20ft container loads.' },
       ],
     },
@@ -84,7 +84,7 @@ export const ghassoulClay: ProductDetailItem = {
         },
         {
           question: 'Do you provide heavy metal lab reports for import approval?',
-          answer: 'Yes, every production batch is thoroughly tested by accredited laboratories for heavy metals (lead, arsenic, mercury, cadmium) and microbial safety to satisfy EU and FDA regulatory standards.',
+          answer: 'Analysis documents are provided per batch where available. Ask us what you need for your import file.',
         },
       ],
       relatedText: 'Frequently paired with:',
