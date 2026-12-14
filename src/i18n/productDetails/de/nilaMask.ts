@@ -2,8 +2,8 @@ import type { ProductDetailItem } from '../types';
 
 export const nilaMask: ProductDetailItem = {
     slug: "nila-mask",
-    seo: { title: "Nila-Maske Großhandel | Marokkanische Gesichts- & Körpermaske", description: "Jetzt kaufen: Marokkanische Nila-Maske in 100-g-Tiegeln mit Aluminiumdeckel. Großhandel und Private Label ab 50 Stück, verkaufsfertig für Spas, Hammams und Shops.", ogTitle: "Marokkanische Nila-Maske im Großhandel | Private-Label-Lieferant", ogDescription: "Gebrauchsfertige Nila-Maske in 100-g-Tiegeln aus Marokko. Handelstiegel, Großgebinde und Private Label ab 50 Stück." },
-    intro: { title: "Marokkanische Nila-Maske — Großhandel & Private Label", lead: "Unsere Nila-Maske ist eine gebrauchsfertige blaugraue Maske auf Basis von traditionellem marokkanischem Nila, abgefüllt in 100-g-Tiegeln mit Aluminiumdeckel. Sie ist für Spas, Hammams, Shops und Marken gedacht, die ein fertiges Nila-Produkt statt loser Pulver wollen.", breadcrumbCurrent: "Nila-Maske", btnQuote: "Angebot für Nila-Maske anfragen", btnSample: "Muster bestellen" },
+    seo: { title: "Nila-Maske Großhandel | Marokkanische Gesichts- und Körpermaske", description: "Jetzt kaufen: Marokkanische Nila-Maske in 100-g-Tiegeln mit Aluminiumdeckel. Großhandel und Private Label ab 50 Stück, verkaufsfertig für Spas, Hammams und Shops.", ogTitle: "Marokkanische Nila-Maske im Großhandel | Private-Label-Lieferant", ogDescription: "Gebrauchsfertige Nila-Maske in 100-g-Tiegeln aus Marokko. Handelstiegel, Großgebinde und Private Label ab 50 Stück." },
+    intro: { title: "Marokkanische Nila-Maske — Großhandel und Private Label", lead: "Unsere Nila-Maske ist eine gebrauchsfertige blaugraue Maske auf Basis von traditionellem marokkanischem Nila, abgefüllt in 100-g-Tiegeln mit Aluminiumdeckel. Sie ist für Spas, Hammams, Shops und Marken gedacht, die ein fertiges Nila-Produkt statt loser Pulver wollen.", breadcrumbCurrent: "Nila-Maske", btnQuote: "Angebot für Nila-Maske anfragen", btnSample: "Muster bestellen" },
     image: { src: "/images/nila-mask-cream-bowl.webp", alt: "Glatte blaugraue Nila-Maskencreme in einer Schüssel", label: "Nila-Maske" },
     facts: [
       { label: "Produkt", value: "Gebrauchsfertige Nila-Maske für Gesicht und Körper" },
@@ -30,7 +30,7 @@ export const nilaMask: ProductDetailItem = {
         "Ihre Marke: Etikett, Farbe und Duft ab 50 Stück.",
       ] },
     usageGuide: { title: "Anwendung", text: "Dünn und gleichmäßig auf gereinigte, feuchte Haut auftragen und Augen sowie Lippen aussparen. Etwa 10 Minuten einwirken lassen und mit lauwarmem Wasser abspülen. Zuerst an einer kleinen Stelle testen, ein- bis zweimal pro Woche anwenden. Die endgültigen Hinweise richten sich nach Ihrer freigegebenen Rezeptur." },
-    howToOrder: { title: "Schritte für Großhandel & Private Label", steps: [
+    howToOrder: { title: "Schritte für Großhandel und Private Label", steps: [
         { title: "Tiegel wählen", text: "Wählen Sie Tiegelgröße und Deckelfarbe für Ihr Sortiment." },
         { title: "Rezeptur abstimmen", text: "Textur- und Duftoptionen besprechen wir vor der Produktion." },
         { title: "Etikettierung mit Ihrer Marke", text: "Wir bringen Ihr Etikett mit Chargennummer an." },

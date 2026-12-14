@@ -5,7 +5,7 @@ export const enWholesale: WholesaleDictionary = {
     title: "Wholesale Moroccan Beauty Products | Bulk Argan Oil",
     description:
       "Buy certified organic Moroccan beauty products and pure oils in bulk from Marrakech: argan oil, prickly pear oil, black soap, worldwide export.",
-    ogTitle: 'Moroccan Beauty Products & Argan Oil Wholesale | Bulk Supplier',
+    ogTitle: 'Moroccan Beauty Products and Argan Oil Wholesale | Bulk Supplier',
     ogDescription:
       'Direct producer wholesale supply: bulk argan oil, prickly pear seed oil, Moroccan black soap and private label beauty products with worldwide export documents.',
   },
@@ -40,24 +40,24 @@ export const enWholesale: WholesaleDictionary = {
     imageLabel: 'Jerrycans and drums',
   },
   formats: {
-    sectionTitle: 'Wholesale Formats & Packaging',
+    sectionTitle: 'Wholesale Formats and Packaging',
     tableCaption: 'Wholesale formats overview',
     tableHead: ['Format', 'Sizes', 'Best for'],
     rows: [
       {
         format: 'Bulk containers',
-        sizes: '1 L, 5 L, 10 L, 25 L HDPE jerrycans & 200 L drums',
+        sizes: '1 L, 5 L, 10 L, 25 L HDPE jerrycans and 200 L drums',
         bestFor: 'Formulators, cosmetic labs and own-filling facilities',
       },
       {
         format: 'Retail bottles',
-        sizes: '30 ml, 50 ml, 100 ml glass dropper & pump bottles',
+        sizes: '30 ml, 50 ml, 100 ml glass dropper and pump bottles',
         bestFor: 'Boutiques, salons, spas and online e-commerce sellers',
       },
     ],
     privateLabelRow: {
       format: 'Private label',
-      sizes: 'Custom branding & packaging from 50 pieces',
+      sizes: 'Custom branding and packaging from 50 pieces',
       leadText: 'Turnkey private label collections — see ',
       linkText: 'Private Label',
     },
@@ -96,11 +96,11 @@ export const enWholesale: WholesaleDictionary = {
       'Material Safety Data Sheet (MSDS / SDS) compliant with international regulations',
       'Technical Data Sheet (TDS) with detailed physicochemical specifications',
       'Certificate of Origin (EUR.1 / Chamber of Commerce certified)',
-      'Phytosanitary & sanitary inspection certificates where required',
+      'Phytosanitary and sanitary inspection certificates where required',
     ],
-    certificationsTitle: 'Certifications & Accreditations',
+    certificationsTitle: 'Certifications and Accreditations',
     certifications: [
-      { name: 'Food & Cosmetic Safety Registration', body: 'ONSSA Morocco', number: 'CAP.25.182.14' },
+      { name: 'Food and Cosmetic Safety Registration', body: 'ONSSA Morocco', number: 'CAP.25.182.14' },
     ],
   },
   faq: {

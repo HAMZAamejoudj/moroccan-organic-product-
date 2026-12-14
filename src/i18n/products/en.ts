@@ -2,10 +2,10 @@ import type { ProductsCatalogDictionary, ArganOilDictionary, PricklyPearDictiona
 
 export const enProductsCatalog: ProductsCatalogDictionary = {
   seo: {
-    title: "Moroccan Cosmetic Oils & Beauty Catalog | Wholesale",
+    title: "Moroccan Cosmetic Oils and Beauty Catalog | Wholesale",
     description:
       "Buy bulk Moroccan organic beauty products: pure argan oil, prickly pear seed oil, black soap, ghassoul clay and private label.",
-    ogTitle: 'Moroccan Cosmetic Oils & Beauty Products Wholesale',
+    ogTitle: 'Moroccan Cosmetic Oils and Beauty Products Wholesale',
     ogDescription:
       'Bulk argan oil, prickly pear seed oil and traditional Moroccan hammam products for brands, formulators and distributors.',
   },
@@ -89,10 +89,10 @@ export const enProductsCatalog: ProductsCatalogDictionary = {
     },
   },
   bodyCare: {
-    sectionTitle: "Body & Hammam Care Products",
+    sectionTitle: "Body and Hammam Care Products",
     items: {
       nilaMask: { title: "Nila mask", text: "Ready-to-use Nila face and body mask in 100 g jars, for spas and hammam rituals.", imageAlt: "Smooth blue-grey Nila mask cream in a bowl", imageLabel: "Nila mask" },
-      muskBars: { title: "Musk soap bars", text: "Handmade Moroccan soap bars, wrapped and labelled, for shops and gift sets.", imageAlt: "Handmade Moroccan soap bars wrapped in clear film and tied with labels on a cloth", imageLabel: "Musk soap bars" },
+      muskBars: { title: "Musk bars", text: "Handmade Moroccan soap bars, wrapped and labelled, for shops and gift sets.", imageAlt: "Handmade Moroccan soap bars wrapped in clear film and tied with labels on a cloth", imageLabel: "Musk bars" },
       bodyLotion: { title: "Body lotion", text: "Light daily body lotion in white 100 ml pump or spray bottles. Private label from 50 pieces.", imageAlt: "Rows of white 100 ml pump bottles for body lotion on a steel table", imageLabel: "Body lotion" },
       bodyScrub: { title: "Body scrub", text: "Golden granular body scrub in black jars for hammam and spa care.", imageAlt: "Open black jar of golden granular body scrub next to a jar of grey mask", imageLabel: "Body scrub" },
     },
@@ -221,7 +221,7 @@ export const enPricklyPear: PricklyPearDictionary = {
   seo: {
     title: 'Bulk Prickly Pear Seed Oil Morocco | 100% Pure Cactus Seed Oil Wholesale',
     description:
-      'Buy pure cold-pressed Moroccan prickly pear seed oil in bulk & dropper bottles. Certified organic, batch analysis & export documents.',
+      'Buy pure cold-pressed Moroccan prickly pear seed oil in bulk and dropper bottles. Certified organic, batch analysis and export documents.',
     ogTitle: 'Bulk Prickly Pear Seed Oil Morocco | Wholesale Cactus Seed Oil',
     ogDescription:
       'Pure unrefined Moroccan prickly pear (cactus) seed oil in bulk and retail formats for cosmetics manufacturers and beauty brands.',

@@ -11,7 +11,7 @@ export const arganHairSerum: ProductDetailItem = {
         'Erstklassiges Argan Haarserum aus Marokko. Seidiger Glanz, Hitzeschutz, Anti-Frizz. Fassware und individuelle Markenabfüllung.',
     },
     intro: {
-      title: 'Argan Haarserum — Großhandel & Private Label',
+      title: 'Argan Haarserum — Großhandel und Private Label',
       lead: 'Ein ultraleichtes Haarserum mit Dry-Touch-Finish auf Basis von 100% reinem marokkanischem Arganöl. Es versiegelt die Schuppenschicht der Haare, eliminiert Frizz sofort, schützt vor Föhnhitze und Glätteisen und verleiht einen brillanten Spiegelglanz ohne zu beschweren oder zu fetten. Erhältlich in Großgebinden sowie in individuellen Markenflaschen mit Pipette oder Serumspender.',
       breadcrumbCurrent: 'Argan Haarserum',
       btnQuote: 'Serumanfrage stellen',
@@ -25,17 +25,17 @@ export const arganHairSerum: ProductDetailItem = {
     facts: [
       { label: 'Hauptwirkstoff', value: '100% natives marokkanisches Arganöl (Argania Spinosa)' },
       { label: 'Rezeptur', value: 'Botanische Wirkstoffkombination (Argan, Süßmandel, Jojoba, Vitamin E)' },
-      { label: 'Haptik & Finish', value: 'Dry-Touch, sofort einziehend, nicht fettend' },
-      { label: 'Gebindegrößen', value: 'Bulk 1L, 5L, 25L Kanister & Retailflaschen 30ml, 50ml, 100ml' },
+      { label: 'Haptik und Finish', value: 'Dry-Touch, sofort einziehend, nicht fettend' },
+      { label: 'Gebindegrößen', value: 'Bulk 1L, 5L, 25L Kanister und Retailflaschen 30ml, 50ml, 100ml' },
       { label: 'Mindestbestellmenge', value: 'Ab 50 Einheiten mit Ihrem individuellem Etikettendesign' },
     ],
     specs: {
-      title: 'Technische Spezifikationen & Rezeptur',
+      title: 'Technische Spezifikationen und Rezeptur',
       caption: 'Analytische Produktdaten für Argan Haarserum',
       head: ['Parameter', 'Details'],
       rows: [
         ['INCI-Zusammensetzung', 'Argania Spinosa Kernel Oil, Prunus Amygdalus Dulcis Oil, Simmondsia Chinensis Seed Oil, Tocopherol, natürlicher Duft (optional)'],
-        ['Aussehen & Konsistenz', 'Klares, goldfarbenes Fluid mit seidiger, fließender Viskosität'],
+        ['Aussehen und Konsistenz', 'Klares, goldfarbenes Fluid mit seidiger, fließender Viskosität'],
         ['Duftvarianten', 'Pur unparfümiert oder feine Duftnoten (Neroli/Orangenblüte, Atlas-Zeder, Amber-Vanille)'],
         ['Geeignete Haartypen', 'Alle Haartypen, besonders trockenes, krauses, chemisch behandeltes oder hitzegeschädigtes Haar'],
         ['Hauptfunktionen', 'Frizz-Kontrolle, Spitzenversiegelung, thermischer Hitzeschutz, Entwirrung'],
@@ -45,7 +45,7 @@ export const arganHairSerum: ProductDetailItem = {
       ],
     },
     benefits: {
-      title: 'Salon-Performance & Professionelle Pflegewirkung',
+      title: 'Salon-Performance und Professionelle Pflegewirkung',
       paragraphs: [
         'Dieses Haarserum wurde von Kosmetikchemikern in Marrakesch entwickelt und verbindet die regenerierende Kraft kaltgepressten Arganöls mit der Geschmeidigkeit von Süßmandelöl und dem sebumregulierenden Jojobaöl. Im Gegensatz zu herkömmlichen Seren mit schweren Mineralölen zieht diese pflanzliche Rezeptur augenblicklich in die Haarfaser ein.',
         'Der hohe Gehalt an Linolsäure (Omega-6) und natürlichem Vitamin E füllt die Lipidbarrieren geschädigter Haarschichten wieder auf, die durch Färben, Blondieren und Hitzebeanspruchung geschwächt wurden.',
@@ -59,16 +59,16 @@ export const arganHairSerum: ProductDetailItem = {
       ],
     },
     usageGuide: {
-      title: 'Anwendungsempfehlung & Friseurtipps',
+      title: 'Anwendungsempfehlung und Friseurtipps',
       text: '2 bis 3 Tropfen in den Handflächen verreiben und gleichmäßig in die mittleren Längen und Spitzen des handtuchtrockenen oder trockenen Haares einarbeiten. Als Hitzeschutz vor dem Föhnen oder als glanzgebendes Finish anwenden.',
     },
     howToOrder: {
-      title: 'Bestellprozess & Private Label Abwicklung',
+      title: 'Bestellprozess und Private Label Abwicklung',
       steps: [
-        { title: 'Flaschenauswahl & Duft', text: 'Wählen Sie Ihren Flaschentyp (Pipette, Serum-Pumpe, Sprühkopf) und die gewünschte Duftnote.' },
+        { title: 'Flaschenauswahl und Duft', text: 'Wählen Sie Ihren Flaschentyp (Pipette, Serum-Pumpe, Sprühkopf) und die gewünschte Duftnote.' },
         { title: 'Mustertests', text: 'Wir versenden 50-ml-Testmuster für Praxistests und Qualitätsprüfung.' },
-        { title: 'Etikettendesign & Freigabe', text: 'Umsetzung Ihrer Markenetiketten mit abriebfestem, ölbeständigem Druck.' },
-        { title: 'Produktion & weltweiter Versand', text: 'Hygienische Abfüllung und schneller Luft- oder Seefracht-Export innerhalb von 7–10 Tagen.' },
+        { title: 'Etikettendesign und Freigabe', text: 'Umsetzung Ihrer Markenetiketten mit abriebfestem, ölbeständigem Druck.' },
+        { title: 'Produktion und weltweiter Versand', text: 'Hygienische Abfüllung und schneller Luft- oder Seefracht-Export innerhalb von 7–10 Tagen.' },
       ],
     },
     faq: {

@@ -4,22 +4,22 @@ export const moroccanMatliya: ProductDetailItem = {
   "slug": "moroccan-matliya",
   "category": "Traditionelle Farbkosmetik",
   "seo": {
-    "title": "Marokkanische Matliya, Aker-Fassi-Tontopf | Formate und Bezug",
+    "title": "Aker-Fassi-Tontopf (Marokkanische Matliya) | Formate und Bezug",
     "description": "Marokkanischen Matliya-Topf kaufen oder anfragen. Vergleich mit Aker-Fassi-Pulver, Spezifikationen, Verpackung und Großhandelskonditionen.",
-    "ogTitle": "Marokkanischer Matliya-Topf | Traditionelles Aker-Fassi-Format",
+    "ogTitle": "Aker-Fassi-Tontopf | Traditionelles marokkanisches Matliya-Format",
     "ogDescription": "Traditionelles marokkanisches Matliya-Topfformat rund um Aker Fassi. Spezifikationen, Verpackung und Großhandelskonditionen je Referenz bestätigt."
   },
   "intro": {
-    "title": "Matliya — Traditioneller marokkanischer Aker-Fassi-Topf",
+    "title": "Aker-Fassi-Tontopf — Traditionelle marokkanische Matliya",
     "lead": "Die Matliya ist eine traditionelle Topfdarreichung rund um Aker Fassi, die in Marokko für Lippen und Wangen genutzte rote Farbe. Diese Seite erklärt das Format und den Unterschied zu losem Aker-Fassi-Pulver. Was der Topf genau enthält (leerer Tongefäß, mit Pigment beschichteter Topf oder fertiges Kosmetikprodukt), wird je Referenz im Angebot bestätigt.",
-    "breadcrumbCurrent": "Matliya-Topf",
+    "breadcrumbCurrent": "Aker-Fassi-Tontopf",
     "btnQuote": "Matliya-Spezifikation anfragen",
     "btnSample": "Nach einem Muster fragen"
   },
   "image": {
     "src": "/images/moroccan-matliya.webp",
     "alt": "Kleine traditionelle marokkanische Tontöpfe, naturbelassen und farbig glasiert",
-    "label": "Matliya-Töpfe"
+    "label": "Aker-Fassi-Tontopf"
   },
   "facts": [
     {

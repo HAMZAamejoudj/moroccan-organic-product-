@@ -31,7 +31,7 @@ export const BENEFIT_TARGETS: Record<BenefitKey, { href: string }> = {
 
 const en: BenefitsDictionary = {
   seo: {
-    title: 'Benefits of Moroccan Argan Oil, Prickly Pear Oil & Hammam Products',
+    title: 'Benefits of Moroccan Argan Oil, Prickly Pear Oil and Hammam Products',
     description:
       'Why brands and spas choose Moroccan argan oil, prickly pear seed oil, black soap, ghassoul, Nila and Aker Fassi: key benefits and uses for your range.',
   },

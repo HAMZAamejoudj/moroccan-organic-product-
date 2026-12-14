@@ -5,7 +5,7 @@ export const akerFassi: ProductDetailItem = {
     seo: {
       title: "Authentic Aker Fassi Wholesale | Pure Poppy Powder",
       description:
-        "Buy Aker Fassi wholesale from Fez: poppy petal and pomegranate bark powder for natural cosmetics. Bulk & private label.",
+        "Buy Aker Fassi wholesale from Fez: poppy petal and pomegranate bark powder for natural cosmetics. Bulk and private label.",
       ogTitle: 'Wholesale Authentic Aker Fassi | Moroccan Poppy Powder',
       ogDescription:
         'Traditional Moroccan crimson cosmetic pigment made from poppy petals and pomegranate. Bulk and terracotta pots from Fez producer.',
@@ -27,14 +27,14 @@ export const akerFassi: ProductDetailItem = {
       { label: '100% Natural', value: 'Free of synthetic dyes, lead, carmine, and artificial colorants' },
       { label: 'Appearance', value: 'Lustrous, deep ruby-red powder with a metallic bronze-gold reflection' },
       { label: 'Pigment Type', value: 'Water-soluble natural plant anthocyanins' },
-      { label: 'Packaging', value: '500 g, 1 kg, 5 kg airtight bulk bags & traditional terracotta clay pots (bellas)' },
+      { label: 'Packaging', value: '500 g, 1 kg, 5 kg airtight bulk bags and traditional terracotta clay pots (bellas)' },
     ],
     specs: {
-      title: 'Technical Data & Authenticity Criteria',
+      title: 'Technical Data and Authenticity Criteria',
       caption: 'Physicochemical specifications of authentic Aker Fassi',
       head: ['Parameter', 'Details'],
       rows: [
-        ['Botanical Source', 'Wild Moroccan Red Poppy Petals (Coquelicot) & Pomegranate Rind (Écorce de Grenade)'],
+        ['Botanical Source', 'Wild Moroccan Red Poppy Petals (Coquelicot) and Pomegranate Rind (Écorce de Grenade)'],
         ['Pigment Character', 'Iridescent crimson-red with gold sheen when dry, vivid blood-red / rose upon hydration'],
         ['Solubility', 'Partially soluble in water, hydrosols and glycerin; disperses in oil and clay emulsions'],
         ['Antioxidant Compounds', 'High concentrations of anthocyanosides, flavonoids, tannins and punicalagin'],
@@ -50,16 +50,16 @@ export const akerFassi: ProductDetailItem = {
         'Long before commercial lipsticks existed, Moroccan women created this iconic cosmetic. Poppy petals are harvested in the spring and dried naturally under the Mediterranean sun before being pulverized with dried pomegranate bark.',
         'Beyond its stunning cosmetic color, poppy flower extract possesses remarkable calming and moisturizing properties, while pomegranate tannins act as a natural astringent and antioxidant, defending lips and skin against free-radical damage.',
       ],
-      bulletsTitle: 'Key Uses for Formulators & Salons:',
+      bulletsTitle: 'Key Uses for Formulators and Salons:',
       bullets: [
-        'Natural Lip & Cheek Stain: Delivers a customizable, transfer-resistant flush from subtle rose to deep burgundy.',
+        'Natural Lip and Cheek Stain: Delivers a customizable, transfer-resistant flush from subtle rose to deep burgundy.',
         'Radiance Face Mask Booster: A pinch mixed into Ghassoul or yogurt revives dull, tired complexions with a healthy rosy glow.',
         'Hammam Scrub Additive: Mixed with black soap or body oils for exclusive "Bride of Morocco" hammam packages.',
         'Artisan Terracotta Pots: Sold in miniature glazed clay bells that activate with a wet brush or finger.',
       ],
     },
     usageGuide: {
-      title: 'How to Apply & Mix',
+      title: 'How to Apply and Mix',
       text: 'For lips and cheeks: dampen a makeup brush or fingertip with water, argan oil, or rosewater, lightly touch the powder, and blend onto lips and cheeks. For body masks: stir 1/2 teaspoon into prepared Ghassoul clay or black soap.',
     },
     howToOrder: {

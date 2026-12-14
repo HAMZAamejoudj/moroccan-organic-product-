@@ -5,13 +5,13 @@ export const akerFassi: ProductDetailItem = {
     seo: {
       title: "Authentisches Aker Fassi Großhandel | Mohnblütenpulver",
       description:
-        "Jetzt kaufen: Reines marokkanisches Aker Fassi im Großhandel aus Fès. Wilde Mohnblüten und Granatapfelrinde für Naturkosmetik. Bulk & Private Label.",
+        "Jetzt kaufen: Reines marokkanisches Aker Fassi im Großhandel aus Fès. Wilde Mohnblüten und Granatapfelrinde für Naturkosmetik. Bulk und Private Label.",
       ogTitle: 'Echtes Aker Fassi Pulver Großhandel | Direktbezug Marokko',
       ogDescription:
-        'Traditionelles marokkanisches Schönheitsgeheimnis für Wangen, Lippen & strahlenden Teint. 100% vegan, ohne synthetische Farbstoffe.',
+        'Traditionelles marokkanisches Schönheitsgeheimnis für Wangen, Lippen und strahlenden Teint. 100% vegan, ohne synthetische Farbstoffe.',
     },
     intro: {
-      title: 'Original Aker Fassi aus Fès — Großhandel & Naturpigment',
+      title: 'Original Aker Fassi aus Fès — Großhandel und Naturpigment',
       lead: 'Das legendäre Schönheitsgeheimnis der marokkanischen Berberfrauen und der Paläste von Fès. Echtes Aker Fassi ist ein intensiv schimmerndes, rein pflanzliches Karminrot-Pigment. Es wird durch sorgfältige Vermahlung sonnengetrockneter roter Mohnblütenblätter und reifer Granatapfelschalen gewonnen. Geschätzt als wischfeste Lippen- und Wangenfarbe sowie als belebender Wirkstoff in Glow-Gesichtsmasken.',
       breadcrumbCurrent: 'Aker Fassi',
       btnQuote: 'Aker Fassi Angebot anfordern',
@@ -23,21 +23,21 @@ export const akerFassi: ProductDetailItem = {
       label: 'Aker Fassi aus Fès',
     },
     facts: [
-      { label: 'Botanische Quellen', value: 'Klatschmohnblüten (Papaver rhoeas) & Granatapfelschalen (Punica granatum)' },
+      { label: 'Botanische Quellen', value: 'Klatschmohnblüten (Papaver rhoeas) und Granatapfelschalen (Punica granatum)' },
       { label: 'Herstellung', value: 'Handgepflückt, im Schatten getrocknet und traditionell in Fès gemahlen' },
-      { label: 'Farbton & Schimmer', value: 'Tiefes Rubinrot mit dezentem Goldschimmer im trockenen Zustand' },
+      { label: 'Farbton und Schimmer', value: 'Tiefes Rubinrot mit dezentem Goldschimmer im trockenen Zustand' },
       { label: 'Darreichungsformen', value: 'Reines Pulver kiloweise, traditionelle Tontöpfchen oder Glasdosen' },
-      { label: 'Einsatzgebiete', value: 'Naturkosmetik (Lip & Cheek Tint), Teint-Aktivator, Haar- und Gesichtsmasken' },
+      { label: 'Einsatzgebiete', value: 'Naturkosmetik (Lip und Cheek Tint), Teint-Aktivator, Haar- und Gesichtsmasken' },
     ],
     specs: {
-      title: 'Botanische Spezifikationen & Qualität',
+      title: 'Botanische Spezifikationen und Qualität',
       caption: 'Qualitätsdaten des echten marokkanischen Aker Fassi',
       head: ['Merkmal', 'Wert'],
       rows: [
         ['INCI-Zusammensetzung', 'Papaver Rhoeas Flower Powder, Punica Granatum Bark Powder'],
         ['Geografische Herkunft', 'Region Fès-Meknès, Königreich Marokko'],
-        ['Reinheit & Zertifizierung', '100% rein pflanzlich — garantiert frei von Azofarbstoffen oder Karmin (E120 aus Schildläusen)'],
-        ['Löslichkeit & Bindung', 'Dispergierbar in Rosenwasser, Pflanzenölen, schwarzer Seife und Honig'],
+        ['Reinheit und Zertifizierung', '100% rein pflanzlich — garantiert frei von Azofarbstoffen oder Karmin (E120 aus Schildläusen)'],
+        ['Löslichkeit und Bindung', 'Dispergierbar in Rosenwasser, Pflanzenölen, schwarzer Seife und Honig'],
         ['Aktive Pflanzenstoffe', 'Antioxidative Anthocyane, adstringierende Tannine, schützende Flavonoide'],
         ['Haltbarkeit auf der Haut', 'Wasser- und wischfeste, aufbaubare Farbintensität mit samtigem Matt-Finish'],
         ['Mindestbestellmenge', 'Reines Pulver: 1 kg | Tontöpfchen: 100 Stück'],
@@ -52,21 +52,21 @@ export const akerFassi: ProductDetailItem = {
       ],
       bulletsTitle: 'Starke Verkaufsargumente für Naturkosmetik-Kollektionen:',
       bullets: [
-        '100% Vegan & Ethisch: Reine Pflanzenkraft statt synthetischer Chemiefarben oder Insektenkarmin.',
+        '100% Vegan und Ethisch: Reine Pflanzenkraft statt synthetischer Chemiefarben oder Insektenkarmin.',
         'Anpassbare Nuancierung: Vom zarten Frische-Hauch bis zu kräftigem Lippenrot frei dosierbar.',
         'Sofortiger Frische-Kick: Belebt die Mikrozirkulation für einen gesunden Teint.',
         'Traditionsreiches Kultprodukt: Hohe Nachfrage in modernen Clean-Beauty-Konzepten weltweit.',
       ],
     },
     usageGuide: {
-      title: 'Anwendung als Make-up & Pflegemaske',
-      text: 'Für Lippen & Wangen: Einen Pinsel oder die Fingerspitze mit einem Tropfen Wasser oder Rosenwasser anfeuchten, über das Tontöpfchen streichen und sanft einklopfen. Für Gesichtsmasken: Eine Messerspitze Aker Fassi in weiße Tonerde oder Joghurt rühren und für 15 Minuten als Frischemaske auftragen.',
+      title: 'Anwendung als Make-up und Pflegemaske',
+      text: 'Für Lippen und Wangen: Einen Pinsel oder die Fingerspitze mit einem Tropfen Wasser oder Rosenwasser anfeuchten, über das Tontöpfchen streichen und sanft einklopfen. Für Gesichtsmasken: Eine Messerspitze Aker Fassi in weiße Tonerde oder Joghurt rühren und für 15 Minuten als Frischemaske auftragen.',
     },
     howToOrder: {
-      title: 'B2B-Bestellung & Markenverpackung',
+      title: 'B2B-Bestellung und Markenverpackung',
       steps: [
         { title: 'Format wählen', text: 'Reines Pulver im Großgebinde oder gebrannte traditionelle Tontöpfchen mit Deckel.' },
-        { title: 'Branding & Verpackung', text: 'Gravur Ihres Logos auf den Tontöpfchen oder Abfüllung in exklusive Glastiegel.' },
+        { title: 'Branding und Verpackung', text: 'Gravur Ihres Logos auf den Tontöpfchen oder Abfüllung in exklusive Glastiegel.' },
         { title: 'Qualitätssicherung', text: 'Jede Charge wird labortechnisch auf absolute Reinheit ohne Zusätze geprüft.' },
         { title: 'Schneller Versand', text: 'Sicher verpackt mit internationalem Expressversand direkt ab Lager Marokko.' },
       ],

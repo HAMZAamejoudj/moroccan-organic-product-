@@ -12,7 +12,7 @@ export const frAboutUs: AboutUsDictionary = {
   intro: {
     breadcrumbHome: 'Accueil',
     breadcrumbCurrent: 'À Propos',
-    title: 'Producteur & Fabricant Marocain d’Huiles Botaniques',
+    title: 'Producteur et Fabricant Marocain d’Huiles Botaniques',
     lead: 'Moroccan Organic Products est implanté au cœur du Maroc avec une ambition constante : fournir une huile d’argan pure et des trésors cosmétiques marocains auxquels les acheteurs internationaux peuvent se fier les yeux fermés. Nous approvisionnons marques de beauté, spas d’exception et importateurs dans plus de 30 pays en vrac et en marque blanche.',
     btnQuote: 'Demander un Devis',
     btnOils: 'Découvrir Nos Huiles',
@@ -91,7 +91,7 @@ export const frAboutUs: AboutUsDictionary = {
       },
     ],
     relatedText: 'Consultez nos opportunités de partenariat :',
-    relatedWholesale: 'Vente en Gros & Fûts',
+    relatedWholesale: 'Vente en Gros et Fûts',
     relatedPrivateLabel: 'Service Marque Blanche Clé en Main',
   },
   ctaBand: {

@@ -11,7 +11,7 @@ export const ghassoulClay: ProductDetailItem = {
         'Rhassoul minéral naturel pour soins corps et cheveux. Pouvoir absorbant et reminéralisant exceptionnel. Export direct carrières du Maroc.',
     },
     intro: {
-      title: 'Argile Ghassoul (Rhassoul) — Vente en Gros & Vrac Minéral',
+      title: 'Argile Ghassoul (Rhassoul) — Vente en Gros et Vrac Minéral',
       lead: 'Une argile smectique volcanique unique au monde, extraite exclusivement des gisements souterrains du Moyen Atlas marocain dans la vallée de la Moulouya. Utilisée depuis le XIIe siècle, cette roche argileuse exceptionnelle nettoie par absorption physique sans détruire le film hydrolipidique de la peau ou la fibre capillaire.',
       breadcrumbCurrent: 'Argile Ghassoul',
       btnQuote: 'Demander un Devis Ghassoul',
@@ -30,7 +30,7 @@ export const ghassoulClay: ProductDetailItem = {
       { label: 'Conditionnement', value: 'Sacs kraft 25 kg, fûts ou pots retail prêts à la vente 200 g / 500 g' },
     ],
     specs: {
-      title: 'Spécifications Minéralogiques & Chimiques',
+      title: 'Spécifications Minéralogiques et Chimiques',
       caption: 'Fiche d’analyse minérale du Ghassoul marocain authentique',
       head: ['Paramètre', 'Valeur Analytique'],
       rows: [
@@ -39,7 +39,7 @@ export const ghassoulClay: ProductDetailItem = {
         ['Granulométrie Poudre', 'Inférieure à 75 microns (maille 200 pour application cosmétique douce)'],
         ['Teneur en Silice (SiO2)', '55 % à 61 %'],
         ['Teneur en Oxyde de Magnésium (MgO)', '21 % à 25 %'],
-        ['Teneur en Eau & Humidité', 'Inférieure à 8 %'],
+        ['Teneur en Eau et Humidité', 'Inférieure à 8 %'],
         ['Pureté Microbiologique', 'Exempte de métaux lourds (conforme normes cosmétiques internationales)'],
         ['Procédé de Traitement', 'Lavage traditionnel à l’eau douce, décantation, séchage solaire naturel, micronisation mécanique'],
       ],
@@ -50,10 +50,10 @@ export const ghassoulClay: ProductDetailItem = {
         'Le Ghassoul possède un pouvoir moussant naturel doux dû à sa structure cristalline lamellaire. Contrairement aux tensioactifs sulfatés ou aux savons agressifs, il n’ouvre pas les écailles du cheveu et ne décape pas le sébum protecteur de l’épiderme.',
         'Ses ions magnésium et calcium s’échangent au contact des impuretés cutanées, neutralisant les toxines et apportant une reminéralisation profonde du cuir chevelu et du derme.',
       ],
-      bulletsTitle: 'Propriétés Clés Pour Soins Visage, Corps & Cheveux :',
+      bulletsTitle: 'Propriétés Clés Pour Soins Visage, Corps et Cheveux :',
       bullets: [
         'Purification Séborégulatrice : Absorbe l’excès de sébum et resserre les pores dilatés sans assécher.',
-        'Volume & Légèreté Capillaire : Nettoie les racines en profondeur, gaine la fibre et redonne un volume naturel impressionnant.',
+        'Volume et Légèreté Capillaire : Nettoie les racines en profondeur, gaine la fibre et redonne un volume naturel impressionnant.',
         'Tolérance Cutanée Parfaite : Convient aux peaux les plus sensibles, réactives ou sujettes aux rougeurs.',
         'Détoxification Globale : Élimine les résidus de pollution et métaux lourds accumulés à la surface cutanée.',
       ],
@@ -63,7 +63,7 @@ export const ghassoulClay: ProductDetailItem = {
       text: 'Mélanger le Ghassoul avec de l’eau tiède ou de l’eau florale de rose jusqu’à l’obtention d’une pâte lisse et onctueuse. Appliquer en masque sur le visage, le corps ou le cuir chevelu. Laisser agir 10 à 15 minutes sans laisser sécher complètement, puis rincer abondamment.',
     },
     howToOrder: {
-      title: 'Commande en Gros & Vrac Minéral',
+      title: 'Commande en Gros et Vrac Minéral',
       steps: [
         { title: 'Format de la matière première', text: 'Choisissez entre les plaquettes séchées au soleil traditionnelles ou la poudre cosmétique micronisée.' },
         { title: 'Conditionnement industriel ou revente', text: 'Sacs industriels de 25 kg sur palettes ou pots cosmétiques avec votre marque.' },

@@ -106,7 +106,7 @@ export default function ContactPageView({ locale }: ContactPageViewProps) {
 
               {/* Direct Details List */}
               <div className="mop-contact-info-list">
-                {/* WhatsApp & Phone */}
+                {/* WhatsApp and Phone */}
                 <div className="mop-contact-info-item">
                   <div className="mop-contact-info-icon" aria-hidden="true">
                     <Phone size={20} />

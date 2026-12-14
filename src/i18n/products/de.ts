@@ -2,10 +2,10 @@ import type { ProductsCatalogDictionary, ArganOilDictionary, PricklyPearDictiona
 
 export const deProductsCatalog: ProductsCatalogDictionary = {
   seo: {
-    title: "Marokkanische Naturkosmetik & Öle | Großhandelskatalog",
+    title: "Marokkanische Naturkosmetik und Öle | Großhandelskatalog",
     description:
       "Jetzt kaufen: Katalog für marokkanische Bio-Kosmetik: Arganöl in Großgebinden, Kaktusfeigenkernöl, schwarze Seife, Ghassoul und Private Label Produkte.",
-    ogTitle: 'Marokkanische Kosmetiköle & Schönheitsprodukte Großhandel',
+    ogTitle: 'Marokkanische Kosmetiköle und Schönheitsprodukte Großhandel',
     ogDescription:
       'Reines Arganöl im Fass, Kaktusfeigenkernöl und authentische marokkanische Hammam-Pflegeprodukte für Kosmetiklabore, Marken und Händler.',
   },
@@ -89,7 +89,7 @@ export const deProductsCatalog: ProductsCatalogDictionary = {
     },
   },
   bodyCare: {
-    sectionTitle: "Körper- & Hammam-Pflege",
+    sectionTitle: "Körper- und Hammam-Pflege",
     items: {
       nilaMask: { title: "Nila-Maske", text: "Gebrauchsfertige Nila-Maske für Gesicht und Körper in 100-g-Tiegeln, für Spas und Hammam-Rituale.", imageAlt: "Glatte blaugraue Nila-Maskencreme in einer Schüssel", imageLabel: "Nila-Maske" },
       muskBars: { title: "Moschus-Seife", text: "Handgemachte marokkanische Seifenstücke, verpackt und etikettiert, für Shops und Geschenksets.", imageAlt: "Handgemachte marokkanische Seifenstücke in Klarsichtfolie mit Etiketten auf einem Tuch", imageLabel: "Moschus-Seife" },
@@ -120,7 +120,7 @@ export const deProductsCatalog: ProductsCatalogDictionary = {
 
 export const deArganOil: ArganOilDictionary = {
   seo: {
-    title: 'Arganöl Großhandel Marokko | Reines Kosmetik-Arganöl im Fass & Kanister',
+    title: 'Arganöl Großhandel Marokko | Reines Kosmetik-Arganöl im Fass und Kanister',
     description:
       'Jetzt kaufen: Kaltgepresstes kosmetisches Arganöl im Großhandel direkt vom marokkanischen Hersteller. Kanister und Fässer von 1 L bis 200 L, Chargenanalysen, COA und weltweiter Versand.',
     ogTitle: 'Arganöl Großhandel Marokko | Kosmetikqualität im Bulk',
@@ -221,7 +221,7 @@ export const dePricklyPear: PricklyPearDictionary = {
   seo: {
     title: 'Kaktusfeigenkernöl Großhandel Marokko | 100% Reines Kaktusöl Bulk',
     description:
-      'Jetzt kaufen: Reines kaltgepresstes Kaktusfeigenkernöl aus Marokko im Großhandel & Pipettenflaschen. Reich an Vitamin E, bio-zertifiziert mit Chargenprüfbericht und Exportpapieren.',
+      'Jetzt kaufen: Reines kaltgepresstes Kaktusfeigenkernöl aus Marokko im Großhandel und Pipettenflaschen. Reich an Vitamin E, bio-zertifiziert mit Chargenprüfbericht und Exportpapieren.',
     ogTitle: 'Kaktusfeigenkernöl Großhandel Marokko | Reines Kaktusöl',
     ogDescription:
       'Erstklassiges marokkanisches Kaktusfeigenkernöl kaltgepresst im Großgebinde und Pipettenflaschen für anspruchsvolle Naturkosmetikmarken.',

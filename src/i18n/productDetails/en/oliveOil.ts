@@ -4,9 +4,9 @@ export const oliveOil: ProductDetailItem = {
   "slug": "olive-oil",
   "category": "Moroccan food products",
   "seo": {
-    "title": "Moroccan Extra Virgin Olive Oil | Wholesale Supply & Product Information",
+    "title": "Moroccan Extra Virgin Olive Oil | Wholesale Supply and Product Information",
     "description": "Buy olive oil from Morocco. Olive oil from Morocco, supplied in bottles and in bulk. Grade, acidity, harvest and packaging are confirmed per batch in your quotation.",
-    "ogTitle": "Moroccan Extra Virgin Olive Oil | Wholesale Supply & Product Information",
+    "ogTitle": "Moroccan Extra Virgin Olive Oil | Wholesale Supply and Product Information",
     "ogDescription": "Olive oil from Morocco, supplied in bottles and in bulk. Grade, acidity, harvest and packaging are confirmed per batch in your quotation."
   },
   "intro": {

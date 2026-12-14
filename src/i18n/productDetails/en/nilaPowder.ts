@@ -4,15 +4,15 @@ export const nilaPowder: ProductDetailItem = {
   "slug": "nila-powder",
   "category": "Traditional colour and cosmetic ingredients",
   "seo": {
-    "title": "Moroccan Blue Nila Powder & Stone | Formats & Quality Information",
+    "title": "Moroccan Blue Nila Powder and Stone | Formats and Quality Information",
     "description": "Buy Moroccan blue Nila in powder or stone format. Compare formats, see what we confirm per batch and request documents, samples and wholesale terms.",
-    "ogTitle": "Moroccan Blue Nila Powder & Stone | Wholesale",
+    "ogTitle": "Moroccan Blue Nila Powder and Stone | Wholesale",
     "ogDescription": "Blue Nila in powder and stone formats. Ingredient identity, particle size and documents confirmed per batch on request."
   },
   "intro": {
-    "title": "Moroccan Blue Nila — Powder & Stone Formats",
+    "title": "Moroccan Blue Nila — Powder and Stone Formats",
     "lead": "Blue Nila is a traditional Moroccan blue colour sold as a loose powder or as a solid stone. This page compares the two formats and lists what we confirm for each batch. Ingredient identity and quality data are confirmed per batch through documentation, not assumed.",
-    "breadcrumbCurrent": "Blue Nila Powder & Stone",
+    "breadcrumbCurrent": "Blue Nila Powder and Stone",
     "btnQuote": "Request Nila Specifications",
     "btnSample": "Ask About a Sample"
   },

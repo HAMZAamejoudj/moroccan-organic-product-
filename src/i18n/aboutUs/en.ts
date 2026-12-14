@@ -91,7 +91,7 @@ export const enAboutUs: AboutUsDictionary = {
       },
     ],
     relatedText: 'Explore commercial partnerships:',
-    relatedWholesale: 'Wholesale Drums & Jerrycans',
+    relatedWholesale: 'Wholesale Drums and Jerrycans',
     relatedPrivateLabel: 'Turnkey Private Label Service',
   },
   ctaBand: {

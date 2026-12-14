@@ -11,7 +11,7 @@ export const arganBeardOil: ProductDetailItem = {
         'Premium natural beard oil made in Morocco. Nourishes facial hair, prevents beard itch, bulk and custom private label packaging.',
     },
     intro: {
-      title: 'Argan Beard Oil Wholesale & Private Label',
+      title: 'Argan Beard Oil Wholesale and Private Label',
       lead: 'An exceptional men’s grooming oil crafted in Morocco from cold-pressed argan oil, golden jojoba, antioxidant-rich black seed oil (Nigella), and organic Atlas cedarwood. Softens even the coarsest bristles, soothes underlying skin irritation, and imparts a masculine, woody aroma.',
       breadcrumbCurrent: 'Argan Beard Oil',
       btnQuote: 'Request Beard Oil Quote',
@@ -26,7 +26,7 @@ export const arganBeardOil: ProductDetailItem = {
       { label: 'Hero Ingredients', value: 'Moroccan Argan, Jojoba, Nigella Sativa (Black Seed), Atlas Cedar' },
       { label: 'Skin Benefit', value: 'Eliminates beard itch, hydrates skin underneath, prevents beardruff' },
       { label: 'Hair Benefit', value: 'Conditions coarse bristles, promotes healthy growth appearance' },
-      { label: 'Formats', value: 'Bulk 1 L, 5 L, 25 L & 30 ml, 50 ml amber glass dropper bottles' },
+      { label: 'Formats', value: 'Bulk 1 L, 5 L, 25 L and 30 ml, 50 ml amber glass dropper bottles' },
       { label: 'Private Label MOQ', value: 'From 50 units with your brand name' },
     ],
     specs: {
@@ -35,7 +35,7 @@ export const arganBeardOil: ProductDetailItem = {
       head: ['Specification', 'Value'],
       rows: [
         ['INCI Formula', 'Argania Spinosa Kernel Oil, Simmondsia Chinensis Seed Oil, Nigella Sativa Seed Oil, Cedrus Atlantica Wood Oil, Tocopherol'],
-        ['Texture & Feel', 'Non-comedogenic, medium-lightweight conditioning oil, zero tacky residue'],
+        ['Texture and Feel', 'Non-comedogenic, medium-lightweight conditioning oil, zero tacky residue'],
         ['Scent Profile', 'Natural Atlas Cedarwood, warm woody notes with subtle herbal undertone'],
         ['Shelf Life', '24 months in amber glass containers at room temperature'],
         ['Target Audience', 'Barbershops, male grooming brands, men’s lifestyle labels, luxury spas'],
@@ -44,7 +44,7 @@ export const arganBeardOil: ProductDetailItem = {
       ],
     },
     benefits: {
-      title: 'Why Argan & Black Seed Oil Excel for Beard Care',
+      title: 'Why Argan and Black Seed Oil Excel for Beard Care',
       paragraphs: [
         'Facial hair is significantly thicker and more wire-like than scalp hair, requiring specialized lipids that can penetrate dense keratin. Argan oil supplies essential fatty acids (oleic and linoleic) that coat and soften the beard without clogging pores.',
         'The addition of cold-pressed Ethiopian/Moroccan black seed oil (Habba Sawda) delivers thymoquinone, a potent natural compound that soothes the common inflammation, itching, and dryness known as "beard itch".',
@@ -58,16 +58,16 @@ export const arganBeardOil: ProductDetailItem = {
       ],
     },
     usageGuide: {
-      title: 'How to Use & Barber Recommendations',
+      title: 'How to Use and Barber Recommendations',
       text: 'Dispense 4–6 drops into palms (more for longer beards). Rub hands together and massage upward into the beard from root to tip, ensuring contact with the skin beneath. Comb through with a boar bristle brush or wooden comb.',
     },
     howToOrder: {
-      title: 'Wholesale & Private Label Steps',
+      title: 'Wholesale and Private Label Steps',
       steps: [
-        { title: 'Bottle & Cap Choice', text: 'Select amber, matte black, or frosted glass bottles with black rubber or aluminum droppers.' },
+        { title: 'Bottle and Cap Choice', text: 'Select amber, matte black, or frosted glass bottles with black rubber or aluminum droppers.' },
         { title: 'Scent Customization', text: 'Choose between pure Cedarwood, Cedar-Citrus, or Unscented options.' },
         { title: 'Brand Labeling', text: 'We apply your custom designed waterproof labels with batch number and expiry dates.' },
-        { title: 'Export & Delivery', text: 'Secure packing in export cartons, fast express courier or air freight to your door.' },
+        { title: 'Export and Delivery', text: 'Secure packing in export cartons, fast express courier or air freight to your door.' },
       ],
     },
     faq: {
@@ -79,7 +79,7 @@ export const arganBeardOil: ProductDetailItem = {
         },
         {
           question: 'Can we order custom scents for our barber brand?',
-          answer: 'Yes, we can formulate custom essential oil blends such as Atlas Cedar & Bergamot, Oud & Sandalwood, or Peppermint & Tea Tree for orders starting at 200 bottles.',
+          answer: 'Yes, we can formulate custom essential oil blends such as Atlas Cedar and Bergamot, Oud and Sandalwood, or Peppermint and Tea Tree for orders starting at 200 bottles.',
         },
         {
           question: 'Is private label available in small batches?',

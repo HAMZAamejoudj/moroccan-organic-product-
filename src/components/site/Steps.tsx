@@ -21,6 +21,9 @@ export default function Steps({ items, maxColumns }: StepsProps) {
     <ol className="mop-steps-row" style={{ ['--mop-steps' as string]: columns }}>
       {items.map((item, index) => (
         <li className="mop-step" key={item.title}>
+          <span className="mop-step__num" aria-hidden="true">
+            {String(index + 1).padStart(2, '0')}
+          </span>
           {item.photo && slotVisible(item.photo.src) && (
             <div className="mop-step__photo">
               <PhotoSlot
@@ -32,9 +35,6 @@ export default function Steps({ items, maxColumns }: StepsProps) {
               />
             </div>
           )}
-          <span className="mop-step__num" aria-hidden="true">
-            {String(index + 1).padStart(2, '0')}
-          </span>
           <p className="mop-step__title">{item.title}</p>
           {item.text && <p className="mop-step__text">{item.text}</p>}
         </li>

@@ -4,15 +4,15 @@ export const dePrivateLabel: PrivateLabelDictionary = {
   seo: {
     title: "Private Label Kosmetik Marokko | Eigenmarke ab 50 Stück",
     description:
-      "Starten Sie Ihre Kosmetikmarke mit marokkanischen Naturprodukten: Private Label Arganöl, Seren und Seifen. Abfüllung & Etikettierung ab 50 Stück.",
-    ogTitle: 'Private Label Kosmetik & Arganöl Marokko | Ab 50 Stück',
+      "Starten Sie Ihre Kosmetikmarke mit marokkanischen Naturprodukten: Private Label Arganöl, Seren und Seifen. Abfüllung und Etikettierung ab 50 Stück.",
+    ogTitle: 'Private Label Kosmetik und Arganöl Marokko | Ab 50 Stück',
     ogDescription:
       'Schlüsselfertige Lohnabfüllung für Bio-Kosmetiköle aus Marokko. Individuelles Flaschendesign, EU-Verordnungskonformität und weltweiter Export.',
   },
   intro: {
     breadcrumbHome: 'Startseite',
     breadcrumbCurrent: 'Private Label',
-    title: 'Private Label Arganöl & Marokkanische Kosmetik — Ab 50 Stück',
+    title: 'Private Label Arganöl und Marokkanische Kosmetik — Ab 50 Stück',
     lead: 'Bauen Sie Ihre eigene Pflegemarke für reine Pflanzenkosmetik auf, ohne tausende Einheiten vorfinanzieren zu müssen. Wir füllen reines marokkanisches Arganöl, Kaktusfeigenkernöl, Haarsereun und traditionelle Hammam-Pflegeprodukte in Ihre Wunschflaschen, etikettieren nach Ihren Vorgaben und verpacken verkaufsfertig — schon ab 50 Einheiten.',
     btnCta: 'Private-Label-Projekt starten',
     imageAlt: 'Private Label Kosmetiklinie: Flaschen, Tiegel und Schachteln mit individuellem Markendesign',
@@ -48,7 +48,7 @@ export const dePrivateLabel: PrivateLabelDictionary = {
         tag: 'Ab 50 Stück',
       },
       {
-        name: 'Pflanzen- & Mineralpulver aus Marokko',
+        name: 'Pflanzen- und Mineralpulver aus Marokko',
         text: 'Original Ghassoul Lava-Tonerde, blaues Sahara-Nila, Fès Aker Fassi Mohnpigment und 14-Kräuter Tbrima in Dosen oder Standbodenbeuteln.',
         tag: 'Ab 50 Stück',
       },
@@ -61,15 +61,15 @@ export const dePrivateLabel: PrivateLabelDictionary = {
     imageLabel: 'Abfüllung und Verpackung',
     steps: [
       {
-        title: '1. Produktauswahl & Briefing',
+        title: '1. Produktauswahl und Briefing',
         text: 'Wählen Sie Ihre Rezepturen (reine Öle, Seren oder Hammam-Pflege), Flaschentypen (Pipette, Pumpe, Spray, Tiegel) und Stückzahlen.',
       },
       {
-        title: '2. Musterprüfung & Freigabe',
+        title: '2. Musterprüfung und Freigabe',
         text: 'Wir senden Ihnen 50-ml-Testmuster und reale Flaschenmuster für sensorische Tests und Qualitätsprüfungen zu.',
       },
       {
-        title: '3. Etikettendesign & Rechtsprüfung',
+        title: '3. Etikettendesign und Rechtsprüfung',
         text: 'Liefern Sie druckfertige Druckdaten oder nutzen Sie unseren Gestaltungsservice für ölresistente, EU-konforme Kosmetik-Etiketten.',
       },
       {
@@ -77,18 +77,22 @@ export const dePrivateLabel: PrivateLabelDictionary = {
         text: 'Abfüllung, Versiegelung, Chargencodierung (Lot-Nummer) und Etikettierung unter strengen GMP-Richtlinien.',
       },
       {
-        title: '5. Zollabwicklung & weltweiter Versand',
+        title: '5. Zollabwicklung und weltweiter Versand',
         text: 'Erstellung aller Ausfuhr- und Analysezertifikate und zuverlässige Direktlieferung per Luftfracht oder Seecontainer.',
       },
     ],
   },
   packaging: {
-    sectionTitle: 'Flaschen, Verschlüsse & Verpackungsoptionen',
+    sectionTitle: 'Flaschen, Verschlüsse und Verpackungsoptionen',
     text: 'Wir bieten eine breite Palette an hochwertigen Verpackungen: Braunglas-, Mattschwarz-, Mattglas- und Klarglasflaschen (30 ml, 50 ml, 100 ml); Dosier- und Pumpspender mit Echt-Bambus, Gold-, Silber- oder Schwarzfinish; kindersichere Präzisionspipetten; und versiegelte Kosmetiktiegel für Seifen und Erden. Individuelle Faltschachteln und Cellophanierung sind auf Anfrage lieferbar.',
   },
   compliance: {
     sectionTitle: 'Ihre Marke, Ihre Sicherheit — Unser regulatorischer Support',
     text: 'Wer Kosmetik unter eigener Marke vertreibt, trägt die Herstellerverantwortung im Zielmarkt. Wir entlasten Sie mit lückenloser Dokumentation: Chargen-Analysezertifikate (COA), mehrsprachige Sicherheitsdatenblätter (MSDS / SDS), standardisierte INCI-Deklarationen, mikrobiologische Prüfberichte und alle Unterlagen, die Ihr Sicherheitsbewerter für die CPNP-Notifizierung in der EU benötigt.',
+  },
+  labelDesign: {
+    sectionTitle: 'Kommerzielles Etikettendesign (EU- und US-Standards)',
+    text: 'Wir stellen Ihnen gerne einen Designer zur Verfügung, der Ihr kommerzielles Etikett gemäß den europäischen und US-amerikanischen Vorschriften inklusive Chargennummer und Mindesthaltbarkeitsdatum gestaltet.',
   },
   whyOils: {
     sectionTitle: 'Warum reine marokkanische Öle die perfekte Basis sind',

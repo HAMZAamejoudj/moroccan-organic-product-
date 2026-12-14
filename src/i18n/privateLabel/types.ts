@@ -41,6 +41,10 @@ export interface PrivateLabelDictionary {
     sectionTitle: string;
     text: string;
   };
+  labelDesign: {
+    sectionTitle: string;
+    text: string;
+  };
   whyOils: {
     sectionTitle: string;
     text: string;

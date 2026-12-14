@@ -7,11 +7,11 @@ export const amlou: ProductDetailItem = {
     "title": "Amlou — Pâte à tartiner marocaine amandes, huile d’argan et miel | Gros et informations produit",
     "description": "Achetez amlou du Maroc. Pâte à tartiner marocaine traditionnelle à base d’amandes, d’huile d’argan et de miel, fournie en pots. Recette, allergènes, poids net et durée de conservation confirmés…",
     "ogTitle": "Amlou — Pâte à tartiner marocaine amandes, huile d’argan et miel | Gros et informations produit",
-    "ogDescription": "Pâte à tartiner marocaine traditionnelle à base d’amandes, d’huile d’argan et de miel, fournie en pots. Recette, allergènes, poids net et durée de conservation confirmés par lot."
+    "ogDescription": "Pâte à tartiner marocaine traditionnelle à base d’amandes, d’huile d’argan et de miel, fournie en pots. Également disponible : Amlou aux graines de courge. Recette, allergènes, poids net et durée de conservation confirmés par lot."
   },
   "intro": {
     "title": "Amlou — Pâte à tartiner marocaine amandes, huile d’argan et miel",
-    "lead": "Pâte à tartiner marocaine traditionnelle à base d’amandes, d’huile d’argan et de miel, fournie en pots. Recette, allergènes, poids net et durée de conservation confirmés par lot.",
+    "lead": "Pâte à tartiner marocaine traditionnelle à base d’amandes, d’huile d’argan et de miel, fournie en pots. Également disponible : Amlou aux graines de courge. Recette, allergènes, poids net et durée de conservation confirmés par lot.",
     "breadcrumbCurrent": "Amlou",
     "btnQuote": "Demander les spécifications",
     "btnSample": "Se renseigner sur un échantillon"

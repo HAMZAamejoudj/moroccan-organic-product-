@@ -4,22 +4,22 @@ export const moroccanMatliya: ProductDetailItem = {
   "slug": "moroccan-matliya",
   "category": "Traditional colour cosmetics",
   "seo": {
-    "title": "Moroccan Matliya Aker Fassi Clay Pot | Product Formats & Supply",
+    "title": "Aker Fassi Clay Pot (Moroccan Matliya) | Product Formats and Supply",
     "description": "Buy or request the traditional Moroccan Matliya pot format. Compare it with Aker Fassi powder and ask for specifications, packaging and wholesale terms.",
-    "ogTitle": "Moroccan Matliya Pot | Traditional Aker Fassi Format",
+    "ogTitle": "Aker Fassi Clay Pot | Traditional Moroccan Matliya Format",
     "ogDescription": "Traditional Moroccan Matliya pot format linked to Aker Fassi. Specifications, packaging and wholesale terms confirmed per reference."
   },
   "intro": {
-    "title": "Matliya — Traditional Moroccan Aker Fassi Pot",
+    "title": "Aker Fassi Clay Pot — Traditional Moroccan Matliya",
     "lead": "The Matliya is a traditional pot presentation associated with Aker Fassi, the red colour used in Morocco on lips and cheeks. This page explains the format and how it differs from loose Aker Fassi powder. What exactly the pot contains (an empty clay container, a pot coated with pigment, or a finished cosmetic) is confirmed per reference in your quotation.",
-    "breadcrumbCurrent": "Matliya Pot",
+    "breadcrumbCurrent": "Aker Fassi Clay Pot",
     "btnQuote": "Request Matliya Specifications",
     "btnSample": "Ask About a Sample"
   },
   "image": {
     "src": "/images/moroccan-matliya.webp",
     "alt": "Small traditional Moroccan clay pots, natural terracotta and coloured glazes",
-    "label": "Matliya pots"
+    "label": "Aker Fassi Clay Pot"
   },
   "facts": [
     {

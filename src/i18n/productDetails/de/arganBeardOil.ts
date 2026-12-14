@@ -11,7 +11,7 @@ export const arganBeardOil: ProductDetailItem = {
         'Hochwertiges natürliches Bartöl direkt aus Marokko. Nährt Barthaar und Gesichtshaut, verhindert Juckreiz, maskuliner Holzduft.',
     },
     intro: {
-      title: 'Argan Bartöl — Großhandel & Private Label für Barbershops',
+      title: 'Argan Bartöl — Großhandel und Private Label für Barbershops',
       lead: 'Ein herausragendes Bartpflegeöl, formuliert in Marokko aus kaltgepresstem reinem Arganöl, goldenem Jojobaöl, nährstoffreichem Schwarzkümmelöl (Nigella) und ätherischem Atlas-Zedernholzöl. Es macht selbst dichte, borstige Barthaare spürbar geschmeidig, beruhigt gereizte Haut darunter und verströmt ein elegantes, holzig-maskulines Aroma.',
       breadcrumbCurrent: 'Argan Bartöl',
       btnQuote: 'Bartöl-Angebot anfordern',
@@ -26,16 +26,16 @@ export const arganBeardOil: ProductDetailItem = {
       { label: 'Basisöl', value: '100% natives kaltgepresstes marokkanisches Arganöl (Argania Spinosa)' },
       { label: 'Bart-Aktivöle', value: 'Schwarzkümmelöl (Nigella Sativa), Jojobaöl, Mandelöl, Vitamin E' },
       { label: 'Duftsignatur', value: 'Echtes marokkanisches Atlas-Zedernholz mit frischen Zitrusnuancen' },
-      { label: 'Verfügbare Formate', value: '30 ml und 50 ml Glasflaschen mit Pipette & Bulk-Gebinde 1L bis 25L' },
+      { label: 'Verfügbare Formate', value: '30 ml und 50 ml Glasflaschen mit Pipette und Bulk-Gebinde 1L bis 25L' },
       { label: 'Personalisierung', value: 'Mattschwarze oder Braunglasflaschen mit Ihrem Markenlogo ab 50 Stück' },
     ],
     specs: {
-      title: 'Technische Eigenschaften & Formulierung',
+      title: 'Technische Eigenschaften und Formulierung',
       caption: 'Qualitätsdaten des marokkanischen Argan Bartöls',
       head: ['Parameter', 'Wert'],
       rows: [
         ['INCI-Zusammensetzung', 'Argania Spinosa Kernel Oil, Simmondsia Chinensis Seed Oil, Nigella Sativa Seed Oil, Prunus Amygdalus Dulcis Oil, Cedrus Atlantica Wood Oil, Tocopherol'],
-        ['Farbe & Textur', 'Warmes Bernsteingold, ultraleichte Textur für schnelles Einziehen'],
+        ['Farbe und Textur', 'Warmes Bernsteingold, ultraleichte Textur für schnelles Einziehen'],
         ['Duftprofil', 'Maskulines Edelholz (Atlas-Zeder), Sandelholz oder Frische Minze auf Anfrage'],
         ['Hautwirkung', 'Anti-Juckreiz, verhindert Schuppenbildung und Trockenheit unter dem Bart'],
         ['Haarwirkung', 'Erweicht raues Barthaar, verleiht natürlichen Glanz und gepflegte Form'],
@@ -68,7 +68,7 @@ export const arganBeardOil: ProductDetailItem = {
         { title: 'Verpackungsauswahl', text: 'Wählen Sie zwischen mattschwarzen oder braunen Pipettenflaschen mit Holz- oder Alukappen.' },
         { title: 'Duftabstimmung', text: 'Musterkollektion mit Zedernholz, frischem Minz-Aroma oder neutral unparfümiert.' },
         { title: 'Etikettendruck', text: 'Hochwertiger, ölresistenter Etikettendruck mit Ihrem Barbershop- oder Markenbranding.' },
-        { title: 'Abfüllung & Lieferung', text: 'Zertifizierte Laborabfüllung und pünktliche Lieferung direkt an Ihr Lager.' },
+        { title: 'Abfüllung und Lieferung', text: 'Zertifizierte Laborabfüllung und pünktliche Lieferung direkt an Ihr Lager.' },
       ],
     },
     faq: {

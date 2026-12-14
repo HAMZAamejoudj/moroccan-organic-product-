@@ -174,7 +174,7 @@ export const arHome: HomeDictionary = {
       },
       {
         title: "أملو",
-        text: "معجون مغربي تقليدي من اللوز وزيت الأركان والعسل، يُورَّد في علب زجاجية. تُؤكَّد الوصفة ومسببات الحساسية والوزن الصافي ومدة الصلاحية لكل دفعة.",
+        text: "معجون مغربي تقليدي من اللوز وزيت الأركان والعسل، يُورَّد في علب زجاجية. متوفر أيضاً: أملو ببذور اليقطين. تُؤكَّد الوصفة ومسببات الحساسية والوزن الصافي ومدة الصلاحية لكل دفعة.",
         href: "/products/amlou",
         linkLabel: 'عرض تفاصيل المنتج',
         imageSrc: "/images/amlou.webp",
@@ -182,13 +182,13 @@ export const arHome: HomeDictionary = {
         imageLabel: "أملو",
       },
       {
-        title: "العسل",
+        title: "عسل الزعتر",
         text: "عسل من المغرب، يُورَّد في علب وبالجملة. يُؤكَّد المصدر الزهري والرطوبة والمعالجة لكل دفعة مع التحليل عند الطلب.",
         href: "/products/honey",
         linkLabel: 'عرض تفاصيل المنتج',
         imageSrc: "/images/honey.webp",
         imageAlt: "علبة عسل بغطاء ذهبي على طاولة خشبية",
-        imageLabel: "العسل",
+        imageLabel: "عسل الزعتر",
       },
     ],
   },
@@ -205,7 +205,7 @@ export const arHome: HomeDictionary = {
       {
         title: 'فرز وانتقاء الحبوب',
         text: 'يتم تكسير ثمار الأركان يدوياً واختيار أجود حبات اللوز الطازجة.',
-        imageSrc: '/images/step-kernels-real.webp',
+        imageSrc: '/images/step-kernels-v2.webp',
         imageAlt: 'تكسير ثمار الأركان واستخراج اللوز النقي',
         imageLabel: 'فرز الحبوب',
       },

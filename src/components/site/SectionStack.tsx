@@ -12,10 +12,11 @@ export default function SectionStack({
   children: ReactNode;
   start?: 'plain' | 'tint';
 }) {
+  const cycle: Array<'plain' | 'tint' | 'sage'> = ['plain', 'tint', 'plain', 'sage'];
   let index = start === 'tint' ? 1 : 0;
   const items = Children.toArray(children).map((child) => {
     if (isValidElement(child) && child.type === Section) {
-      const tone = index % 2 === 0 ? 'plain' : 'tint';
+      const tone = cycle[index % cycle.length];
       index += 1;
       return cloneElement(child as ReactElement<{ tone?: string }>, { tone });
     }

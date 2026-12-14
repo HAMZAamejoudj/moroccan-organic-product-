@@ -3,7 +3,7 @@ import type { ProductDetailItem } from '../types';
 export const bodyScrub: ProductDetailItem = {
     slug: "body-scrub",
     seo: { title: "Body Scrub Wholesale | Private Label Moroccan Exfoliating Scrub", description: "Buy Moroccan body scrub with golden granular texture in black jars. Wholesale and private label from 50 pieces.", ogTitle: "Wholesale Body Scrub | Private Label Supplier", ogDescription: "Ready-to-brand exfoliating body scrub in jars from a Moroccan producer. Retail jars, bulk and private label from 50 pieces." },
-    intro: { title: "Body Scrub — Wholesale & Private Label", lead: "Our body scrub is a golden, granular exfoliating scrub filled in black jars with screw lids. It suits spas, hammams, shops and brands that want a hands-on, spa-style scrub in their range.", breadcrumbCurrent: "Body Scrub", btnQuote: "Request Body Scrub Quote", btnSample: "Order a Sample" },
+    intro: { title: "Body Scrub — Wholesale and Private Label", lead: "Our body scrub is a golden, granular exfoliating scrub filled in black jars with screw lids. It suits spas, hammams, shops and brands that want a hands-on, spa-style scrub in their range.", breadcrumbCurrent: "Body Scrub", btnQuote: "Request Body Scrub Quote", btnSample: "Order a Sample" },
     image: { src: "/images/body-scrub-golden-jar.webp", alt: "Open black jar of golden granular body scrub next to a jar of grey mask", label: "Body scrub" },
     facts: [
       { label: "Product", value: "Exfoliating body scrub" },
@@ -30,7 +30,7 @@ export const bodyScrub: ProductDetailItem = {
         "Your brand: label, scent and size options from 50 pieces.",
       ] },
     usageGuide: { title: "How to Use", text: "Take a small amount on damp skin and massage gently in circles, then rinse with warm water. Use once or twice a week and avoid the face, broken skin and sensitive areas. Follow with a body lotion or oil." },
-    howToOrder: { title: "Wholesale & Private Label Steps", steps: [
+    howToOrder: { title: "Wholesale and Private Label Steps", steps: [
         { title: "Choose jar and size", text: "Jar colour, lid and size for your range." },
         { title: "Adjust the formula", text: "Texture and scent are discussed before production." },
         { title: "Brand labelling", text: "We apply your label with batch number." },

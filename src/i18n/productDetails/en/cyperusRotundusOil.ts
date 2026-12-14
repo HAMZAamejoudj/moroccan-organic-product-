@@ -4,9 +4,9 @@ export const cyperusRotundusOil: ProductDetailItem = {
   "slug": "cyperus-rotundus-oil",
   "category": "Natural oils",
   "seo": {
-    "title": "Cyperus Rotundus Oil | Wholesale Supply & Product Information",
+    "title": "Cyperus Rotundus Oil | Wholesale Supply and Product Information",
     "description": "Buy cyperus rotundus oil from Morocco. Cyperus rotundus oil in 30 ml dropper bottles and in bulk. Botanical identity, extraction method and intended use are confirmed per batch with documentation.",
-    "ogTitle": "Cyperus Rotundus Oil | Wholesale Supply & Product Information",
+    "ogTitle": "Cyperus Rotundus Oil | Wholesale Supply and Product Information",
     "ogDescription": "Cyperus rotundus oil in 30 ml dropper bottles and in bulk. Botanical identity, extraction method and intended use are confirmed per batch with documentation."
   },
   "intro": {

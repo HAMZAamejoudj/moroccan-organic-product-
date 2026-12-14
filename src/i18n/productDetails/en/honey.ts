@@ -4,22 +4,22 @@ export const honey: ProductDetailItem = {
   "slug": "honey",
   "category": "Moroccan food products",
   "seo": {
-    "title": "Moroccan Honey — Jars & Bulk | Wholesale Supply & Product Information",
+    "title": "Moroccan Thyme Honey — Jars and Bulk | Wholesale Supply and Product Information",
     "description": "Buy honey from Morocco. Honey from Morocco, supplied in jars and in bulk. Floral origin, moisture content and processing are confirmed per batch with analysis on request.",
-    "ogTitle": "Moroccan Honey — Jars & Bulk | Wholesale Supply & Product Information",
+    "ogTitle": "Moroccan Thyme Honey — Jars and Bulk | Wholesale Supply and Product Information",
     "ogDescription": "Honey from Morocco, supplied in jars and in bulk. Floral origin, moisture content and processing are confirmed per batch with analysis on request."
   },
   "intro": {
-    "title": "Moroccan Honey — Jars & Bulk",
+    "title": "Moroccan Thyme Honey — Jars and Bulk",
     "lead": "Honey from Morocco, supplied in jars and in bulk. Floral origin, moisture content and processing are confirmed per batch with analysis on request.",
-    "breadcrumbCurrent": "Honey",
+    "breadcrumbCurrent": "Thyme Honey",
     "btnQuote": "Request Specifications",
     "btnSample": "Ask About a Sample"
   },
   "image": {
     "src": "/images/honey.webp",
     "alt": "Glass jar of honey with a gold lid on a wooden table",
-    "label": "Honey"
+    "label": "Thyme Honey"
   },
   "facts": [
     {
@@ -37,7 +37,7 @@ export const honey: ProductDetailItem = {
   ],
   "specs": {
     "title": "Product Information",
-    "caption": "Moroccan Honey — Jars & Bulk: information confirmed per batch",
+    "caption": "Moroccan Thyme Honey — Jars and Bulk: information confirmed per batch",
     "head": [
       "Item",
       "Details"
@@ -45,7 +45,7 @@ export const honey: ProductDetailItem = {
     "rows": [
       [
         "Product",
-        "Honey"
+        "Thyme Honey"
       ],
       [
         "Floral origin",

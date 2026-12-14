@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { ChevronRight, Droplets, FlaskConical, Tag } from 'lucide-react';
 import PhotoSlot from './PhotoSlot';
 import { slotVisible } from '@/lib/images';
 
@@ -10,26 +11,34 @@ export interface BuyCardData {
   linkLabel: string;
 }
 
-/** Three equal cards. The middle one has the green border. */
+/** Three equal cards. The middle one has the emerald gradient. */
 export function BuyCards({ cards }: { cards: BuyCardData[] }) {
+  const icons = [Droplets, FlaskConical, Tag];
   return (
     <div className="mop-buy-cards">
-      {cards.map((card, index) => (
-        <article className={`mop-buy-card${index === 1 ? ' mop-buy-card--accent' : ''}`} key={card.name}>
-          <h3 className="mop-buy-card__name">{card.name}</h3>
-          <div>
-            <p className="mop-buy-card__label">What you get</p>
-            <p className="mop-buy-card__value">{card.get}</p>
-          </div>
-          <div>
-            <p className="mop-buy-card__label">For</p>
-            <p className="mop-buy-card__value">{card.for}</p>
-          </div>
-          <Link className="mop-card__link" href={card.href}>
-            {card.linkLabel}
-          </Link>
-        </article>
-      ))}
+      {cards.map((card, index) => {
+        const Icon = icons[index % icons.length];
+        return (
+          <article className={`mop-buy-card${index === 1 ? ' mop-buy-card--accent' : ''}`} key={card.name}>
+            <span className="mop-buy-card__icon" aria-hidden="true">
+              <Icon size={24} strokeWidth={1.5} />
+            </span>
+            <h3 className="mop-buy-card__name">{card.name}</h3>
+            <div className="mop-buy-card__group">
+              <p className="mop-buy-card__label">What you get</p>
+              <p className="mop-buy-card__value">{card.get}</p>
+            </div>
+            <div className="mop-buy-card__group">
+              <p className="mop-buy-card__label">For</p>
+              <p className="mop-buy-card__value">{card.for}</p>
+            </div>
+            <Link className="mop-card__link" href={card.href}>
+              <span>{card.linkLabel}</span>
+              <ChevronRight className="mop-arch-card__arrow" size={15} aria-hidden="true" />
+            </Link>
+          </article>
+        );
+      })}
     </div>
   );
 }

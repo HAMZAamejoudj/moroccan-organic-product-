@@ -3,11 +3,12 @@ import type { Locale } from '@/i18n';
 import { getHomeDictionary, getLocaleInfo } from '@/i18n';
 import { businessFacts as facts, whatsappHref } from '@/config/businessFacts';
 import Button from '@/components/site/Button';
+import HeroProduct3D from './HeroProduct3D';
 import Section from '@/components/site/Section';
+import SectionDivider from '@/components/site/SectionDivider';
 import SectionStack from '@/components/site/SectionStack';
 import { BuyCards } from '@/components/site/InfoCards';
 import PhotoSlot from '@/components/site/PhotoSlot';
-import SpecSheet from '@/components/site/SpecSheet';
 import Steps from '@/components/site/Steps';
 import VideoShowcase from '@/components/site/VideoShowcase';
 import FaqList, { type FaqItem } from '@/components/site/FaqList';
@@ -16,7 +17,7 @@ import Related from '@/components/site/Related';
 import JsonLd from '@/components/site/JsonLd';
 import QuoteForm from '@/components/QuoteForm';
 import CardGrid, { type CardData } from '@/components/site/CardGrid';
-import { Gem, Globe, Tag } from '@/components/Icons';
+import { ArrowRight, CheckCircle2, ChevronRight, Droplets, Gem, Globe, Headphones, Layers, Leaf, PackageCheck, Tag } from 'lucide-react';
 import { slotVisible } from '@/lib/images';
 import { graph, organizationSchema, webSiteSchema } from '@/lib/schema';
 
@@ -24,8 +25,18 @@ interface HomeViewProps {
   locale: Locale;
 }
 
-const HERO_PHOTO = '/images/hero-organic-products.jpg';
+const HERO_PRODUCT_CUTOUT = '/images/hero-products-3d.webp';
 const PRIVATE_LABEL_PHOTO = '/images/home-private-label.jpg';
+
+/** Splits the last two words of the hero title so they can be styled in italic brand green without altering the text. */
+function splitHeroTitle(title: string): { main: string; accent: string } {
+  const words = title.trim().split(/\s+/);
+  if (words.length <= 3) return { main: title, accent: '' };
+  return {
+    main: words.slice(0, -2).join(' '),
+    accent: words.slice(-2).join(' '),
+  };
+}
 
 export default function HomeView({ locale }: HomeViewProps) {
   const dict = getHomeDictionary(locale);
@@ -41,8 +52,9 @@ export default function HomeView({ locale }: HomeViewProps) {
       : 'Hello, I would like to inquire about your Moroccan organic products.'
   );
   const whatsapp = `https://wa.me/${waDigits}?text=${waMessage}`;
-  const showHeroPhoto = slotVisible(HERO_PHOTO);
   const showPrivateLabelPhoto = slotVisible(PRIVATE_LABEL_PHOTO);
+  const heroTitleParts = splitHeroTitle(dict.hero.title);
+  const trustIcons = [Leaf, Droplets, PackageCheck, Globe];
 
   // Same anchor text on many links is weak for SEO, so repeated labels get the product name added.
   const labelCount = new Map<string, number>();
@@ -81,54 +93,91 @@ export default function HomeView({ locale }: HomeViewProps) {
 
       {/* Hero Section */}
       <section className="mop-hero">
-        <div className="mop-container">
+        <div className="mop-hero__glow" aria-hidden="true" />
+
+        <div className="mop-container mop-hero__inner">
           <div className="mop-hero__grid">
-            <div>
-              <p className="mop-eyebrow">{dict.hero.eyebrow}</p>
-              <h1 className="mop-h1">{dict.hero.title}</h1>
-              <p className="mop-lead">{dict.hero.lead}</p>
-              <div className="mop-actions">
-                <Button href="/products">{dict.hero.btnProducts}</Button>
+            <div className="mop-hero__copy">
+              <p className="mop-eyebrow mop-hero__eyebrow">
+                {dict.hero.eyebrow}
+                <span className="mop-eyebrow__line" aria-hidden="true" />
+              </p>
+              <h1 className="mop-h1 mop-hero__title">
+                {heroTitleParts.main}
+                {heroTitleParts.accent && (
+                  <>
+                    {' '}
+                    <em className="mop-hero__title-accent">
+                      {heroTitleParts.accent}
+                      <svg
+                        className="mop-hero__title-swoosh"
+                        viewBox="0 0 220 14"
+                        fill="none"
+                        preserveAspectRatio="none"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M2 10.5C68 1.5 148 0.5 218 7.5C148 4.2 68 5.2 2 10.5Z"
+                          fill="#E8C992"
+                        />
+                      </svg>
+                    </em>
+                  </>
+                )}
+              </h1>
+              <p className="mop-lead mop-hero__lead">{dict.hero.lead}</p>
+              <div className="mop-actions mop-hero__actions">
+                <Button href="/products" variant="cream">
+                  {dict.hero.btnProducts}
+                  <ArrowRight className="mop-btn__icon" size={17} aria-hidden="true" />
+                </Button>
                 <Button href="/contact-us" variant="secondary">
                   {dict.hero.btnPricing}
                 </Button>
-                {whatsapp && (
-                  <Button href={whatsapp} variant="secondary" external>
-                    {dict.hero.btnWhatsapp}
-                  </Button>
-                )}
               </div>
             </div>
+
             <div className="mop-hero__media">
-              {showHeroPhoto ? (
-                <PhotoSlot
-                  src={HERO_PHOTO}
-                  alt={dict.hero.title}
-                  label={dict.hero.specRows[0]?.label || 'Argan oil'}
-                  ratio="4:5"
-                  priority
-                  sizes="(max-width: 900px) 100vw, 520px"
-                />
-              ) : (
-                <SpecSheet rows={dict.hero.specRows} />
-              )}
+              <HeroProduct3D src={HERO_PRODUCT_CUTOUT} alt={dict.hero.title} />
             </div>
           </div>
+
+          {/* Trust bar integrated at the base of the hero */}
+          <div className="mop-trust">
+            <ul className="mop-trust__list" style={{ ['--mop-trust-count' as string]: dict.trust.length }}>
+              {dict.trust.map((fact, idx) => {
+                const Icon = trustIcons[idx % trustIcons.length] ?? CheckCircle2;
+                return (
+                  <li key={fact}>
+                    <span className="mop-trust__icon" aria-hidden="true">
+                      <Icon size={24} strokeWidth={1.5} />
+                    </span>
+                    <span>{fact}</span>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        </div>
+
+        {/* Refined shallow asymmetric cream curve with thin champagne-gold accent */}
+        <div className="mop-hero__wave" aria-hidden="true">
+          <svg viewBox="0 0 1440 48" fill="none" preserveAspectRatio="none">
+            <path
+              d="M0 18 C380 48 900 42 1440 4 L1440 48 L0 48 Z"
+              fill="#F6F2E7"
+            />
+            <path
+              d="M0 18 C380 48 900 42 1440 4"
+              fill="none"
+              stroke="#D9BD77"
+              strokeWidth="2"
+            />
+          </svg>
         </div>
       </section>
 
-      {/* Trust bar */}
-      <div className="mop-trust">
-        <div className="mop-container">
-          <ul className="mop-trust__list" style={{ ['--mop-trust-count' as string]: dict.trust.length }}>
-            {dict.trust.map((fact) => (
-              <li key={fact}>{fact}</li>
-            ))}
-          </ul>
-        </div>
-      </div>
-
-      <SectionStack start="tint">
+      <SectionStack start="plain">
         {/* Brand Split Feature Section */}
         <Section>
           <div className="mop-brand-split">
@@ -179,23 +228,55 @@ export default function HomeView({ locale }: HomeViewProps) {
           </div>
         </Section>
 
+        <SectionDivider from="cream" to="emerald" variant="s-curve" goldLine />
+
         {/* Bestsellers Section */}
-        <Section title={dict.bestsellers.title}>
-          <CardGrid cards={bestsellers} columns={3} priorityFirst plainTitles />
-          <div className="mop-actions">
-            <Button href="/products" variant="secondary">
-              {dict.bestsellers.btnViewAll}
-            </Button>
+        <Section className="mop-bestsellers">
+          <div className="mop-bestsellers__head">
+            <h2 className="mop-h2 mop-bestsellers__title">{dict.bestsellers.title}</h2>
+            <div className="mop-bestsellers__divider" aria-hidden="true">
+              <span className="mop-bestsellers__line" />
+              <svg className="mop-bestsellers__star" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 2L14.3 7.7L20 6L16.3 11L21 15L15 15.5L14 21.5L12 16.5L10 21.5L9 15.5L3 15L7.7 11L4 6L9.7 7.7L12 2Z"
+                  stroke="#D9BD77"
+                  strokeWidth="1.4"
+                  strokeLinejoin="round"
+                />
+              </svg>
+              <span className="mop-bestsellers__line" />
+            </div>
+          </div>
+          <CardGrid cards={bestsellers} columns={3} priorityFirst plainTitles variant="arch" />
+          <div className="mop-bestsellers__footer">
+            <span className="mop-bestsellers__footer-line" aria-hidden="true" />
+            <Link href={locale === 'en' ? '/products' : `/${locale}/products`} className="mop-btn mop-bestsellers__cta">
+              <span>{dict.bestsellers.btnViewAll}</span>
+              <ChevronRight className="mop-btn__icon" size={17} aria-hidden="true" />
+            </Link>
+            <span className="mop-bestsellers__footer-line" aria-hidden="true" />
           </div>
         </Section>
 
-        {/* From Kernel to Bottle (Steps) */}
-        <Section title={dict.steps.title}>
+        <SectionDivider from="emerald" to="cream" variant="wave" />
+
+        {/* SECTION 01: From Kernel to Bottle (Steps) */}
+        <Section className="mop-steps-section">
+          <div className="mop-bestsellers__head">
+            <h2 className="mop-h2 mop-bestsellers__title">{dict.steps.title}</h2>
+            <div className="mop-bestsellers__divider" aria-hidden="true">
+              <span className="mop-bestsellers__line" />
+              <span className="mop-divider-dot" />
+              <span className="mop-bestsellers__line" />
+            </div>
+          </div>
           <Steps items={steps} />
         </Section>
 
-        {/* Cold press video */}
-        <Section>
+        <SectionDivider from="cream" to="emerald" variant="asymmetric" goldLine flip />
+
+        {/* SECTION 02: Cold press video (Emerald) */}
+        <Section className="mop-section--emerald mop-video-section">
           <VideoShowcase
             src="/videos/prickly-pear-seed-oil-cold-pressing-morocco.mp4"
             poster="/videos/prickly-pear-seed-oil-cold-pressing-morocco-poster.webp"
@@ -205,74 +286,101 @@ export default function HomeView({ locale }: HomeViewProps) {
             duration="PT22S"
             uploadDate="2026-12-02"
           >
-            <h2 className="mop-h2">{dict.video.title}</h2>
+            <h2 className="mop-h2 mop-emerald-title">
+              {dict.video.title}
+              <svg className="mop-title-swoosh" viewBox="0 0 180 10" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M2 8C56 1.5 124 0.5 178 6C124 3.5 56 4.5 2 8Z" fill="#D9BD77" />
+              </svg>
+            </h2>
             <p className="mop-lead">{dict.video.text}</p>
             <div className="mop-actions">
-              <Button href="/products/prickly-pear-seed-oil-bulk">{dict.video.btnLabel}</Button>
+              <Button href="/products/prickly-pear-seed-oil-bulk" variant="cream">
+                {dict.video.btnLabel}
+              </Button>
             </div>
           </VideoShowcase>
         </Section>
 
-        {/* Ready-to-sell bottles */}
-        <Section>
-          <div className="mop-brand-split">
-            <div className="mop-brand-split__media">
-              <PhotoSlot
-                src="/images/ready-to-sell-oils-glass-bottles.webp"
-                alt={dict.readyToSell.imageAlt}
-                label="Ready-to-sell oils"
-                ratio="4:5"
-                sizes="(max-width: 959px) 100vw, 480px"
-              />
-            </div>
+        <SectionDivider from="emerald" to="cream" variant="s-curve" />
+
+        {/* SECTION 03: Ready-to-sell bottles (Cream) */}
+        <Section className="mop-ready-section">
+          <div className="mop-brand-split mop-brand-split--reverse">
             <div className="mop-brand-split__copy">
               <h2 className="mop-h2">{dict.readyToSell.title}</h2>
               <p className="mop-lead">{dict.readyToSell.lead}</p>
-              <ul className="mop-list">
+              <ul className="mop-check-list">
                 {dict.readyToSell.bullets.map((bullet) => (
-                  <li key={bullet}>{bullet}</li>
+                  <li key={bullet}>
+                    <CheckCircle2 className="mop-check-list__icon" size={18} strokeWidth={1.75} aria-hidden="true" />
+                    <span>{bullet}</span>
+                  </li>
                 ))}
               </ul>
               <div className="mop-actions">
                 <Button href="/wholesale">{dict.readyToSell.btnLabel}</Button>
               </div>
             </div>
+            <div className="mop-brand-split__media">
+              <PhotoSlot
+                src="/images/ready-to-sell-oils-v2.webp"
+                alt={dict.readyToSell.imageAlt}
+                label="Ready-to-sell oils"
+                ratio="1:1"
+                sizes="(max-width: 959px) 100vw, 400px"
+              />
+            </div>
           </div>
         </Section>
 
-        {/* Three Ways to Buy */}
-        <Section title={dict.waysToBuy.title}>
+        {/* SECTION 04: Three Ways to Buy (Cream) */}
+        <Section className="mop-buy-section">
+          <div className="mop-bestsellers__head">
+            <h2 className="mop-h2 mop-bestsellers__title">{dict.waysToBuy.title}</h2>
+            <div className="mop-bestsellers__divider" aria-hidden="true">
+              <span className="mop-bestsellers__line" />
+              <span className="mop-divider-dot" />
+              <span className="mop-bestsellers__line" />
+            </div>
+          </div>
           <BuyCards cards={dict.waysToBuy.items} />
         </Section>
       </SectionStack>
 
-      {/* Private Label Highlight Band */}
-      <section className="mop-section mop-section--tint">
+      {/* SECTION 05: Private Label Highlight Band (Cream) */}
+      <section className="mop-section mop-section--plain mop-private-section">
         <div className="mop-container">
           <div className="mop-band">
             {showPrivateLabelPhoto ? (
-              <PhotoSlot
-                src={PRIVATE_LABEL_PHOTO}
-                alt={dict.privateLabelBand.title}
-                label="Private label"
-                ratio="4:3"
-                sizes="(max-width: 900px) 100vw, 560px"
-              />
+              <div className="mop-band__media">
+                <PhotoSlot
+                  src={PRIVATE_LABEL_PHOTO}
+                  alt={dict.privateLabelBand.title}
+                  label="Private label"
+                  ratio="4:3"
+                  sizes="(max-width: 900px) 100vw, 560px"
+                />
+              </div>
             ) : (
               <p className="mop-bigstat mop-bigstat--solo">
                 <span className="mop-bigstat__num">{dict.privateLabelBand.badgeNum}</span>
                 <span className="mop-bigstat__label">{dict.privateLabelBand.badgeLabel}</span>
               </p>
             )}
-            <div>
+            <div className="mop-band__copy">
+              <h2 className="mop-h2">{dict.privateLabelBand.title}</h2>
               {showPrivateLabelPhoto && (
                 <p className="mop-bigstat">
                   <span className="mop-bigstat__num">{dict.privateLabelBand.badgeNum}</span>
-                  <span className="mop-bigstat__label">{dict.privateLabelBand.badgeLabel}</span>
+                  <span className="mop-bigstat__label">
+                    {dict.privateLabelBand.badgeLabel}
+                    <svg className="mop-title-swoosh" viewBox="0 0 180 10" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                      <path d="M2 8C56 1.5 124 0.5 178 6C124 3.5 56 4.5 2 8Z" fill="#D9BD77" />
+                    </svg>
+                  </span>
                 </p>
               )}
-              <h2 className="mop-h2">{dict.privateLabelBand.title}</h2>
-              <p>
+              <p className="mop-lead">
                 {dict.privateLabelBand.description}{' '}
                 <Link href={dict.privateLabelBand.href}>{dict.privateLabelBand.linkLabel}</Link>
               </p>
@@ -287,64 +395,103 @@ export default function HomeView({ locale }: HomeViewProps) {
         </div>
       </section>
 
-      <SectionStack>
-        {/* Bulk Supplier Section */}
-        <Section
-          split
-          head={
-            <>
-              <h2 className="mop-h2">{dict.bulkSupplier.title}</h2>
-              <div className="mop-split12__photo">
-                <PhotoSlot
-                  src="/images/bulk-argan-oil-5l-jerrycan-1l-bottle.webp"
-                  alt={dict.bulkSupplier.imageAlt}
-                  label="Bulk oil"
-                  ratio="3:4"
-                  sizes="(max-width: 899px) 100vw, 400px"
-                />
+      <SectionDivider from="cream" to="emerald" variant="wave" goldLine />
+
+      {/* SECTION 06: Moroccan Oil Bulk Supplier (Emerald) */}
+      <section className="mop-section mop-section--emerald mop-bulk-section">
+        <div className="mop-container">
+          <div className="mop-bulk-grid">
+            <div className="mop-bulk-grid__media">
+              <PhotoSlot
+                src="/images/bulk-argan-oil-5l-jerrycan-1l-bottle.webp"
+                alt={dict.bulkSupplier.imageAlt}
+                label="Bulk oil"
+                ratio="3:4"
+                sizes="(max-width: 899px) 100vw, 460px"
+              />
+            </div>
+            <div className="mop-bulk-grid__copy">
+              <h2 className="mop-h2 mop-emerald-title">{dict.bulkSupplier.title}</h2>
+              <p className="mop-lead">{dict.bulkSupplier.lead}</p>
+              <ul className="mop-bulk-benefits">
+                {dict.bulkSupplier.bullets.map((bullet, idx) => {
+                  const icons = [Droplets, Layers, Leaf, Headphones];
+                  const Icon = icons[idx % icons.length];
+                  return (
+                    <li className="mop-bulk-benefit" key={idx}>
+                      <span className="mop-bulk-benefit__icon" aria-hidden="true">
+                        <Icon size={20} strokeWidth={1.6} />
+                      </span>
+                      <div>
+                        <strong>{bullet.split('—')[0]}</strong>
+                        {bullet.includes('—') ? ` — ${bullet.split('—')[1]}` : ''}
+                      </div>
+                    </li>
+                  );
+                })}
+              </ul>
+              <p className="mop-bulk-shipping">{dict.bulkSupplier.shippingText}</p>
+              <div className="mop-actions">
+                <Button href="/wholesale" variant="cream">
+                  {dict.bulkSupplier.btnWholesale}
+                </Button>
+                <Button href="/contact-us" variant="secondary">
+                  {dict.bulkSupplier.btnQuote}
+                </Button>
               </div>
-            </>
-          }
-        >
-          <div>
-            <p>{dict.bulkSupplier.lead}</p>
-            <ul className="mop-list">
-              {dict.bulkSupplier.bullets.map((bullet, idx) => (
-                <li key={idx}>
-                  <strong>{bullet.split('—')[0]}</strong>
-                  {bullet.includes('—') ? ` — ${bullet.split('—')[1]}` : ''}
-                </li>
-              ))}
-            </ul>
-            <div className="mop-actions">
-              <Button href="/wholesale">{dict.bulkSupplier.btnWholesale}</Button>
-              <Button href="/contact-us" variant="secondary">
-                {dict.bulkSupplier.btnQuote}
-              </Button>
             </div>
           </div>
-          <p>{dict.bulkSupplier.shippingText}</p>
-        </Section>
+        </div>
+      </section>
 
-        {/* Fast Quote Form */}
-        <Section title={dict.quoteForm.title} split>
-          <p>{dict.quoteForm.description}</p>
-          <QuoteForm source={`Home page (${locale.toUpperCase()})`} interests={dict.quoteForm.interests} variant="short" />
-        </Section>
+      <SectionDivider from="emerald" to="cream" variant="asymmetric" flip />
 
-        {/* FAQ Section */}
-        <Section title={dict.faq.title} split>
-          <FaqList items={faqItems} />
-          <Related>
-            {dict.faq.relatedText.intro}{' '}
-            <Link href={dict.faq.relatedText.aboutUsHref}>{dict.faq.relatedText.aboutUs}</Link>
-            {', '}
-            <Link href={dict.faq.relatedText.wholesaleHref}>{dict.faq.relatedText.wholesale}</Link>
-            {' '}&{' '}
-            <Link href={dict.faq.relatedText.faqHref}>{dict.faq.relatedText.faq}</Link>.
-          </Related>
-        </Section>
-      </SectionStack>
+      {/* SECTION 07: Get a Fast Quote (Contained 2-part module on Cream) */}
+      <section className="mop-section mop-section--plain mop-quote-section">
+        <div className="mop-container">
+          <div className="mop-quote-card">
+            <div className="mop-quote-card__left">
+              <h2 className="mop-h2 mop-emerald-title">
+                {dict.quoteForm.title}
+                <svg className="mop-title-swoosh" viewBox="0 0 180 10" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M2 8C56 1.5 124 0.5 178 6C124 3.5 56 4.5 2 8Z" fill="#D9BD77" />
+                </svg>
+              </h2>
+              <p>{dict.quoteForm.description}</p>
+            </div>
+            <div className="mop-quote-card__right">
+              <QuoteForm source={`Home page (${locale.toUpperCase()})`} interests={dict.quoteForm.interests} variant="short" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 08: Popular FAQs for Your Business (Cream, 2-column) */}
+      <section className="mop-section mop-section--plain mop-faq-section">
+        <div className="mop-container">
+          <div className="mop-bestsellers__head">
+            <h2 className="mop-h2 mop-bestsellers__title">{dict.faq.title}</h2>
+            <div className="mop-bestsellers__divider" aria-hidden="true">
+              <span className="mop-bestsellers__line" />
+              <span className="mop-divider-dot" />
+              <span className="mop-bestsellers__line" />
+            </div>
+          </div>
+          <div className="mop-faq-two-col">
+            <FaqList items={faqItems} />
+          </div>
+          <div className="mop-faq-related-center">
+            <Related>
+              {dict.faq.relatedText.intro}{' '}
+              <Link href={dict.faq.relatedText.aboutUsHref}>{dict.faq.relatedText.aboutUs}</Link>
+              {', '}
+              <Link href={dict.faq.relatedText.wholesaleHref}>{dict.faq.relatedText.wholesale}</Link>
+              {' '}&{' '}
+              <Link href={dict.faq.relatedText.faqHref}>{dict.faq.relatedText.faq}</Link>.
+            </Related>
+          </div>
+        </div>
+      </section>
 
       {/* CTA Footer Band */}
       <CtaBand sentence={dict.ctaBand} />

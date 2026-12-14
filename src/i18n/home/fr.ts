@@ -2,16 +2,16 @@ import type { HomeDictionary } from '../types';
 
 export const frHome: HomeDictionary = {
   seo: {
-    title: "Grossiste Produits Bio du Maroc | Huile d'Argan & Soins",
+    title: "Grossiste Produits Bio du Maroc | Huile d'Argan et Soins",
     description:
       "Achetez en gros. Producteur marocain de cosmétiques bio : huile d'argan en vrac, pépins de figue de barbarie, savon noir et marque blanche dès 50 pièces.",
-    ogTitle: "Grossiste Produits Bio du Maroc | Huiles Naturelles & Soins Cosmétiques",
+    ogTitle: "Grossiste Produits Bio du Maroc | Huiles Naturelles et Soins Cosmétiques",
     ogDescription:
       "Huile d'argan en vrac, pépins de figue de barbarie et fabrication cosmétique en marque blanche depuis Marrakech. Échantillons et expédition internationale.",
   },
   hero: {
     eyebrow: 'Fabricant marocain · Expédition internationale',
-    title: 'Grossiste de Produits Cosmétiques Bio & Naturels du Maroc',
+    title: 'Grossiste de Produits Cosmétiques Bio et Naturels du Maroc',
     lead: "Huile d'argan pressée à froid, huile de pépins de figue de barbarie, rituels traditionnels de hammam et fabrication en marque blanche pour marques, spas et distributeurs.",
     btnProducts: 'Nos Produits',
     btnPricing: 'Demander les Tarifs',
@@ -174,7 +174,7 @@ export const frHome: HomeDictionary = {
       },
       {
         title: "Amlou",
-        text: "Pâte à tartiner marocaine traditionnelle à base d’amandes, d’huile d’argan et de miel, fournie en pots. Recette, allergènes, poids net et durée de conservation confirmés par lot.",
+        text: "Pâte à tartiner marocaine traditionnelle à base d’amandes, d’huile d’argan et de miel, fournie en pots. Également disponible : Amlou aux graines de courge. Recette, allergènes, poids net et durée de conservation confirmés par lot.",
         href: "/products/amlou",
         linkLabel: 'Voir la fiche produit',
         imageSrc: "/images/amlou.webp",
@@ -182,13 +182,13 @@ export const frHome: HomeDictionary = {
         imageLabel: "Amlou",
       },
       {
-        title: "Miel",
+        title: "Miel de thym",
         text: "Miel du Maroc, fourni en pots et en vrac. L’origine florale, l’humidité et le traitement sont confirmés par lot avec analyse sur demande.",
         href: "/products/honey",
         linkLabel: 'Voir la fiche produit',
         imageSrc: "/images/honey.webp",
         imageAlt: "Pot de miel avec couvercle doré sur une table en bois",
-        imageLabel: "Miel",
+        imageLabel: "Miel de thym",
       },
     ],
   },
@@ -205,7 +205,7 @@ export const frHome: HomeDictionary = {
       {
         title: 'Sélection des amandons',
         text: 'Les noix d’argan sont concassées et les amandons triés avec soin.',
-        imageSrc: '/images/step-kernels-real.webp',
+        imageSrc: '/images/step-kernels-v2.webp',
         imageAlt: "Concassage traditionnel des noix d'argan",
         imageLabel: 'Concassage',
       },
@@ -221,7 +221,7 @@ export const frHome: HomeDictionary = {
         text: 'L’huile décante naturellement puis est filtrée avant le conditionnement.',
         imageSrc: '/images/step-resting-filtering-real.webp',
         imageAlt: "Filtration douce de l'huile d'argan",
-        imageLabel: 'Décantation & filtration',
+        imageLabel: 'Décantation et filtration',
       },
       {
         title: 'Remplissage et traçabilité',

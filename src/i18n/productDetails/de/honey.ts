@@ -4,22 +4,22 @@ export const honey: ProductDetailItem = {
   "slug": "honey",
   "category": "Marokkanische Lebensmittel",
   "seo": {
-    "title": "Marokkanischer Honig — Gläser und Großgebinde | Großhandel und Produktinformationen",
+    "title": "Marokkanischer Thymianhonig — Gläser und Großgebinde | Großhandel und Produktinformationen",
     "description": "Honig aus Marokko kaufen. Honig aus Marokko, geliefert in Gläsern und als Großgebinde. Blütenherkunft, Wassergehalt und Verarbeitung werden je Charge bestätigt, Analyse auf Anfrage.",
-    "ogTitle": "Marokkanischer Honig — Gläser und Großgebinde | Großhandel und Produktinformationen",
+    "ogTitle": "Marokkanischer Thymianhonig — Gläser und Großgebinde | Großhandel und Produktinformationen",
     "ogDescription": "Honig aus Marokko, geliefert in Gläsern und als Großgebinde. Blütenherkunft, Wassergehalt und Verarbeitung werden je Charge bestätigt, Analyse auf Anfrage."
   },
   "intro": {
-    "title": "Marokkanischer Honig — Gläser und Großgebinde",
+    "title": "Marokkanischer Thymianhonig — Gläser und Großgebinde",
     "lead": "Honig aus Marokko, geliefert in Gläsern und als Großgebinde. Blütenherkunft, Wassergehalt und Verarbeitung werden je Charge bestätigt, Analyse auf Anfrage.",
-    "breadcrumbCurrent": "Honig",
+    "breadcrumbCurrent": "Thymianhonig",
     "btnQuote": "Spezifikation anfragen",
     "btnSample": "Nach einem Muster fragen"
   },
   "image": {
     "src": "/images/honey.webp",
     "alt": "Honigglas mit goldenem Deckel auf einem Holztisch",
-    "label": "Honig"
+    "label": "Thymianhonig"
   },
   "facts": [
     {
@@ -37,7 +37,7 @@ export const honey: ProductDetailItem = {
   ],
   "specs": {
     "title": "Produktinformationen",
-    "caption": "Marokkanischer Honig — Gläser und Großgebinde: je Charge bestätigte Angaben",
+    "caption": "Marokkanischer Thymianhonig — Gläser und Großgebinde: je Charge bestätigte Angaben",
     "head": [
       "Punkt",
       "Details"
@@ -45,7 +45,7 @@ export const honey: ProductDetailItem = {
     "rows": [
       [
         "Produkt",
-        "Honig"
+        "Thymianhonig"
       ],
       [
         "Blütenherkunft",

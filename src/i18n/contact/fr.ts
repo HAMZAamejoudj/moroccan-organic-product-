@@ -2,7 +2,7 @@ import type { ContactDictionary } from './types';
 
 export const frContact: ContactDictionary = {
   seo: {
-    title: "Contactez-Nous | Devis Grossiste & Marque Blanche Maroc",
+    title: "Contactez-Nous | Devis Grossiste et Marque Blanche Maroc",
     description:
       "Contactez notre atelier à Marrakech pour vos besoins en huile d'argan pure, figue de barbarie et marque blanche. Réponse sous 24h.",
     ogTitle: 'Contactez-Nous | Moroccan Organic Products — Marrakech',
@@ -11,20 +11,20 @@ export const frContact: ContactDictionary = {
   },
   hero: {
     tag: 'EN DIRECT DE MARRAKECH · MAROC',
-    title: 'Contact Direct &\nCommandes en Gros',
+    title: 'Contact Direct et\nCommandes en Gros',
     desc: 'Approvisionnez-vous directement à la source. Échangez avec notre équipe export à Marrakech pour vos besoins en huile d’argan vierge, pépins de figue de barbarie et marque blanche.',
     bullets: [
       'Huiles cosmétiques vierges de première pression à froid',
-      'Bidons vrac, fûts & flaconnage sous votre propre marque',
-      'Dossier export complet : COA, FDS / MSDS & certificat d’origine',
+      'Bidons vrac, fûts et flaconnage sous votre propre marque',
+      'Dossier export complet : COA, FDS / MSDS et certificat d’origine',
     ],
   },
   directCard: {
     title: 'Contact Direct',
     subtitle: 'Besoin d’une fiche technique immédiate ou d’un échange direct ? Joignez directement notre équipe à Marrakech :',
-    phoneLabel: 'Téléphone Direct & WhatsApp',
+    phoneLabel: 'Téléphone Direct et WhatsApp',
     emailLabel: 'Courriel Officiel',
-    locationLabel: 'Atelier de Production & Export',
+    locationLabel: 'Atelier de Production et Export',
     locationValue: 'Route de Safi 2159, Marrakech, Maroc',
     hoursLabel: 'Heures d’Ouverture',
     hoursValue: 'Du lundi au vendredi : 9h00 – 18h00 (GMT+1)',
@@ -52,12 +52,12 @@ export const frContact: ContactDictionary = {
       'Huile d’Argan Cosmétique en Vrac',
       'Huile de Pépins de Figue de Barbarie',
       'Soins Cosmétiques en Marque Blanche',
-      'Échantillons d’Évaluation & Tests',
-      'Savon Noir Beldi & Argile Ghassoul',
-      'Conditionnement & Flaconnage Personnalisé',
-      'Autre Demande Commerciale & Export',
+      'Échantillons d’Évaluation et Tests',
+      'Savon Noir Beldi et Argile Ghassoul',
+      'Conditionnement et Flaconnage Personnalisé',
+      'Autre Demande Commerciale et Export',
     ],
-    messageLabel: 'Détails du Projet & Spécifications',
+    messageLabel: 'Détails du Projet et Spécifications',
     messagePlaceholder: 'Indiquez-nous les volumes requis (litres ou flacons), le format d’emballage, le marché cible ou vos besoins d’étiquetage personnalisé...',
     submitBtn: 'Envoyer la Demande de Devis',
     sendingBtn: 'Envoi en cours...',
@@ -66,5 +66,5 @@ export const frContact: ContactDictionary = {
     errorMessage: 'Une erreur est survenue lors de l’envoi. Veuillez réessayer ou nous écrire directement sur WhatsApp.',
     networkErrorMessage: 'Erreur réseau. Veuillez vérifier votre connexion et réessayer.',
   },
-  footerNote: 'Moroccan Organic Products – Huile d’Argan Pure Pressée à Froid & Cosmétiques Naturels · Marrakech, Maroc',
+  footerNote: 'Moroccan Organic Products – Huile d’Argan Pure Pressée à Froid et Cosmétiques Naturels · Marrakech, Maroc',
 };

@@ -2,10 +2,10 @@ import type { FaqDictionary } from './types';
 
 export const deFaq: FaqDictionary = {
   seo: {
-    title: "FAQ | Großhandel & Private Label Marokko Häufige Fragen",
+    title: "FAQ | Großhandel und Private Label Marokko Häufige Fragen",
     description:
       "Antworten für Einkäufer: Großbestellungen von Arganöl, Kaktusfeigenkernöl, Mindestmengen ab 50 Stück, Zertifikate und weltweiter Versand.",
-    ogTitle: 'FAQ | Alles über B2B-Großhandel & Kosmetiköle aus Marokko',
+    ogTitle: 'FAQ | Alles über B2B-Großhandel und Kosmetiköle aus Marokko',
     ogDescription:
       'Häufige Fragen zu Laboranalysen (COA), Mindestbestellmengen, Musterbestellungen, EU-Zollbefreiung mit EUR.1 und internationalen Lieferzeiten.',
   },
@@ -17,7 +17,7 @@ export const deFaq: FaqDictionary = {
   },
   groups: {
     oils: {
-      title: 'Ölqualität & Technische Spezifikationen',
+      title: 'Ölqualität und Technische Spezifikationen',
       items: [
         {
           question: 'Ist Ihr Arganöl zu 100% rein und kaltgepresst?',
@@ -44,7 +44,7 @@ export const deFaq: FaqDictionary = {
       ],
     },
     ordering: {
-      title: 'Bestellablauf, Mindestmengen (MOQ) & Private Label',
+      title: 'Bestellablauf, Mindestmengen (MOQ) und Private Label',
       items: [
         {
           question: 'Wie hoch sind die Mindestbestellmengen (MOQ)?',
@@ -69,7 +69,7 @@ export const deFaq: FaqDictionary = {
       ],
     },
     shipping: {
-      title: 'Dokumentation, Zollabwicklung & Weltweiter Versand',
+      title: 'Dokumentation, Zollabwicklung und Weltweiter Versand',
       items: [
         {
           question: 'Welche Zertifikate und Nachweise werden jeder Lieferung beigelegt?',

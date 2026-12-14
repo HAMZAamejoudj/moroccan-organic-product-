@@ -8,10 +8,10 @@ export const ghassoulClay: ProductDetailItem = {
         "Jetzt kaufen: Echte vulkanische Rhassoul-Tonerde aus dem Atlasgebirge im Großhandel. Klärt Haut und Haare sanft. Erhältlich als Schuppen und Feinpulver.",
       ogTitle: 'Ghassoul (Rhassoul) Tonerde Großhandel | Direktimport Marokko',
       ogDescription:
-        'Einzigartige mineralische Lava-Tonerde für Körper, Gesicht und Haar. Hohe Saugkraft und reich an Silizium & Magnesium. Weltweiter B2B-Export.',
+        'Einzigartige mineralische Lava-Tonerde für Körper, Gesicht und Haar. Hohe Saugkraft und reich an Silizium und Magnesium. Weltweiter B2B-Export.',
     },
     intro: {
-      title: 'Marokkanische Ghassoul (Rhassoul) Tonerde — Großhandel & Bulk',
+      title: 'Marokkanische Ghassoul (Rhassoul) Tonerde — Großhandel und Bulk',
       lead: 'Eine weltweit einzigartige vulkanische Smektit-Tonerde, die ausschließlich in unterirdischen Stollen im marokkanischen Moulouya-Tal am Rande des Mittleren Atlas abgebaut wird. Seit dem 12. Jahrhundert geschätzt, reinigt dieses mineralische Gestein rein physikalisch durch Adsorption, ohne den Hydrolipidfilm der Haut anzugreifen.',
       breadcrumbCurrent: 'Ghassoul Tonerde',
       btnQuote: 'Ghassoul-Angebot anfordern',
@@ -30,7 +30,7 @@ export const ghassoulClay: ProductDetailItem = {
       { label: 'Verpackung', value: '25 kg Papiersäcke auf Palette oder Tiegel 200 g / 500 g verkaufsfertig' },
     ],
     specs: {
-      title: 'Mineralogische & Chemische Spezifikationen',
+      title: 'Mineralogische und Chemische Spezifikationen',
       caption: 'Laboranalyse der echten marokkanischen Ghassoul-Lavaerde',
       head: ['Parameter', 'Analysenwert'],
       rows: [
@@ -40,7 +40,7 @@ export const ghassoulClay: ProductDetailItem = {
         ['Siliziumdioxid (SiO2)', '55 % bis 61 %'],
         ['Magnesiumoxid (MgO)', '21 % bis 25 %'],
         ['Restfeuchte', 'Unter 8 %'],
-        ['Reinheit & Schwermetalle', 'Frei von Schwermetallen wie Blei und Quecksilber (internationaler Kosmetikstandard)'],
+        ['Reinheit und Schwermetalle', 'Frei von Schwermetallen wie Blei und Quecksilber (internationaler Kosmetikstandard)'],
         ['Aufbereitungsverfahren', 'Waschung mit Quellwasser, Sedimentation, natürliche Sonnentrocknung, feine Mahlung'],
       ],
     },
@@ -52,18 +52,18 @@ export const ghassoulClay: ProductDetailItem = {
       ],
       bulletsTitle: 'Herausragende Pflegeeigenschaften:',
       bullets: [
-        'Sebumregulierend & Porenverfeinernd: Absorbiert überschüssigen Talg sanft ohne Reizung.',
-        'Haarvolumen & Spannkraft: Reinigt den Haaransatz gründlich und verleiht kraftvolles Volumen.',
+        'Sebumregulierend und Porenverfeinernd: Absorbiert überschüssigen Talg sanft ohne Reizung.',
+        'Haarvolumen und Spannkraft: Reinigt den Haaransatz gründlich und verleiht kraftvolles Volumen.',
         'Hervorragend verträglich: Ideal für hochsensible, zu Rötungen und Allergien neigende Haut.',
         'Natürlicher Detox-Effekt: Bindet Rückstände von Umweltverschmutzung und Feinstaubpartikeln.',
       ],
     },
     usageGuide: {
-      title: 'Zubereitung von Masken & Wickeln',
+      title: 'Zubereitung von Masken und Wickeln',
       text: 'Ghassoul-Pulver mit lauwarmem Wasser oder Rosenwasser zu einer geschmeidigen, cremigen Paste anrühren. Auf Gesicht, Körper oder Kopfhaut auftragen. 10 bis 15 Minuten einwirken lassen (auf dem Gesicht nicht völlig antrocknen lassen) und mit reichlich lauwarmem Wasser abspülen.',
     },
     howToOrder: {
-      title: 'Großhandelslieferung & Rohstoffbezug',
+      title: 'Großhandelslieferung und Rohstoffbezug',
       steps: [
         { title: 'Formauswahl', text: 'Entscheiden Sie zwischen traditionellen Plättchen für Spa-Rituale oder Feinpulver für Rezepturen.' },
         { title: 'Gebindegröße', text: 'Industriesäcke à 25 kg auf Palette oder designfertige Kosmetiktiegel.' },

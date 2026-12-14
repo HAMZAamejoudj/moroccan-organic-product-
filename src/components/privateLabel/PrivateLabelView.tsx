@@ -118,6 +118,10 @@ export default function PrivateLabelView({ locale }: PrivateLabelViewProps) {
           <p>{dict.compliance.text}</p>
         </Section>
 
+        <Section title={dict.labelDesign.sectionTitle} split>
+          <p>{dict.labelDesign.text}</p>
+        </Section>
+
         <Section title={dict.whyOils.sectionTitle} split>
           <p>{dict.whyOils.text}</p>
         </Section>

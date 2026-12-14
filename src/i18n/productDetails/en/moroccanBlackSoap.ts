@@ -11,7 +11,7 @@ export const moroccanBlackSoap: ProductDetailItem = {
         'Direct producer of authentic Moroccan black soap paste for spas and cosmetic brands. Bulk and private label retail jars with worldwide shipping.',
     },
     intro: {
-      title: 'Moroccan Black Soap (Savon Noir) Wholesale & Bulk',
+      title: 'Moroccan Black Soap (Savon Noir) Wholesale and Bulk',
       lead: 'The foundational pillar of the traditional Moroccan hammam bath ritual. Savon Noir (Beldi soap) is a rich, dark amber vegetal paste produced exclusively from saponified olive oil and crushed black olive macerate. Rich in Vitamin E, it deeply softens dead skin cells for effortless exfoliation with the Kessa glove.',
       breadcrumbCurrent: 'Moroccan Black Soap',
       btnQuote: 'Request Black Soap Quote',
@@ -26,11 +26,11 @@ export const moroccanBlackSoap: ProductDetailItem = {
       { label: 'Ingredients', value: '100% Saponified Olive Oil, Water, Potassium Hydroxide, Eucalyptus Oil (optional)' },
       { label: 'Texture', value: 'Rich, smooth vegetal gel paste (dark amber to olive-black)' },
       { label: 'Origin', value: 'Handcrafted in Marrakech, Morocco' },
-      { label: 'Bulk Packaging', value: '1 kg, 5 kg, 25 kg sealed buckets & 200 kg drums' },
+      { label: 'Bulk Packaging', value: '1 kg, 5 kg, 25 kg sealed buckets and 200 kg drums' },
       { label: 'Retail Packaging', value: '200 g, 250 g, 500 g cosmetic jars with private label' },
     ],
     specs: {
-      title: 'Technical Data & Specifications',
+      title: 'Technical Data and Specifications',
       caption: 'Moroccan black soap physicochemical properties',
       head: ['Parameter', 'Details'],
       rows: [
@@ -50,7 +50,7 @@ export const moroccanBlackSoap: ProductDetailItem = {
         'Unlike industrial body washes made with synthetic sulfates, authentic Moroccan black soap is produced via potassium saponification of extra virgin olive oil. This leaves an abundance of natural unsaponifiables, vegetable glycerin, and squalene intact.',
         'When applied in a warm, steamy environment, the soap’s gentle alkaline pH swells and softens the keratinized outer stratum corneum. After 5 to 10 minutes, rinsing and scrubbing with the Moroccan Kessa glove causes dead skin cells to roll off effortlessly in visible rolls, revealing luminous, velvety-soft skin underneath.',
       ],
-      bulletsTitle: 'Primary Skincare & Spa Benefits:',
+      bulletsTitle: 'Primary Skincare and Spa Benefits:',
       bullets: [
         'Biological Keratolytic Action: Naturally loosens cellular debris without harsh chemical acids or plastic beads.',
         'Intense Vitamin E Nourishment: Olive polyphenols shield skin from oxidative stress and restore softness.',
@@ -63,12 +63,12 @@ export const moroccanBlackSoap: ProductDetailItem = {
       text: 'Warm the body in a hot shower or steam room for 5–10 minutes. Smooth a small palmful of black soap over damp skin. Leave on for 5 to 10 minutes. Rinse thoroughly with warm water until no soap residue remains. Use a damp Moroccan Kessa exfoliating glove to firmly massage in long strokes to remove dead skin.',
     },
     howToOrder: {
-      title: 'Bulk & Private Label Purchasing',
+      title: 'Bulk and Private Label Purchasing',
       steps: [
-        { title: 'Select Variant & Size', text: 'Choose Pure Olive, Eucalyptus, or Argan-enriched in 5 kg / 25 kg buckets or retail jars.' },
+        { title: 'Select Variant and Size', text: 'Choose Pure Olive, Eucalyptus, or Argan-enriched in 5 kg / 25 kg buckets or retail jars.' },
         { title: 'Sample Testing', text: 'We ship 100 g samples for spa protocol testing and sensory validation.' },
-        { title: 'Branding & Labeling', text: 'Custom jars with your label design and multi-lingual ingredient declarations.' },
-        { title: 'Freight & Export', text: 'Palletized air or sea freight with EUR.1 customs documentation and phytosanitary certificates.' },
+        { title: 'Branding and Labeling', text: 'Custom jars with your label design and multi-lingual ingredient declarations.' },
+        { title: 'Freight and Export', text: 'Palletized air or sea freight with EUR.1 customs documentation and phytosanitary certificates.' },
       ],
     },
     faq: {

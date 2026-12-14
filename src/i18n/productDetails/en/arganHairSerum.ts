@@ -11,7 +11,7 @@ export const arganHairSerum: ProductDetailItem = {
         'Custom private label and bulk Moroccan argan hair serum. Tames frizz, restores shine, heat-protectant botanical formula.',
     },
     intro: {
-      title: 'Argan Hair Serum Wholesale & Private Label',
+      title: 'Argan Hair Serum Wholesale and Private Label',
       lead: 'An ultra-light, dry-finish hair serum formulated around pure Moroccan argan oil. It coats and seals the hair cuticle, eliminates frizz, shields against thermal heat styling and delivers a radiant, non-greasy luster. Available in bulk drums and custom-branded retail dropper or pump bottles.',
       breadcrumbCurrent: 'Argan Hair Serum',
       btnQuote: 'Request a Serum Quote',
@@ -26,7 +26,7 @@ export const arganHairSerum: ProductDetailItem = {
       { label: 'Key Active', value: '100% Pure Moroccan Argan Oil (Argania Spinosa)' },
       { label: 'Formulation', value: 'Botanical oil blend (Argan, Sweet Almond, Jojoba, Vitamin E)' },
       { label: 'Finish', value: 'Dry-touch, non-greasy, fast-absorbing' },
-      { label: 'Packaging', value: '1 L, 5 L, 25 L bulk jerrycans & 30 ml, 50 ml, 100 ml retail bottles' },
+      { label: 'Packaging', value: '1 L, 5 L, 25 L bulk jerrycans and 30 ml, 50 ml, 100 ml retail bottles' },
       { label: 'Private Label MOQ', value: 'From 50 pieces with your branding' },
     ],
     specs: {
@@ -39,13 +39,13 @@ export const arganHairSerum: ProductDetailItem = {
         ['Odor / Fragrance', 'Unscented natural or subtle notes (Orange Blossom / Neroli, Atlas Cedar, Amber Vanilla)'],
         ['Hair Type Suitability', 'All hair types, especially dry, frizzy, chemically treated or heat-damaged hair'],
         ['Key Benefits', 'Frizz control, split-end sealing, thermal protection, cuticle smoothing, UV filter assistance'],
-        ['Standard Packaging', '30 ml, 50 ml, 100 ml amber/frosted glass dropper or pump bottles; 5 L & 25 L HDPE drums'],
+        ['Standard Packaging', '30 ml, 50 ml, 100 ml amber/frosted glass dropper or pump bottles; 5 L and 25 L HDPE drums'],
         ['Minimum Order Quantity', 'Bulk: 5 Litres | Private Label: 50 bottles'],
-        ['Certifications & Compliance', 'COA, MSDS / SDS, GMP production compliant, EU cosmetic regulation dossier ready'],
+        ['Certifications and Compliance', 'COA, MSDS / SDS, GMP production compliant, EU cosmetic regulation dossier ready'],
       ],
     },
     benefits: {
-      title: 'Performance & Salon-Grade Benefits',
+      title: 'Performance and Salon-Grade Benefits',
       paragraphs: [
         'Formulated by cosmetic chemists in Marrakech, our argan hair serum combines the regenerative power of cold-pressed virgin argan oil with nourishing sweet almond and sebum-balancing jojoba oil. Unlike heavy mineral oil formulations, this plant-derived elixir absorbs immediately into hair fibers without leaving any greasy residue or weighing down fine hair.',
         'The high concentration of linoleic acid (Omega-6) and natural Vitamin E penetrates damaged hair shafts to replenish lipid barriers damaged by color treatments, bleaching, and chemical straightening.',
@@ -59,16 +59,16 @@ export const arganHairSerum: ProductDetailItem = {
       ],
     },
     usageGuide: {
-      title: 'Application Instructions & Barber Advice',
+      title: 'Application Instructions and Barber Advice',
       text: 'Apply 2 to 3 drops onto clean, damp or dry hair. Spread evenly between palms and distribute from mid-lengths to ends. Can be applied prior to heat styling or as a daily finishing touch for maximum brilliance.',
     },
     howToOrder: {
-      title: 'Private Label & Bulk Supply Process',
+      title: 'Private Label and Bulk Supply Process',
       steps: [
-        { title: 'Choose packaging & fragrance', text: 'Select your bottle style (dropper, serum pump, spray) and custom fragrance note.' },
+        { title: 'Choose packaging and fragrance', text: 'Select your bottle style (dropper, serum pump, spray) and custom fragrance note.' },
         { title: 'Sample approval', text: 'We dispatch a 50 ml testing sample for salon trials and packaging evaluation.' },
-        { title: 'Label design & branding', text: 'Send us your artwork or let our design team format your waterproof cosmetic labels.' },
-        { title: 'Production & worldwide export', text: 'Filling, lot coding, packaging, and dispatch via air or sea freight in 7–10 days.' },
+        { title: 'Label design and branding', text: 'Send us your artwork or let our design team format your waterproof cosmetic labels.' },
+        { title: 'Production and worldwide export', text: 'Filling, lot coding, packaging, and dispatch via air or sea freight in 7–10 days.' },
       ],
     },
     faq: {

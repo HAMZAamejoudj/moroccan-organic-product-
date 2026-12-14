@@ -3,7 +3,7 @@ import type { ProductDetailItem } from '../types';
 export const bodyLotion: ProductDetailItem = {
     slug: "body-lotion",
     seo: { title: "Körperlotion Großhandel | Private Label Marokkanische Körperpflege", description: "Jetzt kaufen: Private-Label-Körperlotion in weißen 100-ml-Flaschen mit Pumpe oder Spray. Großhandel ab 50 Stück für Spas, Shops und Beauty-Marken.", ogTitle: "Körperlotion im Großhandel | Private-Label-Lieferant", ogDescription: "Körperlotion zum Branden in weißen 100-ml-Flaschen aus Marokko. Großgebinde, Handel und Private Label ab 50 Stück." },
-    intro: { title: "Körperlotion — Großhandel & Private Label", lead: "Eine leichte Körperlotion für jeden Tag, abgefüllt in weiße 100-ml-Flaschen mit Pumpe oder Sprühkopf. Wir füllen, verschließen und etikettieren die Flaschen für Sie, damit Ihre Marke ein Körperpflegeprodukt ohne eigene Produktion starten kann.", breadcrumbCurrent: "Körperlotion", btnQuote: "Angebot für Körperlotion anfragen", btnSample: "Muster bestellen" },
+    intro: { title: "Körperlotion — Großhandel und Private Label", lead: "Eine leichte Körperlotion für jeden Tag, abgefüllt in weiße 100-ml-Flaschen mit Pumpe oder Sprühkopf. Wir füllen, verschließen und etikettieren die Flaschen für Sie, damit Ihre Marke ein Körperpflegeprodukt ohne eigene Produktion starten kann.", breadcrumbCurrent: "Körperlotion", btnQuote: "Angebot für Körperlotion anfragen", btnSample: "Muster bestellen" },
     image: { src: "/images/body-lotion-white-pump-bottles.webp", alt: "Reihen weißer 100-ml-Pumpflaschen für Körperlotion auf einem Edelstahltisch", label: "Körperlotion" },
     facts: [
       { label: "Produkt", value: "Tägliche Körperlotion" },
@@ -30,7 +30,7 @@ export const bodyLotion: ProductDetailItem = {
         "Ihre Marke: Etikett, Duft und Flasche ab 50 Stück.",
       ] },
     usageGuide: { title: "Anwendung", text: "Ein bis zwei Hübe in die Handfläche geben und nach der Dusche auf saubere, trockene Haut einmassieren. Täglich anwenden. Kontakt mit den Augen vermeiden und bei Reizung die Anwendung beenden." },
-    howToOrder: { title: "Schritte für Großhandel & Private Label", steps: [
+    howToOrder: { title: "Schritte für Großhandel und Private Label", steps: [
         { title: "Flasche und Verschluss wählen", text: "Pumpe oder Sprühkopf, Flaschengröße und Farbe." },
         { title: "Rezeptur abstimmen", text: "Textur und Duft besprechen wir vor der Produktion." },
         { title: "Etikettierung mit Ihrer Marke", text: "Wir bringen Ihr Etikett mit Chargennummer an." },

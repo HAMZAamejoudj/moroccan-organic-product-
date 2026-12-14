@@ -11,7 +11,7 @@ export const tbrimaPowder: ProductDetailItem = {
         'Traditionelle Kräuterpackung für straffe, reine Haut im marokkanischen Hammam. Rose, Lavendel, Rosmarin und weißes Henna. Direktexport Marokko.',
     },
     intro: {
-      title: 'Marokkanische Tbrima mit 14 Kräutern — Großhandel & Spa-Rituale',
+      title: 'Marokkanische Tbrima mit 14 Kräutern — Großhandel und Spa-Rituale',
       lead: 'Das exklusivste Schönheitszeremoniell für marokkanische Bräute vor dem Hochzeitstag. Tbrima ist eine fein abgestimmte Meistermischung aus vierzehn ausgewählten Heil- und Aromapflanzen aus ganz Marokko: weißes (farbloses) Henna, Damaszener Rosenknospen, Lavendel, Kamille, Rosmarin, Granatapfelschalen, Gewürznelken und reinigende Heilerden. Sie regt die Mikrozirkulation an, strafft das Bindegewebe, entgiftet die Poren und hinterlässt samtweiche, verführerisch duftende Haut.',
       breadcrumbCurrent: 'Tbrima 14-Kräuter Pulver',
       btnQuote: 'Tbrima-Angebot anfordern',
@@ -30,12 +30,12 @@ export const tbrimaPowder: ProductDetailItem = {
       { label: 'Einzelhandelsverpackung', value: 'Kosmetiktiegel 200 g oder Doypack-Standbodenbeutel mit Zip-Verschluss' },
     ],
     specs: {
-      title: 'Botanische Zusammensetzung & Spezifikationen',
+      title: 'Botanische Zusammensetzung und Spezifikationen',
       caption: 'Qualitätsmerkmale des Tbrima 14-Kräuter-Komplexes',
       head: ['Parameter', 'Details'],
       rows: [
         ['Wichtigste Pflanzenbestandteile', 'Rosa Damascena, Lavandula Angustifolia, Chamomilla Recutita, Rosmarinus Officinalis, Punica Granatum, Cassia Italica, Eugenia Caryophyllus, Myrtus Communis, Thymus Vulgaris'],
-        ['Erscheinungsbild & Textur', 'Feines, aromatisches Pflanzenpulver mit grünlich-goldenem Farbton'],
+        ['Erscheinungsbild und Textur', 'Feines, aromatisches Pflanzenpulver mit grünlich-goldenem Farbton'],
         ['Duftprofil', 'Würziger, warmer Kräuter- und Blütenduft traditioneller marokkanischer Hof-Apotheken'],
         ['Biologische Eigenschaften', 'Gewebestraffend, durchblutungsfördernd, adstringierend, antibakteriell'],
         ['Herkunft der Kräuter', 'Wildsammlung und Anbau im marokkanischen Atlasgebirge und der Souss-Ebene'],
@@ -63,7 +63,7 @@ export const tbrimaPowder: ProductDetailItem = {
       text: '3 bis 4 Esslöffel Tbrima mit warmem Wasser, Rosenwasser oder einem Spritzer frischem Zitronensaft zu einer cremigen Paste verrühren. Nach dem Peeling mit schwarzer Seife auf den gesamten Körper auftragen. 10 bis 15 Minuten im Dampf einwirken lassen, danach gründlich mit lauwarmem Wasser abduschen.',
     },
     howToOrder: {
-      title: 'Großhandelslieferung & Private Labeling',
+      title: 'Großhandelslieferung und Private Labeling',
       steps: [
         { title: 'Verpackungswahl', text: 'Entscheiden Sie sich für umweltfreundliche Kraft-Doypacks oder elegante Tiegel.' },
         { title: 'Formelanpassung', text: 'Auf Wunsch Anreicherung mit blauem Nila-Pulver oder Ghassoul-Tonerde möglich.' },

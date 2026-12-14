@@ -2,10 +2,10 @@ import type { WholesaleDictionary } from './types';
 
 export const deWholesale: WholesaleDictionary = {
   seo: {
-    title: "Marokkanische Kosmetik & Arganöl Großhandel | Bulk Export",
+    title: "Marokkanische Kosmetik und Arganöl Großhandel | Bulk Export",
     description:
       "Authentische marokkanische Kosmetik und Bio-Öle im Großhandel direkt vom Hersteller: Arganöl, Kaktusfeigenkernöl und weltweiter Export.",
-    ogTitle: 'Marokkanische Kosmetik & Arganöl Großhandel | Direkterzeuger',
+    ogTitle: 'Marokkanische Kosmetik und Arganöl Großhandel | Direkterzeuger',
     ogDescription:
       'Direktbezug von kosmetischen Bio-Ölen, traditioneller marokkanischer Seife und Private-Label-Kosmetik mit vollständigen Zolldokumenten und Chargen-COA.',
   },
@@ -40,7 +40,7 @@ export const deWholesale: WholesaleDictionary = {
     imageLabel: 'Kanister und Fässer im Großgebinde',
   },
   formats: {
-    sectionTitle: 'Großhandelsformate & Gebindegrößen',
+    sectionTitle: 'Großhandelsformate und Gebindegrößen',
     tableCaption: 'Übersicht der Lieferformate',
     tableHead: ['Format', 'Gebindegrößen', 'Geeignet für'],
     rows: [
@@ -57,7 +57,7 @@ export const deWholesale: WholesaleDictionary = {
     ],
     privateLabelRow: {
       format: 'Private Label (Eigenmarke)',
-      sizes: 'Individuelles Branding & Verpackung ab 50 Stück',
+      sizes: 'Individuelles Branding und Verpackung ab 50 Stück',
       leadText: 'Schlüsselfertige Kollektionen unter Ihrer Marke — siehe ',
       linkText: 'Private Label',
     },
@@ -98,9 +98,9 @@ export const deWholesale: WholesaleDictionary = {
       'Warenverkehrsbescheinigung / Ursprungszeugnis (EUR.1 / IHK-zertifiziert)',
       'Amtliche Pflanzengesundheits- und Hygienezertifikate (Phytosanitary)',
     ],
-    certificationsTitle: 'Zertifizierungen & Registrierungen',
+    certificationsTitle: 'Zertifizierungen und Registrierungen',
     certifications: [
-      { name: 'Lebensmittel- & Kosmetikzulassung', body: 'ONSSA Marokko', number: 'CAP.25.182.14' },
+      { name: 'Lebensmittel- und Kosmetikzulassung', body: 'ONSSA Marokko', number: 'CAP.25.182.14' },
     ],
   },
   faq: {

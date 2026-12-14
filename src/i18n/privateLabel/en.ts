@@ -5,14 +5,14 @@ export const enPrivateLabel: PrivateLabelDictionary = {
     title: "Private Label Cosmetics Morocco | Custom Beauty Brands",
     description:
       "Launch your cosmetic brand with certified Moroccan oils and skincare: custom formulation, filling, and packaging starting from 50 units.",
-    ogTitle: 'Private Label Moroccan Beauty Products & Argan Oil | From 50 Pieces',
+    ogTitle: 'Private Label Moroccan Beauty Products and Argan Oil | From 50 Pieces',
     ogDescription:
       'Turnkey private label cosmetic oils and Moroccan hammam specialties. Custom bottling, label printing, regulatory compliance support and global shipping.',
   },
   intro: {
     breadcrumbHome: 'Home',
     breadcrumbCurrent: 'Private Label',
-    title: 'Private Label Argan Oil & Moroccan Beauty Products, From 50 Pieces',
+    title: 'Private Label Argan Oil and Moroccan Beauty Products, From 50 Pieces',
     lead: 'Start your own clean beauty brand without ordering thousands of units. We fill pure Moroccan argan oil, prickly pear seed oil, botanical serums and hammam specialties into the bottles you choose, apply your labels, and pack everything ready for retail - from just 50 pieces.',
     btnCta: 'Start Your Private Label Project',
     imageAlt: 'Private label argan skincare line: bottles, jars and boxes with custom sample branding',
@@ -38,7 +38,7 @@ export const enPrivateLabel: PrivateLabelDictionary = {
         tag: 'From 50 pieces',
       },
       {
-        name: 'Argan Beard & Grooming Oil',
+        name: 'Argan Beard and Grooming Oil',
         text: 'Tailored men’s grooming oil blending cold-pressed argan, black seed (nigella), and organic Atlas cedarwood for softened bristles and healthy skin.',
         tag: 'From 50 pieces',
       },
@@ -48,7 +48,7 @@ export const enPrivateLabel: PrivateLabelDictionary = {
         tag: 'From 50 pieces',
       },
       {
-        name: 'Authentic Mineral & Botanical Powders',
+        name: 'Authentic Mineral and Botanical Powders',
         text: 'Ghassoul lava clay, blue Sahara Nila, Aker Fassi poppy pigment, and 14-herb Tbrima in custom jars, sachets or pouches.',
         tag: 'From 50 pieces',
       },
@@ -61,34 +61,38 @@ export const enPrivateLabel: PrivateLabelDictionary = {
     imageLabel: 'Filling and packaging',
     steps: [
       {
-        title: '1. Product & Bottle Brief',
+        title: '1. Product and Bottle Brief',
         text: 'Choose your formulas (pure oils, serums, or hammam care), bottle formats (dropper, pump, spray, or jars) and initial quantities.',
       },
       {
-        title: '2. Samples & Formula Approval',
+        title: '2. Samples and Formula Approval',
         text: 'We dispatch 50 ml testing samples and physical bottle mockups for your hands-on evaluation and formula approval.',
       },
       {
-        title: '3. Label Artwork & Compliance',
+        title: '3. Label Artwork and Compliance',
         text: 'Send us your print-ready graphics, or collaborate with our design team for oil-resistant, regulation-compliant label printing.',
       },
       {
-        title: '4. Cleanroom Production & Packing',
+        title: '4. Cleanroom Production and Packing',
         text: 'We fill, seal, lot-code and apply labels under strict GMP standards, packing your finished products into secure export cartons.',
       },
       {
-        title: '5. Customs Clearance & Worldwide Delivery',
+        title: '5. Customs Clearance and Worldwide Delivery',
         text: 'We issue all export certificates, COA, and shipping documentation, delivering door-to-door or to your freight forwarder.',
       },
     ],
   },
   packaging: {
-    sectionTitle: 'Bottles, Closures & Packaging Options',
+    sectionTitle: 'Bottles, Closures and Packaging Options',
     text: 'We provide extensive turnkey packaging solutions: amber, matte black, frosted and clear pharmaceutical-grade glass bottles (30 ml, 50 ml, 100 ml); bamboo, gold, silver and matte black treatment pumps; child-resistant or standard glass droppers; and sealed cosmetic jars for soaps and clays. Custom outer carton boxes and shrink-wrapping are available upon request.',
   },
   compliance: {
     sectionTitle: 'Your Brand, Your Regulatory Peace of Mind',
     text: 'When you market cosmetics under your own brand, regulatory compliance is essential. We provide complete technical backing: comprehensive Certificates of Analysis (COA), multilingual Safety Data Sheets (MSDS / SDS), standardized INCI declarations, stability and microbiological reports, and the technical dossier needed by your EU/UK Responsible Person and Safety Assessor (CPNP portal registration).',
+  },
+  labelDesign: {
+    sectionTitle: 'Commercial Label Design (EU and US Standards)',
+    text: 'We can provide a dedicated designer to create your commercial label in compliance with European and US cosmetic regulations, including batch number and expiration date.',
   },
   whyOils: {
     sectionTitle: 'Why Pure Moroccan Oils Are the Ideal Launch Platform',

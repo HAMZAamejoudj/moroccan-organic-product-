@@ -11,7 +11,7 @@ export const moroccanBlackSoap: ProductDetailItem = {
         'Authentique pâte de savon noir marocain pour hammam et gommage corporel. Enrichi à l’huile d’argan ou eucalyptus. Vente en gros export mondial.',
     },
     intro: {
-      title: 'Savon Noir Marocain Beldi — Vente en Gros & Fourniture Spas',
+      title: 'Savon Noir Marocain Beldi — Vente en Gros et Fourniture Spas',
       lead: 'Le pilier séculaire du rituel du hammam marocain. Notre savon noir Beldi est une pâte exfoliante 100% naturelle obtenue par saponification traditionnelle à la potasse d’huile d’olive vierge et de pulpe d’olives noires broyées. Il ramollit l’épiderme en profondeur pour permettre l’élimination sans effort des cellules mortes avec le gant Kessa.',
       breadcrumbCurrent: 'Savon Noir Marocain',
       btnQuote: 'Demander un Devis Savon Noir',
@@ -23,14 +23,14 @@ export const moroccanBlackSoap: ProductDetailItem = {
       label: 'Savon noir marocain beldi',
     },
     facts: [
-      { label: 'Base de Saponification', value: '100% Huile d’Olive Vierge & Pulpe d’Olives Noires broyées' },
+      { label: 'Base de Saponification', value: '100% Huile d’Olive Vierge et Pulpe d’Olives Noires broyées' },
       { label: 'Texture', value: 'Pâte végétale onctueuse, dorée à brun foncé translucide' },
       { label: 'Variantes Disponibles', value: 'Naturel neutre, Eucalyptus globulus, Huile d’Argan, Fleur d’Oranger' },
       { label: 'Formats Vrac', value: 'Seaux hermétiques 5 kg, 10 kg, 25 kg, fûts 200 kg' },
       { label: 'Conditionnement Retail', value: 'Pots operculés 200 g, 250 g, 500 g avec étiquette personnalisée' },
     ],
     specs: {
-      title: 'Caractéristiques Techniques & Fabrication',
+      title: 'Caractéristiques Techniques et Fabrication',
       caption: 'Spécifications du savon noir marocain traditionnel',
       head: ['Critère', 'Détails'],
       rows: [
@@ -55,11 +55,11 @@ export const moroccanBlackSoap: ProductDetailItem = {
         'Exfoliation Douce Non Abrasive : Agit chimiquement par ramollissement sans agresser les couches cutanées profondes.',
         'Richesse en Vitamine E : Protège la barrière cutanée et prévient le dessèchement post-gommage.',
         'Purification des Pores : Élimine les toxines et résidus de pollution incrustés dans l’épiderme.',
-        'Indispensable des Rituels Hammam & Spas : Augmente la valeur perçue des prestations en institut.',
+        'Indispensable des Rituels Hammam et Spas : Augmente la valeur perçue des prestations en institut.',
       ],
     },
     usageGuide: {
-      title: 'Protocole Hammam & Utilisation Institut',
+      title: 'Protocole Hammam et Utilisation Institut',
       text: 'Préparer la peau sous une vapeur chaude ou une douche tiède pendant 5 à 10 minutes. Appliquer une fine couche de savon noir sur l’ensemble du corps en massant. Laisser poser 5 minutes, rincer abondamment à l’eau tiède, puis frictionner vigoureusement avec le gant Kessa humide.',
     },
     howToOrder: {
@@ -68,7 +68,7 @@ export const moroccanBlackSoap: ProductDetailItem = {
         { title: 'Choix de la variante', text: 'Sélectionnez le savon noir naturel olive, parfumé à l’eucalyptus pur ou enrichi à l’huile d’argan.' },
         { title: 'Format du conditionnement', text: 'Seaux pro de 5kg/25kg pour vos spas ou pots individuels de 200g/250g pour la revente.' },
         { title: 'Échantillonnage express', text: 'Envoi d’échantillons sous 48h pour tests de texture et pouvoir moussant.' },
-        { title: 'Logistique & dédouanement', text: 'Prise en charge complète des formalités d’exportation marocaine et livraison DDP/CIF.' },
+        { title: 'Logistique et dédouanement', text: 'Prise en charge complète des formalités d’exportation marocaine et livraison DDP/CIF.' },
       ],
     },
     faq: {

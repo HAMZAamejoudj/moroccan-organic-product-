@@ -11,7 +11,7 @@ export const arganBeardOil: ProductDetailItem = {
         'Soin pour barbe naturel d’exception fabriqué au Maroc. Nourrit en profondeur, apaise les démangeaisons, disponible en vrac et flaconnage personnalisé.',
     },
     intro: {
-      title: 'Huile à Barbe à l’Argan — Vente en Gros & Marque Blanche',
+      title: 'Huile à Barbe à l’Argan — Vente en Gros et Marque Blanche',
       lead: 'Une huile de soin pour homme d’exception formulée au Maroc à base d’huile d’argan pure pressée à froid, d’huile de jojoba séborégulatrice, d’huile de nigelle fortifiante et d’huile essentielle de cèdre de l’Atlas. Elle assouplit les barbes les plus drues, apaise les tiraillements de la peau sous-jacente et dégage un sillage boisé raffiné.',
       breadcrumbCurrent: 'Huile à Barbe Argan',
       btnQuote: 'Demander un Devis Barbe',
@@ -26,7 +26,7 @@ export const arganBeardOil: ProductDetailItem = {
       { label: 'Huile de Base', value: 'Huile d’Argan Vierge Pure (Argania Spinosa) pressée à froid' },
       { label: 'Actifs Barbe', value: 'Huile de Nigelle (Cumin Noir), Jojoba, Amande Douce, Vitamine E' },
       { label: 'Signature Olfactive', value: 'Cèdre de l’Atlas boisé et notes hespéridées fraîches' },
-      { label: 'Volumes Disponibles', value: 'Flacons verre 30ml / 50ml pipette & fûts vrac 1L à 25L' },
+      { label: 'Volumes Disponibles', value: 'Flacons verre 30ml / 50ml pipette et fûts vrac 1L à 25L' },
       { label: 'Personnalisation', value: 'Étiquette marque blanche, flacons noirs mats ou ambrés dès 50 pcs' },
     ],
     specs: {
@@ -35,13 +35,13 @@ export const arganBeardOil: ProductDetailItem = {
       head: ['Critère', 'Valeur'],
       rows: [
         ['Formule INCI', 'Argania Spinosa Kernel Oil, Simmondsia Chinensis Seed Oil, Nigella Sativa Seed Oil, Prunus Amygdalus Dulcis Oil, Cedrus Atlantica Wood Oil, Tocopherol'],
-        ['Couleur & Viscosité', 'Or ambré naturel, texture fine rapidement absorbée'],
+        ['Couleur et Viscosité', 'Or ambré naturel, texture fine rapidement absorbée'],
         ['Notes Olfactives', 'Boisé masculin authentique (Cèdre de l’Atlas marocain), Santal ou Menthe fraîche sur demande'],
         ['Action Dermatologique', 'Anti-démangeaisons, prévient la desquamation sous la barbe (pellicules de barbe)'],
         ['Effet sur le Poil', 'Assouplit la kératine, discipline les poils rebelles, brillance saine et soignée'],
         ['Formats Flacons', '30 ml et 50 ml avec pipette compte-gouttes ou réducteur de débit'],
         ['Commande Minimale', 'Vrac : 5 Litres | Marque Blanche : 50 flacons finis'],
-        ['Certification & Traçabilité', 'Dossier DIP cosmétique complet, COA batch par lot, FDS multilingue'],
+        ['Certification et Traçabilité', 'Dossier DIP cosmétique complet, COA batch par lot, FDS multilingue'],
       ],
     },
     benefits: {
@@ -50,7 +50,7 @@ export const arganBeardOil: ProductDetailItem = {
         'La peau sous la barbe est soumise à une déshydratation chronique et des frottements réguliers. Notre huile à barbe combine l’action apaisante de l’huile de nigelle marocaine avec le pouvoir restructurant des acides gras oméga-6 et 9 de l’argan.',
         'Le poil de barbe gagne en souplesse et en douceur dès les premières applications, tout en éliminant les sensations de tiraillement, les rougeurs et les squames disgracieuses.',
       ],
-      bulletsTitle: 'Avantages Clés Pour Vos Clients Barbiers & Boutiques :',
+      bulletsTitle: 'Avantages Clés Pour Vos Clients Barbiers et Boutiques :',
       bullets: [
         'Zéro Démangeaison : Calme instantanément les irritations dues à la repousse du poil.',
         'Assouplissement Intense : Rend la barbe dense douce au toucher sans aspect gras ou collant.',
@@ -65,10 +65,10 @@ export const arganBeardOil: ProductDetailItem = {
     howToOrder: {
       title: 'Lancement de Votre Marque Grooming',
       steps: [
-        { title: 'Choix de la bouteille & finitions', text: 'Sélectionnez des flacons ambrés, noir mat ou transparents avec pipettes en bois ou aluminium.' },
+        { title: 'Choix de la bouteille et finitions', text: 'Sélectionnez des flacons ambrés, noir mat ou transparents avec pipettes en bois ou aluminium.' },
         { title: 'Validation olfactive', text: 'Recevez des échantillons avec nos différentes déclinaisons de parfums boisés ou neutres.' },
         { title: 'Impression packaging', text: 'Impression de vos étiquettes haut de gamme waterproof avec votre logo et codes-barres.' },
-        { title: 'Conditionnement & expédition', text: 'Mise en bouteille en laboratoire certifié et livraison rapide à votre entrepôt.' },
+        { title: 'Conditionnement et expédition', text: 'Mise en bouteille en laboratoire certifié et livraison rapide à votre entrepôt.' },
       ],
     },
     faq: {

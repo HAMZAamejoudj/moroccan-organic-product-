@@ -4,14 +4,14 @@ export const amlou: ProductDetailItem = {
   "slug": "amlou",
   "category": "Moroccan food products",
   "seo": {
-    "title": "Amlou — Moroccan Almond, Argan Oil & Honey Spread | Wholesale Supply & Product Information",
-    "description": "Buy amlou from Morocco. Traditional Moroccan spread made from almonds, argan oil and honey, supplied in jars. Recipe, allergens, net weight and shelf life are confirmed per batch.",
-    "ogTitle": "Amlou — Moroccan Almond, Argan Oil & Honey Spread | Wholesale Supply & Product Information",
-    "ogDescription": "Traditional Moroccan spread made from almonds, argan oil and honey, supplied in jars. Recipe, allergens, net weight and shelf life are confirmed per batch."
+    "title": "Amlou — Moroccan Almond, Argan Oil and Honey Spread | Wholesale Supply and Product Information",
+    "description": "Buy amlou from Morocco. Traditional Moroccan spread made from almonds, argan oil and honey, supplied in jars. Also available: Amlou with pumpkin seeds. Recipe, allergens, net weight and shelf life are confirmed per batch.",
+    "ogTitle": "Amlou — Moroccan Almond, Argan Oil and Honey Spread | Wholesale Supply and Product Information",
+    "ogDescription": "Traditional Moroccan spread made from almonds, argan oil and honey, supplied in jars. Also available: Amlou with pumpkin seeds. Recipe, allergens, net weight and shelf life are confirmed per batch."
   },
   "intro": {
-    "title": "Amlou — Moroccan Almond, Argan Oil & Honey Spread",
-    "lead": "Traditional Moroccan spread made from almonds, argan oil and honey, supplied in jars. Recipe, allergens, net weight and shelf life are confirmed per batch.",
+    "title": "Amlou — Moroccan Almond, Argan Oil and Honey Spread",
+    "lead": "Traditional Moroccan spread made from almonds, argan oil and honey, supplied in jars. Also available: Amlou with pumpkin seeds. Recipe, allergens, net weight and shelf life are confirmed per batch.",
     "breadcrumbCurrent": "Amlou",
     "btnQuote": "Request Specifications",
     "btnSample": "Ask About a Sample"
@@ -37,7 +37,7 @@ export const amlou: ProductDetailItem = {
   ],
   "specs": {
     "title": "Product Information",
-    "caption": "Amlou — Moroccan Almond, Argan Oil & Honey Spread: information confirmed per batch",
+    "caption": "Amlou — Moroccan Almond, Argan Oil and Honey Spread: information confirmed per batch",
     "head": [
       "Item",
       "Details"

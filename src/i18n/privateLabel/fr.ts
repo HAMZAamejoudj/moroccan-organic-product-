@@ -5,14 +5,14 @@ export const frPrivateLabel: PrivateLabelDictionary = {
     title: "Fabrication Marque Blanche Cosmétique Maroc | Dès 50 pcs",
     description:
       "Créez votre marque de soins avec des huiles et cosmétiques bio du Maroc : formulation, sérums, mise en flacon et étiquetage dès 50 pièces.",
-    ogTitle: 'Marque Blanche Cosmétique & Huile d’Argan Maroc | Dès 50 pièces',
+    ogTitle: 'Marque Blanche Cosmétique et Huile d’Argan Maroc | Dès 50 pièces',
     ogDescription:
       'Solution clé en main en marque blanche : remplissage, étiquetage personnalisé, conformité réglementaire UE et expédition internationale.',
   },
   intro: {
     breadcrumbHome: 'Accueil',
     breadcrumbCurrent: 'Marque Blanche',
-    title: 'Marque Blanche Cosmétique & Huile d’Argan — Dès 50 Unités',
+    title: 'Marque Blanche Cosmétique et Huile d’Argan — Dès 50 Unités',
     lead: 'Créez votre propre marque de cosmétiques naturels et d’huiles précieuses sans avoir à commander des milliers d’exemplaires. Nous assurons le remplissage d’huile d’argan pure, d’huile de pépins de figue de barbarie, de sérums et de soins traditionnels dans les flacons de votre choix, avec vos étiquettes personnalisées, prêts à la commercialisation dès 50 pièces.',
     btnCta: 'Démarrer Votre Projet Marque Blanche',
     imageAlt: 'Gamme de cosmétiques en marque blanche : flacons en verre, pots et étuis avec étiquetage sur mesure',
@@ -38,7 +38,7 @@ export const frPrivateLabel: PrivateLabelDictionary = {
         tag: 'Dès 50 pièces',
       },
       {
-        name: 'Huile à Barbe Argan & Cèdre de l’Atlas',
+        name: 'Huile à Barbe Argan et Cèdre de l’Atlas',
         text: 'Élixir de grooming pour homme combinant argan vierge, huile de nigelle fortifiante et bois de cèdre de l’Atlas pour assouplir le poil et apaiser la peau.',
         tag: 'Dès 50 pièces',
       },
@@ -48,7 +48,7 @@ export const frPrivateLabel: PrivateLabelDictionary = {
         tag: 'Dès 50 pièces',
       },
       {
-        name: 'Poudres Minérales & Végétales Nobles',
+        name: 'Poudres Minérales et Végétales Nobles',
         text: 'Argile Ghassoul, Nila bleu pur du Sahara, pigment Aker Fassi de Fès et Tbrima aux 14 plantes en pots, coupelles ou sachets étiquetés.',
         tag: 'Dès 50 pièces',
       },
@@ -65,11 +65,11 @@ export const frPrivateLabel: PrivateLabelDictionary = {
         text: 'Sélectionnez vos formules (huiles pures, sérums ou rituel hammam), vos formats de flacons (pipettes, pompes, pots) et les volumes souhaités.',
       },
       {
-        title: '2. Échantillonnage & Validation',
+        title: '2. Échantillonnage et Validation',
         text: 'Expédition d’échantillons de 50 ml et de modèles de flacons pour tests sensoriels et validation olfactive et visuelle.',
       },
       {
-        title: '3. Graphisme & Étiquetage Conforme',
+        title: '3. Graphisme et Étiquetage Conforme',
         text: 'Transmission de vos fichiers d’impression ou accompagnement par nos graphistes pour des étiquettes étanches conformes aux normes réglementaires.',
       },
       {
@@ -77,18 +77,22 @@ export const frPrivateLabel: PrivateLabelDictionary = {
         text: 'Remplissage, operculage, pose des étiquettes et marquage du numéro de lot selon les normes de Bonnes Pratiques de Fabrication (BPF / GMP).',
       },
       {
-        title: '5. Dédouanement & Expédition Mondiale',
+        title: '5. Dédouanement et Expédition Mondiale',
         text: 'Émission de tous les certificats d’origine, d’analyse et formalités douanières, avec livraison sécurisée à votre entrepôt ou chez votre transitaire.',
       },
     ],
   },
   packaging: {
-    sectionTitle: 'Flacons, Bouchons & Solutions de Packaging',
+    sectionTitle: 'Flacons, Bouchons et Solutions de Packaging',
     text: 'Nous proposons un catalogue étendu d’emballages de qualité supérieure : flacons en verre épais teinté ambré, noir mat, dépoli ou transparent (30 ml, 50 ml, 100 ml) ; pompes sérum et spray en finitions bambou véritable, doré, noir mat ou argenté ; pipettes compte-gouttes haute précision avec sécurité enfant ; et pots operculés pour pâtes et poudres. Boîtes pliantes individuelles et suremballage personnalisé disponibles sur devis.',
   },
   compliance: {
     sectionTitle: 'Votre Marque, Votre Responsabilité — Notre Accompagnement Réglementaire',
     text: 'La mise sur le marché de cosmétiques sous votre propre marque exige une traçabilité rigoureuse. Nous vous fournissons tous les éléments techniques nécessaires : Bulletins d’Analyse (COA) par lot, Fiches de Données de Sécurité (FDS / MSDS) multilingues, liste INCI harmonisée, tests microbiologiques et toutes les données indispensables à votre Personne Responsable pour l’enregistrement sur le portail européen CPNP ou au Royaume-Uni (SCPN).',
+  },
+  labelDesign: {
+    sectionTitle: 'Conception d’étiquette commerciale (normes UE et US)',
+    text: 'Nous pouvons mettre à votre disposition un designer dédié pour créer votre étiquette commerciale conforme aux normes européennes et américaines, incluant le numéro de lot et la date d’expiration.',
   },
   whyOils: {
     sectionTitle: 'Pourquoi les Huiles Pures Sont la Meilleure Entrée en Matière',
@@ -121,7 +125,7 @@ export const frPrivateLabel: PrivateLabelDictionary = {
     relatedText: 'Découvrez nos solutions complémentaires en gros :',
     relatedArgan: 'Huile d’Argan en Vrac',
     relatedPricklyPear: 'Huile de Pépins de Figue de Barbarie',
-    relatedWholesale: 'Fûts & Vente en Gros',
+    relatedWholesale: 'Fûts et Vente en Gros',
     relatedFaq: 'FAQ Générale',
   },
   ctaBand: {

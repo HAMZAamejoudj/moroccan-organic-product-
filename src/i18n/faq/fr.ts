@@ -2,10 +2,10 @@ import type { FaqDictionary } from './types';
 
 export const frFaq: FaqDictionary = {
   seo: {
-    title: "FAQ | Grossiste Huile d’Argan & Marque Blanche Maroc",
+    title: "FAQ | Grossiste Huile d’Argan et Marque Blanche Maroc",
     description:
       "Réponses aux acheteurs : commande d'huile d'argan en gros, figue de barbarie, fabrication dès 50 pièces, certificats et expédition mondiale.",
-    ogTitle: 'FAQ | Tout Savoir sur Nos Huiles & Services Marque Blanche au Maroc',
+    ogTitle: 'FAQ | Tout Savoir sur Nos Huiles et Services Marque Blanche au Maroc',
     ogDescription:
       'Questions fréquentes sur les commandes en gros, les échantillons, les normes réglementaires européennes (DIP/CPNP), les délais et la livraison internationale.',
   },
@@ -17,7 +17,7 @@ export const frFaq: FaqDictionary = {
   },
   groups: {
     oils: {
-      title: 'Qualité des Huiles & Caractéristiques',
+      title: 'Qualité des Huiles et Caractéristiques',
       items: [
         {
           question: 'Votre huile d’argan est-elle 100% pure et pressée à froid ?',
@@ -44,7 +44,7 @@ export const frFaq: FaqDictionary = {
       ],
     },
     ordering: {
-      title: 'Commandes, Minimums (MOQ) & Marque Blanche',
+      title: 'Commandes, Minimums (MOQ) et Marque Blanche',
       items: [
         {
           question: 'Quelles sont les quantités minimales de commande (MOQ) ?',
@@ -69,7 +69,7 @@ export const frFaq: FaqDictionary = {
       ],
     },
     shipping: {
-      title: 'Documents Réglementaires, Douanes & Livraison',
+      title: 'Documents Réglementaires, Douanes et Livraison',
       items: [
         {
           question: 'Quels documents réglementaires accompagnent les expéditions ?',

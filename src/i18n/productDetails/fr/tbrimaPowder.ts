@@ -11,7 +11,7 @@ export const tbrimaPowder: ProductDetailItem = {
         'Véritable mélange traditionnel Tbrima pour soins corporels et rituels de mariée marocains. Actifs purifiants et raffermissants, export B2B direct.',
     },
     intro: {
-      title: 'Tbrima Marocaine aux 14 Plantes — Vente en Gros & Spas',
+      title: 'Tbrima Marocaine aux 14 Plantes — Vente en Gros et Spas',
       lead: 'Le prestigieux rituel purifiant des mariées marocaines. La Tbrima est une synergie magistrale de quatorze poudres de plantes médicinales et aromatiques sélectionnées au cœur du Maroc : henné neutre, lavande, rose de Damas, camomille, romarin, écorce de grenade, clou de girofle et argiles purifiantes. Elle élimine les toxines, stimule la circulation, raffermit l’épiderme et laisse un voile satiné parfumé.',
       breadcrumbCurrent: 'Tbrima Marocaine',
       btnQuote: 'Demander un Devis Tbrima',
@@ -30,18 +30,18 @@ export const tbrimaPowder: ProductDetailItem = {
       { label: 'Conditionnement Retail', value: 'Pots operculés 200 g et sachets doypack zippés sous votre marque' },
     ],
     specs: {
-      title: 'Composition Botanique Détaillée & Spécifications',
+      title: 'Composition Botanique Détaillée et Spécifications',
       caption: 'Formulation du complexe traditionnel Tbrima aux 14 herbes',
       head: ['Paramètre', 'Détails'],
       rows: [
         ['Liste des Plantes Principales', 'Rosa Damascena, Lavandula Angustifolia, Chamomilla Recutita, Rosmarinus Officinalis, Punica Granatum, Cassia Italica, Eugenia Caryophyllus, Myrtus Communis, Thymus Vulgaris'],
-        ['Texture & Granulométrie', 'Poudre végétale fine aromatique de couleur verdâtre à beige doré'],
+        ['Texture et Granulométrie', 'Poudre végétale fine aromatique de couleur verdâtre à beige doré'],
         ['Parfum', 'Signature aromatique puissante d’herboristerie royale marocaine (notes florales et épicées)'],
         ['Propriétés Biologiques', 'Tonifiante, stimulante veineuse, purifiante, raffermissante, antibactérienne'],
         ['Origine', 'Plantes récoltées et transformées dans l’Atlas et le Souss (Maroc)'],
         ['Sans Additifs', '100% plantes pures, sans conservateurs, sans parfums synthétiques'],
         ['Quantité Minimale (MOQ)', 'Vrac : 5 kg | Sachets ou Pots Marque Blanche : 50 unités'],
-        ['Traçabilité & Qualité', 'Contrôlé microbiologiquement, conforme réglementation cosmétique internationale'],
+        ['Traçabilité et Qualité', 'Contrôlé microbiologiquement, conforme réglementation cosmétique internationale'],
       ],
     },
     benefits: {
@@ -50,11 +50,11 @@ export const tbrimaPowder: ProductDetailItem = {
         'La Tbrima incarne la quintessence du savoir-faire herboriste marocain. Chaque plante apporte une synergie d’huiles essentielles naturelles, de tanins astringents et de flavonoïdes stimulants.',
         'Sous la chaleur humide du hammam ou d’une cabine de soin spa, ce masque corporel décuple la microcirculation superficielle, draine les toxines et tonifie visiblement les tissus cutanés relâchés.',
       ],
-      bulletsTitle: 'Avantages Clés Pour Vos Offres Hammam & Spas :',
+      bulletsTitle: 'Avantages Clés Pour Vos Offres Hammam et Spas :',
       bullets: [
-        'Drainage & Fermeté Corporelle : Les tanins végétaux stimulent la tonicité de la peau du corps.',
+        'Drainage et Fermeté Corporelle : Les tanins végétaux stimulent la tonicité de la peau du corps.',
         'Rituel Sensoriel Incomparable : Les effluves de rose et de lavande enveloppent la cabine d’un parfum d’évasion authentique.',
-        'Peau Soyeuse & Lumineuse : Élimine le teint terne et laisse une peau douce au toucher velouté.',
+        'Peau Soyeuse et Lumineuse : Élimine le teint terne et laisse une peau douce au toucher velouté.',
         'Fidélisation Clientèle : Un soin d’exception à forte marge qui fidélise les amatrices de rituels holistiques orientaux.',
       ],
     },
@@ -63,7 +63,7 @@ export const tbrimaPowder: ProductDetailItem = {
       text: 'Mélanger 3 à 4 cuillères à soupe de Tbrima avec de l’eau tiède, du jus de citron frais ou de l’eau de rose pour obtenir une pâte homogène. Appliquer sur l’ensemble du corps après l’étape du savon noir. Laisser agir 10 à 15 minutes dans la vapeur d’eau, puis rincer abondamment.',
     },
     howToOrder: {
-      title: 'Approvisionnement Professionnel & Marque Blanche',
+      title: 'Approvisionnement Professionnel et Marque Blanche',
       steps: [
         { title: 'Définition du packaging', text: 'Optez pour des sachets doypack écologiques kraft ou des pots cosmétiques grand format.' },
         { title: 'Personnalisation de formule', text: 'Possibilité d’ajouter de la poudre de Nila ou de l’argile Ghassoul au mélange sur mesure.' },

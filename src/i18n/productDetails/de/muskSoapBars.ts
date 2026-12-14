@@ -3,7 +3,7 @@ import type { ProductDetailItem } from '../types';
 export const muskSoapBars: ProductDetailItem = {
     slug: "musk-soap-bars",
     seo: { title: "Moschus-Seife Großhandel | Handgemachte marokkanische Seifenstücke", description: "Jetzt kaufen: Handgemachte marokkanische Moschus-Seifenstücke, verpackt und etikettiert. Großhandel und Private Label ab 50 Stück für Shops, Spas und Geschenksets.", ogTitle: "Handgemachte Moschus-Seife im Großhandel | Private-Label-Lieferant", ogDescription: "Handgemachte marokkanische Seifenstücke, einzeln verpackt und etikettiert. Handelspackungen, Großkartons und Private Label ab 50 Stück." },
-    intro: { title: "Handgemachte Moschus-Seife — Großhandel & Private Label", lead: "Unsere Moschus-Stücke sind handgemachte marokkanische Seifen, von Hand geschnitten, in Klarsichtfolie verpackt und mit einem Etikett verschnürt. Sie passen zu Hammam-Shops, Spas, Geschenksets und Marken, die eine traditionelle, natürlich wirkende Seife unter eigenem Namen wollen.", breadcrumbCurrent: "Moschus-Seife", btnQuote: "Angebot für Seife anfragen", btnSample: "Muster bestellen" },
+    intro: { title: "Handgemachte Moschus-Seife — Großhandel und Private Label", lead: "Unsere Moschus-Stücke sind handgemachte marokkanische Seifen, von Hand geschnitten, in Klarsichtfolie verpackt und mit einem Etikett verschnürt. Sie passen zu Hammam-Shops, Spas, Geschenksets und Marken, die eine traditionelle, natürlich wirkende Seife unter eigenem Namen wollen.", breadcrumbCurrent: "Moschus-Seife", btnQuote: "Angebot für Seife anfragen", btnSample: "Muster bestellen" },
     image: { src: "/images/musk-soap-bars-bins.webp", alt: "Handgemachte marokkanische Seifenstücke in Klarsichtfolie mit Etiketten auf einem Tuch", label: "Moschus-Seife" },
     facts: [
       { label: "Produkt", value: "Handgemachte marokkanische Seife mit Moschusduft" },
@@ -30,7 +30,7 @@ export const muskSoapBars: ProductDetailItem = {
         "Ihre Marke: Etikett und Duft ab 50 Stück.",
       ] },
     usageGuide: { title: "Anwendung", text: "Das Stück befeuchten und zwischen nassen Händen oder auf einem Tuch aufschäumen, dann mit Wasser abspülen. Auf einer Seifenschale mit Ablauf aufbewahren, damit es zwischen den Anwendungen trocknet. Kontakt mit den Augen vermeiden." },
-    howToOrder: { title: "Schritte für Großhandel & Private Label", steps: [
+    howToOrder: { title: "Schritte für Großhandel und Private Label", steps: [
         { title: "Duft und Größe wählen", text: "Moschus oder ein anderer Duft sowie die Stückgröße für Ihr Sortiment." },
         { title: "Verpackung wählen", text: "Klarsichtfolie mit verschnürtem Etikett oder Schachtel für Geschenksets." },
         { title: "Etikettierung mit Ihrer Marke", text: "Wir bringen Ihr Etikett mit Chargennummer an." },

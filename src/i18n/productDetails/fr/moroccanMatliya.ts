@@ -4,22 +4,22 @@ export const moroccanMatliya: ProductDetailItem = {
   "slug": "moroccan-matliya",
   "category": "Cosmétiques de couleur traditionnels",
   "seo": {
-    "title": "Matliya marocaine, pot Aker Fassi | Formats et approvisionnement",
+    "title": "Pot d’argile Aker Fassi (Matliya marocaine) | Formats et approvisionnement",
     "description": "Achetez ou demandez le pot traditionnel marocain Matliya. Comparez-le à la poudre d’Aker Fassi et demandez fiches techniques, emballage et conditions de gros.",
-    "ogTitle": "Pot Matliya marocain | Format traditionnel Aker Fassi",
+    "ogTitle": "Pot d’argile Aker Fassi | Format traditionnel Matliya marocain",
     "ogDescription": "Format traditionnel de pot Matliya lié à l’Aker Fassi. Spécifications, emballage et conditions de gros confirmés par référence."
   },
   "intro": {
-    "title": "Matliya — Pot traditionnel marocain d’Aker Fassi",
+    "title": "Pot d’argile Aker Fassi — Matliya traditionnelle marocaine",
     "lead": "La Matliya est une présentation traditionnelle en pot associée à l’Aker Fassi, la couleur rouge utilisée au Maroc sur les lèvres et les joues. Cette page explique ce format et sa différence avec la poudre d’Aker Fassi en vrac. Le contenu exact du pot (contenant en argile vide, pot enduit de pigment ou cosmétique fini) est confirmé par référence dans votre devis.",
-    "breadcrumbCurrent": "Pot Matliya",
+    "breadcrumbCurrent": "Pot d’argile Aker Fassi",
     "btnQuote": "Demander les spécifications Matliya",
     "btnSample": "Se renseigner sur un échantillon"
   },
   "image": {
     "src": "/images/moroccan-matliya.webp",
     "alt": "Petits pots marocains traditionnels en argile, terre cuite naturelle et émaux colorés",
-    "label": "Pots Matliya"
+    "label": "Pot d’argile Aker Fassi"
   },
   "facts": [
     {

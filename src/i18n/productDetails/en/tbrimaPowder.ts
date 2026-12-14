@@ -11,7 +11,7 @@ export const tbrimaPowder: ProductDetailItem = {
         'Traditional Moroccan 14-herb body wrap powder for hammams and wellness spas. Cleanses, clarifies, and softens skin. Bulk wholesale supplier.',
     },
     intro: {
-      title: 'Moroccan Tbrima Herbal Body Mask Wholesale & Bulk',
+      title: 'Moroccan Tbrima Herbal Body Mask Wholesale and Bulk',
       lead: 'The ultimate royal hammam treatment of Morocco. Tbrima (also known as Tbrima Sahrawiya or Fassiya) is a sophisticated synergistic blend of fourteen dried aromatic and medicinal plants hand-gathered from the Atlas mountains and Saharan valleys. Mixed with Moroccan black soap or warm rosewater, it purifies, refines, and illuminates the entire body.',
       breadcrumbCurrent: 'Moroccan Tbrima Powder',
       btnQuote: 'Request Tbrima Quote',
@@ -27,10 +27,10 @@ export const tbrimaPowder: ProductDetailItem = {
       { label: '100% Botanical', value: 'Pure wild-harvested herbs, sun-dried and finely stone-ground' },
       { label: 'Aroma', value: 'Invigorating, deeply therapeutic herbal-floral hammam bouquet' },
       { label: 'Primary Use', value: 'Full-body exfoliating mask, skin softening, bridal hammam ritual' },
-      { label: 'Packaging', value: '5 kg, 15 kg, 25 kg bulk multi-wall sacks & 150 g, 250 g, 500 g retail pouches' },
+      { label: 'Packaging', value: '5 kg, 15 kg, 25 kg bulk multi-wall sacks and 150 g, 250 g, 500 g retail pouches' },
     ],
     specs: {
-      title: 'Botanical Formula & Specifications',
+      title: 'Botanical Formula and Specifications',
       caption: 'Herbal composition of authentic Moroccan royal Tbrima',
       head: ['Botanical Name', 'Traditional Cosmetic Action'],
       rows: [
@@ -50,7 +50,7 @@ export const tbrimaPowder: ProductDetailItem = {
         'In traditional Moroccan bathhouses, the royal bridal ceremony always features Tbrima. The combination of steam heat with these fourteen medicinal herbs releases essential phytonutrients that soften the stratum corneum, allowing dead skin to be sloughed off effortlessly.',
         'The rich blend of natural plant tannins and flavonoids leaves the skin deeply cleansed, delicately scented, and remarkably silky to the touch.',
       ],
-      bulletsTitle: 'Key Benefits for Spas & Wellness Resorts:',
+      bulletsTitle: 'Key Benefits for Spas and Wellness Resorts:',
       bullets: [
         'Supreme Exfoliation Catalyst: Magnifies the peeling effect of Moroccan black soap and the Kessa glove.',
         'Aromatic Hydrotherapy: Releases a natural herbal steam bouquet that relaxes the mind and body.',
@@ -59,11 +59,11 @@ export const tbrimaPowder: ProductDetailItem = {
       ],
     },
     usageGuide: {
-      title: 'Hammam Protocol & Application',
+      title: 'Hammam Protocol and Application',
       text: 'In a bowl, blend 2 tablespoons of Tbrima powder with 1 tablespoon of Moroccan black soap and enough warm water or rosewater to form a spreadable paste. Smooth all over warm, damp skin in the steam room. Leave for 10–15 minutes. Rinse thoroughly, then proceed with the Kessa glove exfoliation.',
     },
     howToOrder: {
-      title: 'Bulk & Private Label Purchasing',
+      title: 'Bulk and Private Label Purchasing',
       steps: [
         { title: 'Recipe Selection', text: 'Available in Royal 14-Herb Blend or custom fortified recipes with Blue Nila.' },
         { title: 'Sample Testing', text: 'Receive 100 g samples for spa therapists and protocol evaluation.' },

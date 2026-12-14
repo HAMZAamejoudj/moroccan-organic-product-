@@ -2,10 +2,10 @@ import type { HomeDictionary } from '../types';
 
 export const deHome: HomeDictionary = {
   seo: {
-    title: "Marokkanische Bio-Produkte | Arganöl Großhandel & Pflege",
+    title: "Marokkanische Bio-Produkte | Arganöl Großhandel und Pflege",
     description:
       "Jetzt kaufen: Marokkanischer Bio-Hersteller: Arganöl in Großgebinden, Kaktusfeigenkernöl, schwarze Seife und Private Label Kosmetik ab 50 Stück.",
-    ogTitle: 'Großhandel Marokkanische Bio-Produkte | Reine Öle & Naturkosmetik',
+    ogTitle: 'Großhandel Marokkanische Bio-Produkte | Reine Öle und Naturkosmetik',
     ogDescription:
       'Reines Arganöl im Großhandel, Kaktusfeigenkernöl und Private-Label-Kosmetikherstellung direkt aus Marrakesch. Musterversand und weltweite Ausfuhr.',
   },
@@ -42,11 +42,11 @@ export const deHome: HomeDictionary = {
         desc: 'Arganöl, Kaktusfeigenkernöl, Schwarze Seife, Ghassoul und Aker Fassi. Gebinde, Flaschen und Lohnabfüllung.',
       },
       {
-        title: 'Private Label & Eigenmarke',
+        title: 'Private Label und Eigenmarke',
         desc: 'Gesichtsöle, Haarseren und Bartöle unter Ihrer eigenen Marke ab 50 Stück. Sie wählen Flaschenformat und Etikett.',
       },
       {
-        title: 'Weltweiter Versand & Exportdokumente',
+        title: 'Weltweiter Versand und Exportdokumente',
         desc: 'Muster per Expresskurier; Großbestellungen per Luft- oder Seefracht inklusive aller Zolldokumente und Analysezertifikate.',
       },
     ],
@@ -174,7 +174,7 @@ export const deHome: HomeDictionary = {
       },
       {
         title: "Amlou",
-        text: "Traditioneller marokkanischer Aufstrich aus Mandeln, Arganöl und Honig, geliefert in Gläsern. Rezeptur, Allergene, Nettogewicht und Haltbarkeit werden je Charge bestätigt.",
+        text: "Traditioneller marokkanischer Aufstrich aus Mandeln, Arganöl und Honig, geliefert in Gläsern. Ebenfalls erhältlich: Amlou mit Kürbiskernen. Rezeptur, Allergene, Nettogewicht und Haltbarkeit werden je Charge bestätigt.",
         href: "/products/amlou",
         linkLabel: 'Produktdetails ansehen',
         imageSrc: "/images/amlou.webp",
@@ -182,13 +182,13 @@ export const deHome: HomeDictionary = {
         imageLabel: "Amlou",
       },
       {
-        title: "Honig",
+        title: "Thymianhonig",
         text: "Honig aus Marokko, geliefert in Gläsern und als Großgebinde. Blütenherkunft, Wassergehalt und Verarbeitung werden je Charge bestätigt, Analyse auf Anfrage.",
         href: "/products/honey",
         linkLabel: 'Produktdetails ansehen',
         imageSrc: "/images/honey.webp",
         imageAlt: "Honigglas mit goldenem Deckel auf einem Holztisch",
-        imageLabel: "Honig",
+        imageLabel: "Thymianhonig",
       },
     ],
   },
@@ -205,7 +205,7 @@ export const deHome: HomeDictionary = {
       {
         title: 'Auswahl der Argankerne',
         text: 'Die Argan-Nüsse werden sorgfältig geknackt und unbeschädigte Kerne handverlesen.',
-        imageSrc: '/images/step-kernels-real.webp',
+        imageSrc: '/images/step-kernels-v2.webp',
         imageAlt: 'Schonendes Öffnen der Argannüsse und Sortierung der Kerne',
         imageLabel: 'Kerneauslese',
       },
@@ -217,14 +217,14 @@ export const deHome: HomeDictionary = {
         imageLabel: 'Kaltpressung',
       },
       {
-        title: 'Ruhephase & Filtration',
+        title: 'Ruhephase und Filtration',
         text: 'Das Rohöl ruht zur natürlichen Sedimentation und wird anschließend schonend gefiltert.',
         imageSrc: '/images/step-resting-filtering-real.webp',
         imageAlt: 'Schonende Filtration von reinem marokkanischem Arganöl',
         imageLabel: 'Filtration',
       },
       {
-        title: 'Abfüllung & Chargenprüfung',
+        title: 'Abfüllung und Chargenprüfung',
         text: 'Abfüllung in Kanister oder Glasflaschen mit Chargennummer und Analysezertifikat.',
         imageSrc: '/images/step-filling-batch-real.webp',
         imageAlt: 'Abfüllung von kosmetischem Arganöl in Flaschen',

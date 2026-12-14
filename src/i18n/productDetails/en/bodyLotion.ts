@@ -3,7 +3,7 @@ import type { ProductDetailItem } from '../types';
 export const bodyLotion: ProductDetailItem = {
     slug: "body-lotion",
     seo: { title: "Body Lotion Wholesale | Private Label Moroccan Body Care", description: "Buy private label body lotion in white 100 ml pump or spray bottles. Wholesale from 50 pieces for spas, shops and brands.", ogTitle: "Wholesale Body Lotion | Private Label Supplier", ogDescription: "Ready-to-brand body lotion in white 100 ml bottles from a Moroccan producer. Bulk, retail and private label from 50 pieces." },
-    intro: { title: "Body Lotion — Wholesale & Private Label", lead: "A light daily body lotion filled in white 100 ml bottles with a pump or spray collar. We fill, cap and label the bottles for you, so your brand can launch a body care product without running its own production.", breadcrumbCurrent: "Body Lotion", btnQuote: "Request Body Lotion Quote", btnSample: "Order a Sample" },
+    intro: { title: "Body Lotion — Wholesale and Private Label", lead: "A light daily body lotion filled in white 100 ml bottles with a pump or spray collar. We fill, cap and label the bottles for you, so your brand can launch a body care product without running its own production.", breadcrumbCurrent: "Body Lotion", btnQuote: "Request Body Lotion Quote", btnSample: "Order a Sample" },
     image: { src: "/images/body-lotion-white-pump-bottles.webp", alt: "Rows of white 100 ml pump bottles for body lotion on a steel table", label: "Body lotion" },
     facts: [
       { label: "Product", value: "Daily body lotion" },
@@ -30,7 +30,7 @@ export const bodyLotion: ProductDetailItem = {
         "Your brand: label, scent and bottle options from 50 pieces.",
       ] },
     usageGuide: { title: "How to Use", text: "Press one or two pumps into the palm and massage into clean, dry skin after the shower. Use daily. Avoid contact with the eyes and stop use if irritation appears." },
-    howToOrder: { title: "Wholesale & Private Label Steps", steps: [
+    howToOrder: { title: "Wholesale and Private Label Steps", steps: [
         { title: "Choose bottle and cap", text: "Pump or spray collar, bottle size and colour." },
         { title: "Adjust the formula", text: "Texture and scent are discussed before production." },
         { title: "Brand labelling", text: "We apply your label with batch number." },

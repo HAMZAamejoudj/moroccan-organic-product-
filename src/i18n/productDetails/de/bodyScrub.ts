@@ -3,7 +3,7 @@ import type { ProductDetailItem } from '../types';
 export const bodyScrub: ProductDetailItem = {
     slug: "body-scrub",
     seo: { title: "Körperpeeling Großhandel | Private Label Marokkanisches Peeling", description: "Jetzt kaufen: Marokkanisches Körperpeeling mit goldener, körniger Textur in schwarzen Tiegeln. Großhandel und Private Label ab 50 Stück für Spas, Hammams und Shops.", ogTitle: "Körperpeeling im Großhandel | Private-Label-Lieferant", ogDescription: "Körperpeeling zum Branden in Tiegeln aus Marokko. Handelstiegel, Großgebinde und Private Label ab 50 Stück." },
-    intro: { title: "Körperpeeling — Großhandel & Private Label", lead: "Unser Körperpeeling ist ein goldenes, körniges Peeling, abgefüllt in schwarze Tiegel mit Schraubdeckel. Es passt zu Spas, Hammams, Shops und Marken, die ein Spa-Peeling in ihrem Sortiment wollen.", breadcrumbCurrent: "Körperpeeling", btnQuote: "Angebot für Körperpeeling anfragen", btnSample: "Muster bestellen" },
+    intro: { title: "Körperpeeling — Großhandel und Private Label", lead: "Unser Körperpeeling ist ein goldenes, körniges Peeling, abgefüllt in schwarze Tiegel mit Schraubdeckel. Es passt zu Spas, Hammams, Shops und Marken, die ein Spa-Peeling in ihrem Sortiment wollen.", breadcrumbCurrent: "Körperpeeling", btnQuote: "Angebot für Körperpeeling anfragen", btnSample: "Muster bestellen" },
     image: { src: "/images/body-scrub-golden-jar.webp", alt: "Geöffneter schwarzer Tiegel mit goldenem, körnigem Körperpeeling neben einem Tiegel mit grauer Maske", label: "Körperpeeling" },
     facts: [
       { label: "Produkt", value: "Körperpeeling" },
@@ -30,7 +30,7 @@ export const bodyScrub: ProductDetailItem = {
         "Ihre Marke: Etikett, Duft und Größe ab 50 Stück.",
       ] },
     usageGuide: { title: "Anwendung", text: "Eine kleine Menge auf feuchter Haut sanft in kreisenden Bewegungen einmassieren und mit warmem Wasser abspülen. Ein- bis zweimal pro Woche anwenden und Gesicht, verletzte Haut und empfindliche Stellen aussparen. Danach eine Körperlotion oder ein Öl auftragen." },
-    howToOrder: { title: "Schritte für Großhandel & Private Label", steps: [
+    howToOrder: { title: "Schritte für Großhandel und Private Label", steps: [
         { title: "Tiegel und Größe wählen", text: "Tiegelfarbe, Deckel und Größe für Ihr Sortiment." },
         { title: "Rezeptur abstimmen", text: "Textur und Duft besprechen wir vor der Produktion." },
         { title: "Etikettierung mit Ihrer Marke", text: "Wir bringen Ihr Etikett mit Chargennummer an." },

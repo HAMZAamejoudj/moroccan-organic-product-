@@ -85,7 +85,7 @@ export const BLOG_UI: Record<
     blog: 'Blog',
     title: 'Moroccan Oils and Beauty Sourcing Blog',
     lead: 'Practical guides for brands, spas and importers: how argan and prickly pear oil are made, how to check quality, and how to launch your own private label range.',
-    metaTitle: 'Blog | Moroccan Oils, Private Label & Sourcing Guides',
+    metaTitle: 'Blog | Moroccan Oils, Private Label and Sourcing Guides',
     metaDescription:
       'Guides on argan oil, prickly pear seed oil, hammam products and private label: quality checks, sourcing, packaging and brand launch tips from a Moroccan producer.',
     readArticle: 'Read article',
@@ -127,7 +127,7 @@ export const BLOG_UI: Record<
     blog: 'Blog',
     title: 'Blog über marokkanische Öle und Beauty-Beschaffung',
     lead: 'Praktische Leitfäden für Marken, Spas und Importeure: wie Argan- und Kaktusfeigenöl hergestellt werden, wie Sie Qualität prüfen und wie Sie Ihre eigene Private-Label-Linie starten.',
-    metaTitle: 'Blog | Marokkanische Öle, Private Label & Beschaffung',
+    metaTitle: 'Blog | Marokkanische Öle, Private Label and Beschaffung',
     metaDescription:
       'Leitfäden zu Arganöl, Kaktusfeigenkernöl, Hammam-Produkten und Private Label: Qualitätsprüfung, Beschaffung, Verpackung und Markenstart.',
     readArticle: 'Artikel lesen',

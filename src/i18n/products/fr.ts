@@ -2,10 +2,10 @@ import type { ProductsCatalogDictionary, ArganOilDictionary, PricklyPearDictiona
 
 export const frProductsCatalog: ProductsCatalogDictionary = {
   seo: {
-    title: "Catalogue Huiles & Cosmétiques Bio Marocains en Gros",
+    title: "Catalogue Huiles et Cosmétiques Bio Marocains en Gros",
     description:
       "Achetez en gros. Fournisseur en gros de produits cosmétiques marocains : huile d'argan, huile de pépins de figue de barbarie, savon noir et rhassoul certifiés.",
-    ogTitle: "Huiles Cosmétiques & Produits de Beauté Marocains en Gros",
+    ogTitle: "Huiles Cosmétiques et Produits de Beauté Marocains en Gros",
     ogDescription:
       "Huile d'argan en vrac, huile de pépins de figue de barbarie et rituels traditionnels de hammam marocain pour laboratoires, marques et distributeurs.",
   },

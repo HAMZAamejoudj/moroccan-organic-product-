@@ -2,7 +2,7 @@ import type { ContactDictionary } from './types';
 
 export const deContact: ContactDictionary = {
   seo: {
-    title: "Kontakt | Großhandelsanfrage & Angebote Marrakech Marokko",
+    title: "Kontakt | Großhandelsanfrage und Angebote Marrakech Marokko",
     description:
       "Kontaktieren Sie unser Team in Marrakesch für Arganöl, Kaktusfeigenkernöl und Private-Label-Angebote. Antwort garantiert binnen 24 Stunden.",
     ogTitle: 'Kontakt | Moroccan Organic Products — Marrakesch, Marokko',
@@ -11,20 +11,20 @@ export const deContact: ContactDictionary = {
   },
   hero: {
     tag: 'DIREKT AUS MARRAKESCH · MAROKKO',
-    title: 'Direktkontakt &\nGroßhandelsanfragen',
+    title: 'Direktkontakt und\nGroßhandelsanfragen',
     desc: 'Beziehen Sie direkt aus dem Ursprungsland. Sprechen Sie mit unserem Exportteam in Marrakesch über natives Arganöl, Bio-Kaktusfeigenkernöl und Private-Label-Abfüllung.',
     bullets: [
       'Kaltgepresste native Kosmetik- und Wirkstofföle',
-      'Großgebinde, Fässer & individuelle Private-Label-Abfüllung',
-      'Vollständige Exportunterlagen: COA, MSDS & Ursprungszeugnis',
+      'Großgebinde, Fässer und individuelle Private-Label-Abfüllung',
+      'Vollständige Exportunterlagen: COA, MSDS und Ursprungszeugnis',
     ],
   },
   directCard: {
     title: 'Direkter Kontakt',
     subtitle: 'Benötigen Sie sofortige Spezifikationen oder bevorzugen Sie das direkte Gespräch? Kontaktieren Sie unser Team in Marrakesch:',
-    phoneLabel: 'Telefon & WhatsApp B2B',
+    phoneLabel: 'Telefon und WhatsApp B2B',
     emailLabel: 'Offizielle E-Mail',
-    locationLabel: 'Produktions- & Exportbetrieb',
+    locationLabel: 'Produktions- und Exportbetrieb',
     locationValue: 'Route de Safi 2159, Marrakesch, Marokko',
     hoursLabel: 'Geschäftszeiten',
     hoursValue: 'Montag – Freitag: 9:00 – 18:00 Uhr (GMT+1)',
@@ -53,11 +53,11 @@ export const deContact: ContactDictionary = {
       'Kaktusfeigenkernöl Großhandel',
       'Private-Label-Kosmetiklinie Marokko',
       'Musteranforderung für Labortests',
-      'Schwarze Seife (Savon Noir) & Ghassoul-Tonerde',
-      'Individuelle Lohnabfüllung & Flaschendesign',
-      'Sonstige Export- & Handelsanfragen',
+      'Schwarze Seife (Savon Noir) und Ghassoul-Tonerde',
+      'Individuelle Lohnabfüllung und Flaschendesign',
+      'Sonstige Export- und Handelsanfragen',
     ],
-    messageLabel: 'Projektdetails & Anforderungen',
+    messageLabel: 'Projektdetails und Anforderungen',
     messagePlaceholder: 'Bitte teilen Sie uns gewünschte Mengen (Liter oder Flaschenanzahl), Verpackungswünsche, Zielmärkte oder Etikettierungsanforderungen mit...',
     submitBtn: 'Angebotsanfrage Absenden',
     sendingBtn: 'Wird gesendet...',
@@ -66,5 +66,5 @@ export const deContact: ContactDictionary = {
     errorMessage: 'Die Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie uns direkt per WhatsApp.',
     networkErrorMessage: 'Netzwerkfehler. Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut.',
   },
-  footerNote: 'Moroccan Organic Products – Reines Kaltgepresstes Arganöl & Naturkosmetik · Marrakesch, Marokko',
+  footerNote: 'Moroccan Organic Products – Reines Kaltgepresstes Arganöl und Naturkosmetik · Marrakesch, Marokko',
 };

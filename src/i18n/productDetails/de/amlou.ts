@@ -7,11 +7,11 @@ export const amlou: ProductDetailItem = {
     "title": "Amlou — Marokkanischer Aufstrich aus Mandeln, Arganöl und Honig | Großhandel und Produktinformationen",
     "description": "Amlou aus Marokko kaufen. Traditioneller marokkanischer Aufstrich aus Mandeln, Arganöl und Honig, geliefert in Gläsern. Rezeptur, Allergene, Nettogewicht und Haltbarkeit werden je Charge bestätigt.",
     "ogTitle": "Amlou — Marokkanischer Aufstrich aus Mandeln, Arganöl und Honig | Großhandel und Produktinformationen",
-    "ogDescription": "Traditioneller marokkanischer Aufstrich aus Mandeln, Arganöl und Honig, geliefert in Gläsern. Rezeptur, Allergene, Nettogewicht und Haltbarkeit werden je Charge bestätigt."
+    "ogDescription": "Traditioneller marokkanischer Aufstrich aus Mandeln, Arganöl und Honig, geliefert in Gläsern. Ebenfalls erhältlich: Amlou mit Kürbiskernen. Rezeptur, Allergene, Nettogewicht und Haltbarkeit werden je Charge bestätigt."
   },
   "intro": {
     "title": "Amlou — Marokkanischer Aufstrich aus Mandeln, Arganöl und Honig",
-    "lead": "Traditioneller marokkanischer Aufstrich aus Mandeln, Arganöl und Honig, geliefert in Gläsern. Rezeptur, Allergene, Nettogewicht und Haltbarkeit werden je Charge bestätigt.",
+    "lead": "Traditioneller marokkanischer Aufstrich aus Mandeln, Arganöl und Honig, geliefert in Gläsern. Ebenfalls erhältlich: Amlou mit Kürbiskernen. Rezeptur, Allergene, Nettogewicht und Haltbarkeit werden je Charge bestätigt.",
     "breadcrumbCurrent": "Amlou",
     "btnQuote": "Spezifikation anfragen",
     "btnSample": "Nach einem Muster fragen"

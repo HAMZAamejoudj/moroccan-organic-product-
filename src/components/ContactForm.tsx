@@ -108,7 +108,7 @@ export default function ContactForm({
 
   return (
     <form className="mop-contact-form" onSubmit={handleSubmit} dir={locale === 'ar' ? 'rtl' : 'ltr'}>
-      {/* Row 1: Full Name & Phone */}
+      {/* Row 1: Full Name and Phone */}
       <div className="mop-contact-form__row mop-contact-form__row--2col">
         <div className="mop-contact-field">
           <label htmlFor="contact-fullName">

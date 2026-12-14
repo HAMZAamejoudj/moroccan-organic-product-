@@ -2,10 +2,10 @@ import type { HomeDictionary } from '../types';
 
 export const enHome: HomeDictionary = {
   seo: {
-    title: 'Wholesale Moroccan Beauty Products | Natural oils & skincare',
+    title: 'Wholesale Moroccan Beauty Products | Natural oils and skincare',
     description:
       'Buy wholesale Moroccan beauty products: argan oil, prickly pear seed oil, Nila and black soap. Bulk, private label and worldwide export.',
-    ogTitle: 'Wholesale Moroccan Beauty Products | Natural oils & skincare',
+    ogTitle: 'Wholesale Moroccan Beauty Products | Natural oils and skincare',
     ogDescription:
       'Wholesale Moroccan beauty products: argan oil, prickly pear seed oil, Nila and black soap. Bulk, private label and worldwide export.',
   },
@@ -146,13 +146,13 @@ export const enHome: HomeDictionary = {
         imageLabel: "Nila mask",
       },
       {
-        title: "Musk soap bars",
+        title: "Musk bars",
         text: "Handmade Moroccan soap bars, wrapped and labelled, for shops and gift sets.",
         href: "/products/musk-soap-bars",
         linkLabel: 'View product details',
         imageSrc: "/images/musk-soap-bars-bins.webp",
         imageAlt: "Handmade Moroccan soap bars wrapped in clear film and tied with labels on a cloth",
-        imageLabel: "Musk soap bars",
+        imageLabel: "Musk bars",
       },
       {
         title: "Body lotion",
@@ -174,7 +174,7 @@ export const enHome: HomeDictionary = {
       },
       {
         title: "Amlou",
-        text: "Traditional Moroccan spread made from almonds, argan oil and honey, supplied in jars. Recipe, allergens, net weight and shelf life are confirmed per batch.",
+        text: "Traditional Moroccan spread made from almonds, argan oil and honey, supplied in jars. Also available: Amlou with pumpkin seeds. Recipe, allergens, net weight and shelf life are confirmed per batch.",
         href: "/products/amlou",
         linkLabel: 'View product details',
         imageSrc: "/images/amlou.webp",
@@ -182,13 +182,13 @@ export const enHome: HomeDictionary = {
         imageLabel: "Amlou",
       },
       {
-        title: "Honey",
+        title: "Thyme Honey",
         text: "Honey from Morocco, supplied in jars and in bulk. Floral origin, moisture content and processing are confirmed per batch with analysis on request.",
         href: "/products/honey",
         linkLabel: 'View product details',
         imageSrc: "/images/honey.webp",
         imageAlt: "Glass jar of honey with a gold lid on a wooden table",
-        imageLabel: "Honey",
+        imageLabel: "Thyme Honey",
       },
     ],
   },
@@ -205,7 +205,7 @@ export const enHome: HomeDictionary = {
       {
         title: 'Kernels',
         text: 'Argan nuts are cracked and the kernels selected.',
-        imageSrc: '/images/step-kernels-real.webp',
+        imageSrc: '/images/step-kernels-v2.webp',
         imageAlt: 'Hands cracking argan nuts on a stone to release the kernels',
         imageLabel: 'Cracking the nuts',
       },
@@ -295,7 +295,7 @@ export const enHome: HomeDictionary = {
     bullets: [
       'The grade is clear — cosmetic grade stated on every official quote.',
       'Every batch is traceable — batch number and testing on every container.',
-      'Freshness is managed — stored away from heat & light and pressed regularly.',
+      'Freshness is managed — stored away from heat and light and pressed regularly.',
       'You talk to specialists — acidity, shelf life and packaging get precise technical answers.',
     ],
     btnWholesale: 'Wholesale Details',

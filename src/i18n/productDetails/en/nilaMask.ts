@@ -2,8 +2,8 @@ import type { ProductDetailItem } from '../types';
 
 export const nilaMask: ProductDetailItem = {
     slug: "nila-mask",
-    seo: { title: "Nila Mask Wholesale | Moroccan Nila Face & Body Mask", description: "Buy Moroccan Nila mask in 100 g jars. Wholesale and private label from 50 pieces, ready to sell to spas, hammams and shops.", ogTitle: "Wholesale Moroccan Nila Mask | Private Label Supplier", ogDescription: "Ready-to-use Nila mask in 100 g jars from a Moroccan producer. Retail jars, bulk and private label from 50 pieces." },
-    intro: { title: "Moroccan Nila Mask — Wholesale & Private Label", lead: "Our Nila mask is a ready-to-use blue-grey mask based on traditional Moroccan Nila, filled in 100 g jars with an aluminium lid. It is made for spas, hammams, shops and brands that want a finished Nila product instead of loose powder.", breadcrumbCurrent: "Nila Mask", btnQuote: "Request Nila Mask Quote", btnSample: "Order a Sample" },
+    seo: { title: "Nila Mask Wholesale | Moroccan Nila Face and Body Mask", description: "Buy Moroccan Nila mask in 100 g jars. Wholesale and private label from 50 pieces, ready to sell to spas, hammams and shops.", ogTitle: "Wholesale Moroccan Nila Mask | Private Label Supplier", ogDescription: "Ready-to-use Nila mask in 100 g jars from a Moroccan producer. Retail jars, bulk and private label from 50 pieces." },
+    intro: { title: "Moroccan Nila Mask — Wholesale and Private Label", lead: "Our Nila mask is a ready-to-use blue-grey mask based on traditional Moroccan Nila, filled in 100 g jars with an aluminium lid. It is made for spas, hammams, shops and brands that want a finished Nila product instead of loose powder.", breadcrumbCurrent: "Nila Mask", btnQuote: "Request Nila Mask Quote", btnSample: "Order a Sample" },
     image: { src: "/images/nila-mask-cream-bowl.webp", alt: "Smooth blue-grey Nila mask cream in a bowl", label: "Nila mask" },
     facts: [
       { label: "Product", value: "Ready-to-use Nila face and body mask" },
@@ -30,7 +30,7 @@ export const nilaMask: ProductDetailItem = {
         "Your brand: label, colour and scent options from 50 pieces.",
       ] },
     usageGuide: { title: "How to Use", text: "Apply a thin, even layer to clean, damp skin and avoid the eyes and lips. Leave for about 10 minutes, then rinse with lukewarm water. Do a patch test first and use once or twice a week. Final instructions follow your approved formula." },
-    howToOrder: { title: "Wholesale & Private Label Steps", steps: [
+    howToOrder: { title: "Wholesale and Private Label Steps", steps: [
         { title: "Choose size and jar", text: "Pick the jar size and lid colour for your range." },
         { title: "Adjust the formula", text: "Texture and scent options are discussed before production." },
         { title: "Brand labelling", text: "We apply your label with batch number." },

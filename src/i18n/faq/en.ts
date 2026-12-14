@@ -2,10 +2,10 @@ import type { FaqDictionary } from './types';
 
 export const enFaq: FaqDictionary = {
   seo: {
-    title: "FAQ | Moroccan Beauty Products Wholesale & Private Label",
+    title: "FAQ | Moroccan Beauty Products Wholesale and Private Label",
     description:
       "Answers for buyers: wholesale argan oil orders, prickly pear seed oil, MOQs from 50 pieces, export certificates, lead times and global shipping.",
-    ogTitle: 'FAQ | Moroccan Organic Products Wholesale & Private Label Guide',
+    ogTitle: 'FAQ | Moroccan Organic Products Wholesale and Private Label Guide',
     ogDescription:
       'Everything you need to know about purchasing Moroccan cosmetic oils, ordering testing samples, private label manufacturing from 50 units, and global export procedures.',
   },
@@ -17,7 +17,7 @@ export const enFaq: FaqDictionary = {
   },
   groups: {
     oils: {
-      title: 'About the Oils & Quality',
+      title: 'About the Oils and Quality',
       items: [
         {
           question: 'Is your argan oil 100% pure and cold-pressed?',
@@ -44,7 +44,7 @@ export const enFaq: FaqDictionary = {
       ],
     },
     ordering: {
-      title: 'Ordering, MOQs & Private Label',
+      title: 'Ordering, MOQs and Private Label',
       items: [
         {
           question: 'What are the minimum order quantities (MOQ)?',
@@ -69,7 +69,7 @@ export const enFaq: FaqDictionary = {
       ],
     },
     shipping: {
-      title: 'Documentation, Customs & Global Shipping',
+      title: 'Documentation, Customs and Global Shipping',
       items: [
         {
           question: 'Which compliance and regulatory documents are provided with orders?',

@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 import type { Crumb } from '@/lib/schema';
+import SectionDivider from './SectionDivider';
 
 interface PageIntroProps {
   title: string;
@@ -52,6 +53,7 @@ export default function PageIntro({ title, lead, actions, breadcrumbs, media }: 
           text
         )}
       </div>
+      <SectionDivider from="emerald" to="cream" variant="wave" goldLine />
     </header>
   );
 }

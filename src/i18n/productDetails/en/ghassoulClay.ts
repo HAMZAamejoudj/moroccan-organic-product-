@@ -11,7 +11,7 @@ export const ghassoulClay: ProductDetailItem = {
         '100% natural Atlas mountain mineral clay for facial masks, body wraps, and hair care. Certified organic wholesale supplier in Morocco.',
     },
     intro: {
-      title: 'Moroccan Ghassoul Clay (Rhassoul) Wholesale & Bulk',
+      title: 'Moroccan Ghassoul Clay (Rhassoul) Wholesale and Bulk',
       lead: 'Extracted from exclusive subterranean deposits in the Atlas Mountains of Morocco, Ghassoul (Rhassoul) is a precious volcanic mineral clay used for over twelve centuries across North Africa. Naturally saponiferous, it cleanses by electrostatic absorption without disturbing the skin’s natural lipid mantle.',
       breadcrumbCurrent: 'Ghassoul Clay',
       btnQuote: 'Request Ghassoul Quote',
@@ -25,27 +25,27 @@ export const ghassoulClay: ProductDetailItem = {
     facts: [
       { label: 'INCI Name', value: 'Moroccan Lava Clay' },
       { label: 'Origin', value: 'Moulouya Valley, Atlas Mountains, Morocco' },
-      { label: 'Mineral Composition', value: 'Rich in Silica (55-60%), Magnesium (21-25%), Calcium & Potassium' },
+      { label: 'Mineral Composition', value: 'Rich in Silica (55-60%), Magnesium (21-25%), Calcium and Potassium' },
       { label: 'Granulometry', value: 'Micro-milled cosmetic powder (< 75 µm) or traditional sun-dried flakes' },
-      { label: 'Packaging', value: '5 kg, 25 kg multi-wall craft sacks & 200 g, 500 g retail jars/pouches' },
+      { label: 'Packaging', value: '5 kg, 25 kg multi-wall craft sacks and 200 g, 500 g retail jars/pouches' },
     ],
     specs: {
-      title: 'Mineral Composition & Chemical Analysis',
+      title: 'Mineral Composition and Chemical Analysis',
       caption: 'Physicochemical specifications of Moroccan Lava Clay',
       head: ['Chemical Component', 'Percentage (Typical)'],
       rows: [
-        ['Silicon Dioxide (SiO2)', '55.0% – 60.0% (Cellular collagen booster & elasticity)'],
-        ['Magnesium Oxide (MgO)', '21.0% – 25.0% (Intense anti-inflammatory & skin barrier repair)'],
+        ['Silicon Dioxide (SiO2)', '55.0% – 60.0% (Cellular collagen booster and elasticity)'],
+        ['Magnesium Oxide (MgO)', '21.0% – 25.0% (Intense anti-inflammatory and skin barrier repair)'],
         ['Aluminum Oxide (Al2O3)', '2.0% – 4.5% (Very low aluminum content compared to bentonite/kaolin)'],
-        ['Calcium Oxide (CaO)', '1.5% – 3.0% (Cell renewal & epidermal hydration)'],
+        ['Calcium Oxide (CaO)', '1.5% – 3.0% (Cell renewal and epidermal hydration)'],
         ['Iron Oxide (Fe2O3)', '1.0% – 2.0% (Microcirculation stimulation)'],
-        ['Potassium & Sodium (K2O / Na2O)', '0.5% – 1.8% (Osmotic balance)'],
-        ['Microbiological Standard', 'Aerobic mesophilic count < 100 CFU/g, Pathogen free, E. coli & Salmonella absent'],
+        ['Potassium and Sodium (K2O / Na2O)', '0.5% – 1.8% (Osmotic balance)'],
+        ['Microbiological Standard', 'Aerobic mesophilic count < 100 CFU/g, Pathogen free, E. coli and Salmonella absent'],
         ['Heavy Metals', 'Analysis results provided per batch where available, on request'],
       ],
     },
     benefits: {
-      title: 'Multipurpose Natural Care: Face, Hair & Body',
+      title: 'Multipurpose Natural Care: Face, Hair and Body',
       paragraphs: [
         'Ghassoul belongs to the stevensite smectite group. Its unique molecular structure carries a high negative ionic charge, while sebum, toxins, and environmental pollutants carry positive charges. When mixed with water, Ghassoul acts like a magnet, absorbing sebum and impurities into its expandable interlayer sheets without stripping moisture.',
         'Clinical research demonstrates that Rhassoul reduces skin dryness, improves skin clarity, increases elasticity, and minimizes flakiness after single applications.',
@@ -59,14 +59,14 @@ export const ghassoulClay: ProductDetailItem = {
       ],
     },
     usageGuide: {
-      title: 'Preparation & Formula Recipes',
+      title: 'Preparation and Formula Recipes',
       text: 'In a non-metallic bowl (glass, ceramic, or wood), combine 2 tablespoons of Ghassoul powder with equal parts warm water or Moroccan rose water. Let stand for 2 minutes to self-hydrate into a creamy silk paste. Apply to skin or hair, leave for 8–10 minutes (do not let clay dry completely), then rinse with warm water.',
     },
     howToOrder: {
-      title: 'Wholesale Sourcing & Shipping',
+      title: 'Wholesale Sourcing and Shipping',
       steps: [
         { title: 'Choose format', text: 'Select ultra-fine cosmetic micronized powder or natural sun-dried raw flakes (plaquettes).' },
-        { title: 'Quantity & packaging', text: '25 kg heavy-duty paper sacks with PE liner or retail-ready branded pouches.' },
+        { title: 'Quantity and packaging', text: '25 kg heavy-duty paper sacks with PE liner or retail-ready branded pouches.' },
         { title: 'Quality documentation', text: 'Documents such as COA and SDS are provided per batch where available, on request.' },
         { title: 'Dispatch', text: 'Available for consolidated pallet shipping or full 20ft container loads.' },
       ],

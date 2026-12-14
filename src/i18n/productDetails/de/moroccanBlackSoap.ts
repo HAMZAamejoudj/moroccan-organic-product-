@@ -8,7 +8,7 @@ export const moroccanBlackSoap: ProductDetailItem = {
         "Jetzt kaufen: Traditionelle marokkanische schwarze Seife aus Olivenöl im B2B-Großhandel. Reich an Vitamin E für sanftes Peeling. Eimer und Bulkware.",
       ogTitle: 'Marokkanische Schwarze Seife Großhandel | Direktexport Marokko',
       ogDescription:
-        'Authentische marokkanische Peeling-Seifenpaste für Hammam & Spa. Angereichert mit Eukalyptus oder Arganöl. Weltweiter Großhandelsexport.',
+        'Authentische marokkanische Peeling-Seifenpaste für Hammam und Spa. Angereichert mit Eukalyptus oder Arganöl. Weltweiter Großhandelsexport.',
     },
     intro: {
       title: 'Marokkanische Schwarze Seife (Savon Beldi) — Großhandel für Spas',
@@ -23,14 +23,14 @@ export const moroccanBlackSoap: ProductDetailItem = {
       label: 'Marokkanische schwarze Seife Beldi',
     },
     facts: [
-      { label: 'Verseifungsbasis', value: '100% natives Olivenöl & zerkleinertes schwarzes Olivenfruchtfleisch' },
-      { label: 'Konsistenz & Farbe', value: 'Cremig-dicke Pflanzenpaste, goldbraun bis tiefdunkelbraun' },
+      { label: 'Verseifungsbasis', value: '100% natives Olivenöl und zerkleinertes schwarzes Olivenfruchtfleisch' },
+      { label: 'Konsistenz und Farbe', value: 'Cremig-dicke Pflanzenpaste, goldbraun bis tiefdunkelbraun' },
       { label: 'Varianten', value: 'Natur pur, Eukalyptus globulus, Arganöl, Orangenblüte' },
-      { label: 'Großgebinde', value: 'Luftdichte Eimer 5 kg, 10 kg, 25 kg & 200-kg-Fässer' },
+      { label: 'Großgebinde', value: 'Luftdichte Eimer 5 kg, 10 kg, 25 kg und 200-kg-Fässer' },
       { label: 'Einzelhandelsverpackung', value: 'Kosmetiktiegel 200 g, 250 g, 500 g mit individuellem Etikett' },
     ],
     specs: {
-      title: 'Technische Daten & Herstellung',
+      title: 'Technische Daten und Herstellung',
       caption: 'Spezifikationen der traditionellen marokkanischen schwarzen Seife',
       head: ['Parameter', 'Details'],
       rows: [
@@ -45,7 +45,7 @@ export const moroccanBlackSoap: ProductDetailItem = {
       ],
     },
     benefits: {
-      title: 'Das weltweit geschätzte Naturpeeling für Hammam & Wellness',
+      title: 'Das weltweit geschätzte Naturpeeling für Hammam und Wellness',
       paragraphs: [
         'Die marokkanische Savon Noir ist kein herkömmliches Reinigungsprodukt, sondern eine hochwirksame natürliche Hornhauterweichung. Auf warmer, feuchter Haut im Dampfbad löst die pflanzliche Alkalität die Zellbindungen abgestorbener Hornzellen.',
         'Wird die Haut anschließend mit dem feuchten Kessa-Peelinghandschuh abgerieben, rollen sich Schmutz und abgestorbene Zellen sichtbar ab. Das Ergebnis ist eine samtweiche, strahlende Haut, die nachfolgende Pflegeöle optimal aufnimmt.',
@@ -59,16 +59,16 @@ export const moroccanBlackSoap: ProductDetailItem = {
       ],
     },
     usageGuide: {
-      title: 'Hammam-Protokoll & Spa-Anwendung',
+      title: 'Hammam-Protokoll und Spa-Anwendung',
       text: 'Die Haut 5 bis 10 Minuten im Dampfbad oder unter einer warmen Dusche anwärmen. Eine dünne Schicht der schwarzen Seife auf den gesamten Körper auftragen und leicht einmassieren. 5 bis 10 Minuten einwirken lassen, gründlich mit warmem Wasser abspülen und die Haut mit dem angefeuchteten Kessa-Handschuh kräftig abreiben.',
     },
     howToOrder: {
-      title: 'Großhandelsbezug & Eigenmarke',
+      title: 'Großhandelsbezug und Eigenmarke',
       steps: [
         { title: 'Variantenauswahl', text: 'Wählen Sie zwischen natürlicher Olive, frischem Eukalyptus oder arganölverstärkter Rezeptur.' },
         { title: 'Gebindegröße festlegen', text: '5kg/25kg Spa-Eimer für Behandlungen oder 200g/250g Retail-Tiegel für den Weiterverkauf.' },
         { title: 'Musterversand', text: 'Versand von Produktmustern zur Prüfung von Textur und Peelingeffekt innerhalb von 48 Stunden.' },
-        { title: 'Zollabwicklung & Transport', text: 'Vollständige Exportabwicklung ab Marokko mit zuverlässiger DDP/CIF-Spedition.' },
+        { title: 'Zollabwicklung und Transport', text: 'Vollständige Exportabwicklung ab Marokko mit zuverlässiger DDP/CIF-Spedition.' },
       ],
     },
     faq: {

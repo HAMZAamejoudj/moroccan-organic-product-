@@ -91,7 +91,7 @@ export const deAboutUs: AboutUsDictionary = {
       },
     ],
     relatedText: 'Weitere Kooperationsmöglichkeiten:',
-    relatedWholesale: 'Fassware & Großhandelsgebinde',
+    relatedWholesale: 'Fassware und Großhandelsgebinde',
     relatedPrivateLabel: 'Schlüsselfertiger Private Label Service',
   },
   ctaBand: {

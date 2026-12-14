@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { ArrowRight } from 'lucide-react';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import type { Locale } from '@/i18n';
 
@@ -80,12 +81,25 @@ const navTranslations: Record<
 export default function SiteHeader() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const toggleRef = useRef<HTMLButtonElement>(null);
   const drawerRef = useRef<HTMLDivElement>(null);
 
   const firstSegment = pathname.split('/').filter(Boolean)[0];
   const currentLocale: Locale =
     firstSegment === 'fr' || firstSegment === 'ar' || firstSegment === 'de' ? firstSegment : 'en';
+  const isHome = pathname === '/' || pathname === '/fr' || pathname === '/ar' || pathname === '/de';
+
+  useEffect(() => {
+    if (!isHome) {
+      setScrolled(false);
+      return;
+    }
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, [isHome]);
 
   const t = navTranslations[currentLocale] || navTranslations.en;
 
@@ -141,7 +155,23 @@ export default function SiteHeader() {
       <a className="mop-skip" href="#main">
         Skip to content
       </a>
-      <header className="mop-header">
+      <header className={`mop-header${isHome ? ' mop-header--home' : ''}${isHome && !scrolled ? ' mop-header--seamless' : ''}`}>
+        <div className="mop-header__bg" aria-hidden="true">
+          <div className="mop-header__bg-cream" />
+          <svg
+            className="mop-header__bg-curve"
+            viewBox="0 0 150 76"
+            fill="none"
+            preserveAspectRatio="none"
+          >
+            <path d="M0,0 L138,0 C82,10 66,54 6,76 L0,76 Z" fill="#F6F2E7" />
+            <path d="M6,76 C66,54 82,10 138,0 L148,0 C90,13 76,56 18,76 Z" fill="#D9BD77" />
+            {(!isHome || scrolled) && (
+              <path d="M18,76 C76,56 90,13 148,0 L150,0 L150,76 Z" fill="#0B4335" />
+            )}
+          </svg>
+          <div className="mop-header__bg-emerald" />
+        </div>
         <div className="mop-container mop-header__bar">
           <Link className="mop-header__logo" href={currentLocale === 'en' ? '/' : `/${currentLocale}`}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -165,6 +195,7 @@ export default function SiteHeader() {
 
           <Link className="mop-btn mop-btn--primary mop-header__cta" href={getLocalizedHref('/contact-us')}>
             {t.cta}
+            <ArrowRight className="mop-btn__icon" size={15} aria-hidden="true" />
           </Link>
 
           <button
