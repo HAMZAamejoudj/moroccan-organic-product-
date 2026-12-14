@@ -146,13 +146,13 @@ export const enHome: HomeDictionary = {
         imageLabel: "Nila mask",
       },
       {
-        title: "Musk bars",
-        text: "Handmade Moroccan soap bars, wrapped and labelled, for shops and gift sets.",
+        title: "Musk bars — Solid Perfume",
+        text: "Handmade Moroccan musk bars, wrapped and labelled, for shops and gift sets.",
         href: "/products/musk-soap-bars",
         linkLabel: 'View product details',
         imageSrc: "/images/musk-soap-bars-bins.webp",
         imageAlt: "Handmade Moroccan soap bars wrapped in clear film and tied with labels on a cloth",
-        imageLabel: "Musk bars",
+        imageLabel: "Musk bars — Solid Perfume",
       },
       {
         title: "Body lotion",

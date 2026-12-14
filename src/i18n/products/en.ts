@@ -92,7 +92,7 @@ export const enProductsCatalog: ProductsCatalogDictionary = {
     sectionTitle: "Body and Hammam Care Products",
     items: {
       nilaMask: { title: "Nila mask", text: "Ready-to-use Nila face and body mask in 100 g jars, for spas and hammam rituals.", imageAlt: "Smooth blue-grey Nila mask cream in a bowl", imageLabel: "Nila mask" },
-      muskBars: { title: "Musk bars", text: "Handmade Moroccan soap bars, wrapped and labelled, for shops and gift sets.", imageAlt: "Handmade Moroccan soap bars wrapped in clear film and tied with labels on a cloth", imageLabel: "Musk bars" },
+      muskBars: { title: "Musk bars — Solid Perfume", text: "Handmade Moroccan musk bars, wrapped and labelled, for shops and gift sets.", imageAlt: "Handmade Moroccan musk bars wrapped in clear film and tied with labels on a cloth", imageLabel: "Musk bars — Solid Perfume" },
       bodyLotion: { title: "Body lotion", text: "Light daily body lotion in white 100 ml pump or spray bottles. Private label from 50 pieces.", imageAlt: "Rows of white 100 ml pump bottles for body lotion on a steel table", imageLabel: "Body lotion" },
       bodyScrub: { title: "Body scrub", text: "Golden granular body scrub in black jars for hammam and spa care.", imageAlt: "Open black jar of golden granular body scrub next to a jar of grey mask", imageLabel: "Body scrub" },
     },

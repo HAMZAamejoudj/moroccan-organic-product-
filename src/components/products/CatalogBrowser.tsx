@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, type ReactNode } from 'react';
+import { Search } from 'lucide-react';
 
 export interface CatalogItem {
   id: string;
@@ -50,17 +51,20 @@ export default function CatalogBrowser({
     <div className="mop-catalog">
       <aside className="mop-catalog__side" aria-label={labels.categories}>
         <div className="mop-catalog__search">
-          <label className="mop-catalog__label" htmlFor="mop-catalog-search">
+          <label className="mop-sr-only" htmlFor="mop-catalog-search">
             {labels.searchLabel}
           </label>
-          <input
-            id="mop-catalog-search"
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder={labels.searchPlaceholder}
-            autoComplete="off"
-          />
+          <div className="mop-catalog__search-wrap">
+            <Search className="mop-catalog__search-icon" size={17} strokeWidth={1.75} aria-hidden="true" />
+            <input
+              id="mop-catalog-search"
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder={labels.searchPlaceholder}
+              autoComplete="off"
+            />
+          </div>
         </div>
 
         <div className="mop-catalog__filters">
