@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ChevronRight } from 'lucide-react';
+import { ArrowRight, ChevronRight } from 'lucide-react';
 import PhotoSlot from './PhotoSlot';
 import { slotVisible } from '@/lib/images';
 
@@ -108,7 +108,8 @@ export function ProductCard({
         <p>{card.text}</p>
         {card.href && card.linkLabel && (
           <Link className="mop-card__link" href={card.href}>
-            {card.linkLabel}
+            <span>{card.linkLabel}</span>
+            <ArrowRight className="mop-card__arrow" size={15} aria-hidden="true" />
           </Link>
         )}
       </div>

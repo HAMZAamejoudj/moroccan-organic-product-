@@ -4973,3 +4973,26 @@ a.mop-whatsapp-fab__btn:active {
     transform: scale(1.02);
   }
 }
+
+.mop-page .mop-catalog a.mop-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mop-card__arrow {
+  flex: none;
+  transition: transform 0.2s ease;
+}
+
+[dir="rtl"] .mop-card__arrow {
+  transform: scaleX(-1);
+}
+
+.mop-catalog .mop-card:hover .mop-card__arrow {
+  transform: translateX(3px);
+}
+
+[dir="rtl"] .mop-catalog .mop-card:hover .mop-card__arrow {
+  transform: scaleX(-1) translateX(3px);
+}
