@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { ChevronRight, Droplets, FlaskConical, Tag } from 'lucide-react';
 import PhotoSlot from './PhotoSlot';
 import { slotVisible } from '@/lib/images';
@@ -21,7 +22,11 @@ export function BuyCards({ cards }: { cards: BuyCardData[] }) {
         return (
           <article className={`mop-buy-card${index === 1 ? ' mop-buy-card--accent' : ''}`} key={card.name}>
             <span className="mop-buy-card__icon" aria-hidden="true">
-              <Icon size={24} strokeWidth={1.5} />
+              {index === 0 ? (
+                <Image src="/images/icon-bulk-oil.png" alt="" width={28} height={28} style={{ objectFit: 'contain' }} />
+              ) : (
+                <Icon size={24} strokeWidth={1.5} />
+              )}
             </span>
             <h3 className="mop-buy-card__name">{card.name}</h3>
             <div className="mop-buy-card__group">

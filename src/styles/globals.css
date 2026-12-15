@@ -4918,8 +4918,8 @@ a.mop-whatsapp-fab__btn:active {
 
 @media (min-width: 1100px) {
   .mop-catalog .mop-catalog__grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 22px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
   }
 }
 
@@ -5117,7 +5117,7 @@ a.mop-whatsapp-fab__btn:active {
 .mop-catalog .mop-card__media {
   width: auto !important;
   margin: 7px 7px 0;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 4 / 3;
   border-bottom: 0;
   border-radius: 10px 10px 6px 6px;
   clip-path: url(#catalog-card-arch);
@@ -5216,4 +5216,62 @@ a.mop-whatsapp-fab__btn:active {
 .mop-catalog .mop-card__media,
 .mop-catalog .mop-card__body {
   background: transparent !important;
+}
+
+.mop-trust__img {
+  width: 68px;
+  height: 68px;
+  object-fit: contain;
+  display: block;
+}
+
+/* Home Bestsellers: Warm Cream section background + Dark Green Arch Cards */
+.mop-section.mop-bestsellers {
+  background: var(--brand-cream, #F8F4EA) !important;
+}
+
+.mop-page .mop-bestsellers__title {
+  color: #123C2C !important;
+}
+
+.mop-arch-card__body {
+  background: #124636 !important;
+  border-color: #C9B16C !important;
+}
+
+.mop-page .mop-arch-card__title {
+  color: #FAF7ED !important;
+}
+
+.mop-page .mop-arch-card__text {
+  color: #E5E6DC !important;
+}
+
+.mop-page a.mop-arch-card__link {
+  color: #E8CE8A !important;
+  text-decoration-color: #C9B16C !important;
+}
+
+.mop-arch-card__arrow {
+  color: #E8CE8A !important;
+}
+
+.mop-page a.mop-bestsellers__cta {
+  background: #104D3C !important;
+  border-color: #D9BD77 !important;
+  color: #F8F4EA !important;
+}
+
+.mop-page a.mop-bestsellers__cta:hover {
+  background: #07382C !important;
+  color: #FFFFFF !important;
+}
+
+/* Prevent subpixel top hairline on Home arch cards during hover */
+.mop-arch-card:hover {
+  transform: none !important;
+}
+
+.mop-arch-card:hover .mop-arch-card__clip .mop-photo img {
+  transform: none !important;
 }

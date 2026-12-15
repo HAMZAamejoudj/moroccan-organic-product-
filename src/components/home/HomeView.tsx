@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import type { Locale } from '@/i18n';
 import { getHomeDictionary, getLocaleInfo } from '@/i18n';
 import { businessFacts as facts, whatsappHref } from '@/config/businessFacts';
@@ -17,7 +18,7 @@ import Related from '@/components/site/Related';
 import JsonLd from '@/components/site/JsonLd';
 import QuoteForm from '@/components/QuoteForm';
 import CardGrid, { type CardData } from '@/components/site/CardGrid';
-import { ArrowRight, CheckCircle2, ChevronRight, Droplets, Gem, Globe, Headphones, Layers, Leaf, PackageCheck, Tag } from 'lucide-react';
+import { ArrowRight, Award, CheckCircle2, ChevronRight, FileCheck2, Gem, Globe, MessageSquareText, ShieldCheck, Tag } from 'lucide-react';
 import { slotVisible } from '@/lib/images';
 import { graph, organizationSchema, webSiteSchema } from '@/lib/schema';
 
@@ -54,7 +55,12 @@ export default function HomeView({ locale }: HomeViewProps) {
   const whatsapp = `https://wa.me/${waDigits}?text=${waMessage}`;
   const showPrivateLabelPhoto = slotVisible(PRIVATE_LABEL_PHOTO);
   const heroTitleParts = splitHeroTitle(dict.hero.title);
-  const trustIcons = [Leaf, Droplets, PackageCheck, Globe];
+  const trustIcons = [
+    '/images/trust-made-in-morocco.png',
+    '/images/trust-cold-pressed.png',
+    '/images/trust-private-label.png',
+    '/images/trust-worldwide-shipping.png',
+  ];
 
   // Same anchor text on many links is weak for SEO, so repeated labels get the product name added.
   const labelCount = new Map<string, number>();
@@ -146,11 +152,11 @@ export default function HomeView({ locale }: HomeViewProps) {
           <div className="mop-trust">
             <ul className="mop-trust__list" style={{ ['--mop-trust-count' as string]: dict.trust.length }}>
               {dict.trust.map((fact, idx) => {
-                const Icon = trustIcons[idx % trustIcons.length] ?? CheckCircle2;
+                const iconSrc = trustIcons[idx % trustIcons.length];
                 return (
                   <li key={fact}>
                     <span className="mop-trust__icon" aria-hidden="true">
-                      <Icon size={24} strokeWidth={1.5} />
+                      <Image src={iconSrc} alt="" width={68} height={68} className="mop-trust__img" />
                     </span>
                     <span>{fact}</span>
                   </li>
@@ -228,8 +234,6 @@ export default function HomeView({ locale }: HomeViewProps) {
           </div>
         </Section>
 
-        <SectionDivider from="cream" to="emerald" variant="s-curve" goldLine />
-
         {/* Bestsellers Section */}
         <Section className="mop-bestsellers">
           <div className="mop-bestsellers__head">
@@ -257,8 +261,6 @@ export default function HomeView({ locale }: HomeViewProps) {
             <span className="mop-bestsellers__footer-line" aria-hidden="true" />
           </div>
         </Section>
-
-        <SectionDivider from="emerald" to="cream" variant="wave" />
 
         {/* SECTION 01: From Kernel to Bottle (Steps) */}
         <Section className="mop-steps-section">
@@ -415,12 +417,12 @@ export default function HomeView({ locale }: HomeViewProps) {
               <p className="mop-lead">{dict.bulkSupplier.lead}</p>
               <ul className="mop-bulk-benefits">
                 {dict.bulkSupplier.bullets.map((bullet, idx) => {
-                  const icons = [Droplets, Layers, Leaf, Headphones];
+                  const icons = [Award, FileCheck2, ShieldCheck, MessageSquareText];
                   const Icon = icons[idx % icons.length];
                   return (
                     <li className="mop-bulk-benefit" key={idx}>
                       <span className="mop-bulk-benefit__icon" aria-hidden="true">
-                        <Icon size={20} strokeWidth={1.6} />
+                        <Icon size={24} strokeWidth={1.6} />
                       </span>
                       <div>
                         <strong>{bullet.split('—')[0]}</strong>
