@@ -4783,7 +4783,8 @@ a.mop-whatsapp-fab__btn:active {
 
 .mop-intro .mop-section-divider {
   margin-top: 0;
-  margin-bottom: 0;
+  margin-bottom: -2px;
+  transform: translateZ(0);
 }
 
 /* Inner-page rectangular/rounded cards (Products catalog, Blog, Benefits) */
@@ -4995,4 +4996,224 @@ a.mop-whatsapp-fab__btn:active {
 
 [dir="rtl"] .mop-catalog .mop-card:hover .mop-card__arrow {
   transform: scaleX(-1) translateX(3px);
+}
+
+
+/* ==========================================================================
+   Products Catalog Exact Visual Refinement (Arch Crest + Double Gold Border)
+   ========================================================================== */
+.mop-catalog__heading-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.mop-page .mop-catalog__heading {
+  color: #153E30;
+  margin: 0;
+  font-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.25rem);
+}
+
+.mop-page .mop-catalog__heading::before {
+  display: none;
+}
+
+.mop-catalog__heading-line {
+  width: 36px;
+  height: 1px;
+  background: #D5C6A3;
+}
+
+.mop-catalog__heading-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1.2px solid #D5C6A3;
+  flex: none;
+}
+
+.mop-catalog .mop-catalog__side {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.mop-catalog .mop-catalog__search {
+  width: min(100%, 500px);
+  max-width: 500px;
+  margin: 0 auto 14px;
+}
+
+.mop-catalog__search-wrap {
+  width: 100%;
+}
+
+.mop-catalog .mop-catalog__search-wrap input[type="search"] {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 38px;
+  border-radius: 10px;
+  background: #FAF7ED;
+  border: 1px solid #D5C6A3;
+  font-size: 0.9rem;
+}
+
+.mop-catalog .mop-catalog__cat {
+  padding: 6px 15px;
+  font-size: 0.86rem;
+  background: #FAF7ED;
+  border: 1px solid #D5C6A3;
+}
+
+.mop-catalog .mop-catalog__total {
+  margin-bottom: 14px;
+  font-size: 0.88rem;
+}
+
+.mop-catalog .mop-catalog__grid {
+  gap: 24px 20px;
+  padding-top: 8px;
+}
+
+.mop-catalog__cell {
+  position: relative;
+}
+
+.mop-catalog__crest {
+  position: absolute;
+  top: -14px;
+  left: 0;
+  width: 100%;
+  height: 32px;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.mop-catalog .mop-card {
+  position: relative;
+  background: #FAF7ED;
+  border: 1px solid #D5C6A3;
+  border-top: 0 !important;
+  border-radius: 0 0 16px 16px;
+  box-shadow: 0 4px 16px rgba(21, 62, 48, 0.05);
+  overflow: visible;
+}
+
+.mop-catalog .mop-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 3px 3px 3px;
+  border-radius: 0 0 13px 13px;
+  border: 1px solid #E8DFC8;
+  border-top: 0 !important;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.mop-catalog .mop-card__media {
+  width: auto !important;
+  margin: 7px 7px 0;
+  aspect-ratio: 16 / 9;
+  border-bottom: 0;
+  border-radius: 10px 10px 6px 6px;
+  clip-path: url(#catalog-card-arch);
+  -webkit-clip-path: url(#catalog-card-arch);
+  overflow: hidden;
+  z-index: 1;
+}
+
+.mop-catalog .mop-card__body {
+  padding: 12px 16px 16px;
+}
+
+.mop-page .mop-catalog .mop-card__body .mop-h3 {
+  font-size: 1.12rem;
+  color: #153E30;
+  margin-bottom: 6px;
+}
+
+.mop-page .mop-catalog .mop-card__body p {
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: #505850;
+  margin-bottom: 12px;
+}
+
+.mop-page .mop-catalog a.mop-card__link {
+  font-size: 0.875rem;
+  color: #153E30;
+}
+
+/* Stable hover on catalog cards: shadow + CTA arrow only, zero card/image/crest movement */
+.mop-catalog .mop-card {
+  transition: box-shadow 0.22s ease !important;
+}
+
+.mop-catalog .mop-card:hover {
+  transform: none !important;
+  border-color: #D5C6A3 !important;
+  box-shadow: 0 10px 26px rgba(21, 62, 48, 0.10) !important;
+}
+
+.mop-catalog .mop-card:hover .mop-card__media .mop-photo img {
+  transform: none !important;
+}
+
+/* Premium Dark Forest Green Catalog Cards */
+.mop-catalog .mop-card {
+  background: #124636 !important;
+  border-color: #C9B16C !important;
+  box-shadow: 0 8px 22px rgba(7, 38, 28, 0.14);
+}
+
+.mop-catalog .mop-card::before {
+  border-color: rgba(201, 177, 108, 0.55) !important;
+}
+
+.mop-catalog .mop-card__media {
+  background: #124636;
+}
+
+.mop-catalog .mop-card__body {
+  background: #124636;
+}
+
+.mop-page .mop-catalog .mop-card__body .mop-h3 {
+  color: #FAF7ED;
+}
+
+.mop-page .mop-catalog .mop-card__body p {
+  color: #E5E6DC;
+}
+
+.mop-page .mop-catalog a.mop-card__link {
+  color: #E8CE8A;
+  text-decoration-color: #C9B16C;
+}
+
+.mop-page .mop-catalog a.mop-card__link:hover {
+  color: #FFF8E9;
+}
+
+.mop-catalog .mop-card__arrow {
+  color: #E8CE8A;
+}
+
+.mop-catalog .mop-card:hover {
+  border-color: #C9B16C !important;
+  box-shadow: 0 14px 32px rgba(7, 38, 28, 0.24) !important;
+}
+
+/* Clip green card background cleanly to all 4 rounded corners */
+.mop-catalog .mop-card {
+  border-radius: 16px !important;
+}
+
+.mop-catalog .mop-card__media,
+.mop-catalog .mop-card__body {
+  background: transparent !important;
 }
