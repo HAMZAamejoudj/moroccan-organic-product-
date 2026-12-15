@@ -42,7 +42,7 @@ export default function PageIntro({ title, lead, actions, breadcrumbs, media }: 
   );
 
   return (
-    <header className="mop-intro">
+    <header className={`mop-intro${!media ? ' mop-intro--centered' : ''}`}>
       <div className="mop-container">
         {media ? (
           <div className="mop-intro__grid">

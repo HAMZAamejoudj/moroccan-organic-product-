@@ -3,6 +3,7 @@ import type { Locale } from '@/i18n';
 import { getWholesaleDictionary } from '@/i18n/wholesale';
 import Button from '@/components/site/Button';
 import Section from '@/components/site/Section';
+import SectionDivider from '@/components/site/SectionDivider';
 import SectionStack from '@/components/site/SectionStack';
 import PageIntro from '@/components/site/PageIntro';
 import PhotoSlot from '@/components/site/PhotoSlot';
@@ -83,23 +84,51 @@ export default function WholesaleView({ locale }: WholesaleViewProps) {
       />
 
       <SectionStack>
-        <Section title={dict.whoWeSupply.sectionTitle} split>
-          <ul className="mop-list">
-            {dict.whoWeSupply.bullets.map((b, i) => (
-              <li key={i}>
-                <strong>{b.strong}</strong> {b.text}
-              </li>
-            ))}
-          </ul>
-          {slotVisible(CONTAINERS_PHOTO) && (
-            <PhotoSlot
-              src={CONTAINERS_PHOTO}
-              alt={dict.whoWeSupply.imageAlt}
-              label={dict.whoWeSupply.imageLabel}
-              ratio="3:2"
-              sizes="(max-width: 960px) 100vw, 640px"
-            />
-          )}
+        <Section>
+          <svg width="0" height="0" style={{ position: 'absolute', pointerEvents: 'none' }} aria-hidden="true">
+            <defs>
+              <clipPath id="wholesale-supply-arch" clipPathUnits="objectBoundingBox">
+                <path d="M 0,1 L 0,0.46 C 0,0.28 0.08,0.20 0.16,0.20 C 0.20,0.04 0.40,0.11 0.50,0 C 0.60,0.11 0.80,0.04 0.84,0.20 C 0.92,0.20 1,0.28 1,0.46 L 1,1 Z" />
+              </clipPath>
+            </defs>
+          </svg>
+          <div className="mop-brand-split">
+            <div className="mop-brand-split__copy">
+              <h2 className="mop-h2">{dict.whoWeSupply.sectionTitle}</h2>
+              <ul className="mop-list">
+                {dict.whoWeSupply.bullets.map((b, i) => (
+                  <li key={i}>
+                    <strong>{b.strong}</strong> {b.text}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            {slotVisible(CONTAINERS_PHOTO) && (
+              <div className="mop-arch-card__media">
+                <div
+                  className="mop-arch-card__clip"
+                  style={{ clipPath: 'url(#wholesale-supply-arch)', WebkitClipPath: 'url(#wholesale-supply-arch)' }}
+                >
+                  <PhotoSlot
+                    src={CONTAINERS_PHOTO}
+                    alt={dict.whoWeSupply.imageAlt}
+                    label={dict.whoWeSupply.imageLabel}
+                    ratio="4:3"
+                    sizes="(max-width: 960px) 100vw, 560px"
+                  />
+                </div>
+                <svg className="mop-arch-card__outline" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                  <path
+                    d="M 0.5,100 L 0.5,46 C 0.5,28 8,20 16,20 C 20,4 40,11 50,0.8 C 60,11 80,4 84,20 C 92,20 99.5,28 99.5,46 L 99.5,100"
+                    fill="none"
+                    stroke="#D9BD77"
+                    strokeWidth="1.2"
+                    vectorEffect="non-scaling-stroke"
+                  />
+                </svg>
+              </div>
+            )}
+          </div>
         </Section>
 
         <Section title={dict.formats.sectionTitle}>
@@ -111,14 +140,19 @@ export default function WholesaleView({ locale }: WholesaleViewProps) {
           <p style={{ marginTop: 20 }}>{dict.formats.minimumOrderNote}</p>
         </Section>
 
+        <SectionDivider from="cream" to="emerald" variant="s-curve" goldLine />
+
         <Section
           title={dict.howToOrder.sectionTitle}
+          className="mop-section--emerald mop-steps-section"
           split
           below={<Steps items={dict.howToOrder.steps} />}
         >
-          <h3 className="mop-h3">{dict.howToOrder.whatQuoteIncludesTitle}</h3>
+          <h3 className="mop-h3" style={{ color: '#FFF8E9' }}>{dict.howToOrder.whatQuoteIncludesTitle}</h3>
           <p>{dict.howToOrder.whatQuoteIncludesText}</p>
         </Section>
+
+        <SectionDivider from="emerald" to="cream" variant="wave" />
 
         <Section title={dict.importerDocs.sectionTitle} split>
           <p>{dict.importerDocs.intro}</p>

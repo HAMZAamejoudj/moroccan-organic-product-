@@ -5275,3 +5275,72 @@ a.mop-whatsapp-fab__btn:active {
 .mop-arch-card:hover .mop-arch-card__clip .mop-photo img {
   transform: none !important;
 }
+
+/* Center PageIntro content on inner pages without a side hero image */
+.mop-intro--centered .mop-measure {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.mop-intro--centered .mop-breadcrumbs ol {
+  justify-content: center;
+}
+
+.mop-intro--centered .mop-lead {
+  margin-inline: auto;
+}
+
+.mop-intro--centered .mop-actions {
+  justify-content: center;
+}
+
+/* Match PageIntro top edge color seamlessly to header (#0B4335) */
+.mop-intro {
+  background:
+    radial-gradient(
+      ellipse at 80% 45%,
+      rgba(45, 125, 91, 0.22),
+      transparent 55%
+    ),
+    linear-gradient(
+      180deg,
+      #0B4335 0%,
+      #104D3C 58%,
+      #07382C 100%
+    ) !important;
+}
+
+/* Wholesale How to Order (4-step emerald timeline) & Who We Supply photo frame */
+@media (min-width: 1024px) {
+  .mop-steps-section .mop-steps-row {
+    grid-template-columns: repeat(var(--mop-steps, 5), minmax(0, 1fr));
+  }
+}
+
+.mop-steps-section .mop-step {
+  border-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+.mop-section--emerald .mop-step__title {
+  color: #FFF8E9 !important;
+}
+
+.mop-section--emerald .mop-step__text {
+  color: rgba(255, 248, 233, 0.86) !important;
+}
+
+.mop-page .mop-split12__body .mop-photo {
+  border-radius: 20px;
+  border: 1.5px solid rgba(217, 189, 119, 0.6);
+  box-shadow: 0 16px 36px rgba(18, 60, 44, 0.12);
+}
+
+/* Organic wavy dashed gold connector for How to Order / Steps timeline */
+@media (min-width: 1024px) {
+  .mop-steps-section .mop-steps-row::before {
+    top: 12px;
+    height: 16px;
+    background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 16' preserveAspectRatio='none'%3E%3Cpath d='M0 8 Q30 1 60 8 T120 8' fill='none' stroke='%23D9BD77' stroke-width='1.5' stroke-dasharray='4 4' opacity='0.78'/%3E%3C/svg%3E") repeat-x center / 120px 16px !important;
+  }
+}
