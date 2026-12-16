@@ -2,26 +2,26 @@ import type { ProductDetailItem } from '../types';
 
 export const muskSoapBars: ProductDetailItem = {
     slug: "musk-soap-bars",
-    seo: { title: "Musk Soap Bars Wholesale | Handmade Moroccan Soap Bars", description: "Buy handmade Moroccan musk soap bars, wrapped and labelled. Wholesale and private label from 50 pieces for shops and spas.", ogTitle: "Wholesale Handmade Musk Soap Bars | Private Label Supplier", ogDescription: "Handmade Moroccan soap bars, individually wrapped and labelled. Retail packs, bulk cartons and private label from 50 pieces." },
-    intro: { title: "Handmade Musk Soap Bars — Wholesale and Private Label", lead: "Our musk bars are handmade Moroccan soap bars, cut by hand, wrapped in clear film and tied with a label. They suit hammam shops, spas, gift sets and brands that want a traditional, natural-looking soap bar under their own name.", breadcrumbCurrent: "Musk Soap Bars", btnQuote: "Request Soap Bar Quote", btnSample: "Order a Sample" },
-    image: { src: "/images/musk-soap-bars-bins.webp", alt: "Handmade Moroccan soap bars wrapped in clear film and tied with labels on a cloth", label: "Musk soap bars" },
+    seo: { title: "Musk Bars Wholesale | Handmade Moroccan Musk Bars", description: "Buy handmade Moroccan musk bars, wrapped and labelled. Wholesale and private label from 50 pieces for shops and spas.", ogTitle: "Wholesale Handmade Musk Bars | Private Label Supplier", ogDescription: "Handmade Moroccan musk bars, individually wrapped and labelled. Retail packs, bulk cartons and private label from 50 pieces." },
+    intro: { title: "Handmade Musk Bars — Wholesale and Private Label", lead: "Our musk bars are handmade Moroccan bars, cut by hand, wrapped in clear film and tied with a label. They suit hammam shops, spas, gift sets and brands that want a traditional, natural-looking musk bar under their own name.", breadcrumbCurrent: "Musk Bars", btnQuote: "Request Musk Bar Quote", btnSample: "Order a Sample" },
+    image: { src: "/images/musk-soap-bars-bins.webp", alt: "Handmade Moroccan musk bars wrapped in clear film and tied with labels on a cloth", label: "Musk bars" },
     facts: [
-      { label: "Product", value: "Handmade Moroccan soap bars, musk scent" },
+      { label: "Product", value: "Handmade Moroccan musk bars" },
       { label: "Format", value: "Individually wrapped bars with label" },
       { label: "Look", value: "Natural pale colour with visible handmade texture" },
       { label: "Use", value: "Hand and body soap, hammam shops, gift sets" },
       { label: "Private label MOQ", value: "From 50 pieces with your brand name" },
     ],
-    specs: { title: "Product Specifications", caption: "Handmade musk soap bars", head: ["Specification", "Details"], rows: [
-        ["Type", "Handmade solid soap bar"],
+    specs: { title: "Product Specifications", caption: "Handmade musk bars", head: ["Specification", "Details"], rows: [
+        ["Type", "Handmade solid musk bar"],
         ["Scent", "Musk (other scents on request)"],
         ["Bar weight", "Confirmed on the quote"],
         ["Packaging", "Clear film wrap with tied label, or carton for bulk"],
         ["Ingredient list", "Full ingredient list (INCI) provided with the quote and printed on the label"],
         ["Documents", "Batch number, COA and MSDS on request"],
       ] },
-    benefits: { title: "Why Sell Handmade Soap Bars", paragraphs: [
-        "A solid soap bar is easy to ship, easy to display and a classic gift. Handmade bars carry a craft look that customers recognise as Moroccan.",
+    benefits: { title: "Why Sell Handmade Musk Bars", paragraphs: [
+        "A solid musk bar is easy to ship, easy to display and a classic gift. Handmade bars carry a craft look that customers recognise as Moroccan.",
         "We wrap and label every bar, so the pack is ready for the shelf as soon as it arrives.",
       ], bulletsTitle: "Key points:", bullets: [
         "Handmade look: each bar is cut and wrapped by hand.",
