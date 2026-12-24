@@ -17,7 +17,7 @@ export const moroccanMatliya: ProductDetailItem = {
     "btnSample": "اسأل عن عينة"
   },
   "image": {
-    "src": "/images/moroccan-matliya.webp",
+    "src": "/images/moroccan-matliya-v2.webp",
     "alt": "أوعية طين مغربية تقليدية صغيرة، بلون الطين الطبيعي وبألوان مزجّجة",
     "label": "وعاء طين العكر الفاسي"
   },

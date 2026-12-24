@@ -17,7 +17,7 @@ export const moroccanMatliya: ProductDetailItem = {
     "btnSample": "Nach einem Muster fragen"
   },
   "image": {
-    "src": "/images/moroccan-matliya.webp",
+    "src": "/images/moroccan-matliya-v2.webp",
     "alt": "Kleine traditionelle marokkanische Tontöpfe, naturbelassen und farbig glasiert",
     "label": "Aker-Fassi-Tontopf"
   },

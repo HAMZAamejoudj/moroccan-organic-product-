@@ -17,7 +17,7 @@ export const moroccanMatliya: ProductDetailItem = {
     "btnSample": "Se renseigner sur un échantillon"
   },
   "image": {
-    "src": "/images/moroccan-matliya.webp",
+    "src": "/images/moroccan-matliya-v2.webp",
     "alt": "Petits pots marocains traditionnels en argile, terre cuite naturelle et émaux colorés",
     "label": "Pot d’argile Aker Fassi"
   },

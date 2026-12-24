@@ -17,7 +17,7 @@ export const moroccanMatliya: ProductDetailItem = {
     "btnSample": "Ask About a Sample"
   },
   "image": {
-    "src": "/images/moroccan-matliya.webp",
+    "src": "/images/moroccan-matliya-v2.webp",
     "alt": "Small traditional Moroccan clay pots, natural terracotta and coloured glazes",
     "label": "Aker Fassi Clay Pot"
   },
